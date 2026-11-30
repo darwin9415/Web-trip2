@@ -402,3 +402,158 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
 }
 
 .eyebrow[hidden]{display:none!important}
+
+
+/* =====================================================================
+   PALET BARU: "Senja di Labuan Bajo"
+   Dasar: biru laut malam (rasa aman & tepercaya)
+   Aksen: emas matahari (premium) + jingga senja (satu-satunya warna ajakan)
+   Aturan: HANYA tombol pesan yang berwarna jingga, supaya mata langsung
+   menemukannya. Hijau teal dipakai khusus untuk tanda jaminan/aman.
+   ===================================================================== */
+:root {
+  --navy: #061b28;
+  --navy2: #0d3347;
+  --gold: #d9a44f;
+  --gold2: #ffd08a;
+  --ivory: #fff8ee;
+  --line: #eadfce;
+  --coral: #ff7a3d;
+  --coral-hi: #ffb36b;
+  --coral-deep: #c2410c;
+  --teal: #2fb7a3;
+  --cream: #fffaf3;
+  --cta-grad: linear-gradient(135deg, #ffb36b 0%, #ff7a3d 100%);
+  --cta-glow: 0 10px 28px rgba(255, 122, 61, .42);
+}
+
+/* ---- Tombol pesan: satu warna ajakan di seluruh situs ---- */
+.btn:not(.ghost),
+.cari .btn,
+a.btn[data-wa],
+#p-wa,
+#o-wa {
+  background: var(--cta-grad) !important;
+  color: #2b1204 !important;
+  border: 0 !important;
+  font-weight: 800;
+  box-shadow: var(--cta-glow);
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+.btn:not(.ghost):hover,
+.cari .btn:hover,
+a.btn[data-wa]:hover,
+#p-wa:hover,
+#o-wa:hover {
+  background: var(--cta-grad) !important;
+  filter: brightness(1.07) saturate(1.05);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(255, 122, 61, .55);
+}
+.btn:not(.ghost):active,
+.cari .btn:active { transform: translateY(0); }
+.btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* Tombol sekunder (menu atas): garis emas, terisi saat disentuh */
+.btn.ghost {
+  border-color: rgba(255, 208, 138, .75);
+  color: #fff;
+}
+.btn.ghost:hover { background: rgba(255, 208, 138, .16); }
+.od .btn.ghost { color: var(--ink); border-color: rgba(194, 65, 12, .45); }
+
+/* Satu denyut cahaya lembut di tombol utama hero, berhenti saat disentuh */
+.cari .btn { animation: ctaGlow 3.4s ease-in-out infinite; }
+.cari .btn:hover { animation: none; }
+@keyframes ctaGlow {
+  0%, 100% { box-shadow: var(--cta-glow); }
+  50% { box-shadow: 0 10px 34px rgba(255, 122, 61, .72), 0 0 0 7px rgba(255, 122, 61, .14); }
+}
+
+/* ---- Hero: cahaya senja hangat di dasar foto ---- */
+.hero {
+  background-image:
+    radial-gradient(ellipse 70% 45% at 18% 100%, rgba(255, 122, 61, .24), transparent 70%),
+    linear-gradient(90deg, rgba(4, 18, 26, .82) 0%, rgba(4, 18, 26, .5) 55%, rgba(4, 18, 26, .14) 100%),
+    linear-gradient(180deg, rgba(4, 18, 26, .56) 0%, rgba(4, 18, 26, .04) 38%, rgba(4, 18, 26, .82) 100%),
+    url("hero.webp");
+}
+.hero h1 em { color: var(--gold2); }
+.hero-cta-note strong { color: var(--gold2); }
+.cari { background: var(--cream); border-color: rgba(255, 208, 138, .85); }
+.cari label { color: #8a5a2b; }
+
+/* ---- Logo & aksen kecil ---- */
+.logo i { background: var(--coral); }
+.eyebrow,
+.rute .eyebrow { color: var(--gold); }
+.hero .eyebrow,
+#paket .eyebrow,
+#cara .eyebrow,
+#faq .eyebrow,
+.ab-text .eyebrow { color: var(--gold2); }
+
+/* ---- Tanda aman/terpercaya: teal, bukan jingga ---- */
+.ab-card .ck,
+.ab-card .ck { background: var(--teal) !important; color: #042a30 !important; }
+.ab-card { border-color: rgba(255, 208, 138, .4); }
+
+/* ---- Kartu paket: krem hangat, ajakan "Lihat detail" terlihat bisa ditekan ---- */
+.card { background: var(--cream); border-color: rgba(217, 164, 79, .22); }
+.card:hover { box-shadow: 0 22px 46px rgba(255, 122, 61, .2), 0 6px 16px rgba(4, 18, 26, .14); }
+.tag { border-color: var(--coral-hi); color: var(--gold2); }
+.meta .price strong { color: #0b2a3a; }
+.more {
+  color: var(--coral-deep);
+  border: 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 122, 61, .14);
+  font-weight: 800;
+  transition: background .18s, color .18s;
+}
+.card:hover .more,
+.more:hover { background: var(--coral); color: #2b1204; }
+
+/* ---- Langkah pemesanan & kotak info ---- */
+.step { border-top-color: rgba(255, 179, 107, .85); }
+.step::before { color: var(--coral-hi); }
+.booking-next {
+  background: var(--cream);
+  border: 1px solid rgba(255, 208, 138, .6);
+  border-top: 4px solid var(--coral);
+}
+.warn { border-left-color: var(--coral); background: #fff2e0; }
+
+/* ---- Rute: waktu tampil hangat ---- */
+.route-slide .eyebrow,
+.route-slide .route-stops b,
+.route-slide .stops b { color: var(--gold2); }
+.route-time { color: var(--coral-hi); }
+
+/* ---- Ajakan penutup: cahaya jingga di atas laut gelap ---- */
+.cta {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 122, 61, .32), transparent 58%),
+    linear-gradient(140deg, #061b28, #0d3347);
+  border: 1px solid rgba(255, 208, 138, .28);
+}
+footer.foot { border-top-color: rgba(255, 179, 107, .3); }
+
+/* ---- Tab rute di ponsel ---- */
+@media (max-width: 760px) {
+  .route-tabs button[aria-selected="true"] {
+    border-color: var(--coral);
+    background: var(--cta-grad);
+    color: #2b1204;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cari .btn { animation: none; }
+  .btn:not(.ghost):hover, .cari .btn:hover { transform: none; }
+}
+
+/* Tombol "Lihat detail" lebih ringkas agar tidak menabrak harga/teks panjang */
+.more { padding: 7px 11px; font-size: .68rem; letter-spacing: .06em; }
+.meta .price strong { white-space: normal; overflow-wrap: anywhere; }
