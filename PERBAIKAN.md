@@ -30,3 +30,14 @@ Catatan:
 1. Foto sunset "Cahaya Rizky" menjadi sampul kartu Half Day dan foto pertama di galeri detail (file halfday-user-cover-sunset.webp, diperkecil ke lebar 1600 px, sekitar 148 KB). Data di kapal.json sebelumnya masih memakai foto lama, sehingga foto ini tidak tampil di situs.
 2. kapal.json kini memiliki terjemahan Prancis (tr.fr) dan Arab (tr.ar) untuk keempat paket: deskripsi, spesifikasi, jadwal, fasilitas, ketentuan, dan FAQ. Sebelumnya halaman fr dan ar kembali ke teks Inggris setelah kapal.json dimuat.
 3. Jika paket diubah lewat admin, pastikan admin tidak menghapus tr.fr dan tr.ar dari kapal.json.
+
+## Tema premium v2
+
+1. premium.css kini memuat tema "Laut malam & pasir merah muda": font Fraunces + Figtree, tombol utama merah muda pasir (tombol WhatsApp tetap hijau), kotak cek ketersediaan kaca gelap, kartu paket krem, nota kertas "Sebelum Anda membayar", header kaca gelap saat digulir.
+2. premium.js menambah kelas `scrolled` pada body untuk header. Semua halaman memuat premium.css?v=2 dan premium.js?v=2 agar cache browser diperbarui.
+3. Struktur HTML, kapal.json, terjemahan, formulir, dan SEO tidak diubah. Salinan CSS sebelumnya tidak disertakan; untuk kembali, hapus bagian "v2" di akhir premium.css dan baris @import di paling atas.
+4. Garis kecil di bawah tombol bahasa (efek samping gaya `details` umum) dihapus.
+5. Rute perjalanan kini memakai tab pil di semua ukuran layar dan garis titik-titik bergaya timeline (premium.js dan premium.css). Semua langkah, jam, dan teks rute tetap ada. Nomor urut disembunyikan secara visual tetapi tetap terbaca oleh pembaca layar. Versi cache menjadi ?v=3.
+6. Tombol "Pesan sekarang" selalu tampil (bawah layar di ponsel, kanan bawah di desktop) dengan denyut halus dan kilau. Tombol ini, tombol "Pesan", dan "Cek ketersediaan" membuka formulir pesanan. Kolom: paket (bisa diganti), nama, WhatsApp, jumlah tamu, tanggal, catatan. Tombol kirim membuka WhatsApp dengan semua isian dalam bahasa halaman. Bila ORDER_URL di index.html diisi (Google Apps Script), alur lama (kirim ke Sheets) dipakai lagi.
+7. Animasi: elemen muncul halus saat digulir, latar hero bergeser pelan, dialog muncul dengan efek pop. Semua mati bila perangkat meminta gerak dikurangi. Versi cache ?v=5.
+8. Rute sehari (kelas .stops) kini memakai garis titik yang sama dengan rute lain; nomor urut disembunyikan secara visual. Animasi lembut: garis tergambar, titik dan langkah muncul bergantian, satu titik cahaya berlayar menyusuri garis. Tombol pesan menjadi ikon bulat tanpa tulisan (label tetap ada untuk pembaca layar). Versi cache ?v=6.

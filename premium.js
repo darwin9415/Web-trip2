@@ -5,7 +5,7 @@
   const slides = Array.from(deck.querySelectorAll('.route-slide'));
   if (slides.length < 2) return;
 
-  const compact = window.matchMedia('(max-width: 760px)');
+  const compact = window.matchMedia('(min-width: 0px)');
   const tablist = document.createElement('div');
   const labels = {
     id: 'Pilih rute perjalanan', en: 'Choose an itinerary', de: 'Reiseroute wählen',
@@ -78,4 +78,128 @@
   updateMode();
   if (compact.addEventListener) compact.addEventListener('change', updateMode);
   else if (compact.addListener) compact.addListener(updateMode);
+})();
+
+/* kst-scrolled: header menjadi kaca gelap setelah halaman digulir */
+(() => {
+  const on = () => document.body.classList.toggle('scrolled', window.scrollY > 40);
+  on();
+  window.addEventListener('scroll', on, { passive: true });
+})();
+
+/* kst-order: tombol pesan yang selalu tampil + formulir pesanan -> WhatsApp */
+(() => {
+  const $ = id => document.getElementById(id);
+  const od = $('od'), ofm = $('ofm');
+  if (!od || !ofm || typeof startOrder !== 'function') return;
+  const origStart = startOrder;
+  const lbl = id => ((document.querySelector('label[for="' + id + '"]') || {}).textContent || '').trim();
+
+  function pick(i) {
+    current = loc(BOATS[i]);
+    current.n0 = BOATS[i].n;
+    curIdx = i;
+  }
+
+  function packageSelect() {
+    let sel = $('o-pkg');
+    if (sel) return sel;
+    const box = document.createElement('div');
+    const label = document.createElement('label');
+    label.htmlFor = 'o-pkg';
+    label.textContent = lbl('h-pkg') || 'Paket';
+    sel = document.createElement('select');
+    sel.id = 'o-pkg';
+    box.append(label, sel);
+    $('o-boat').after(box);
+    $('o-boat').hidden = true;
+    sel.addEventListener('change', () => pick(+sel.value || 0));
+    return sel;
+  }
+
+  /* Tanpa ORDER_URL, formulir tetap tampil lalu mengirim lewat WhatsApp. */
+  startOrder = function (i, o) {
+    if (ORDER_URL) return origStart(i, o);
+    o = o || {};
+    i = +i || 0;
+    pick(i);
+    ofm.reset();
+    const sel = packageSelect();
+    sel.textContent = '';
+    BOATS.forEach((b, k) => {
+      const op = document.createElement('option');
+      op.value = k;
+      op.textContent = loc(b).n;
+      sel.append(op);
+    });
+    sel.value = String(i);
+    $('o-date').min = todayStr();
+    $('o-date').value = o.date || '';
+    if (o.guests) $('o-guests').value = parseInt(o.guests, 10) || 2;
+    $('o-err').classList.add('hide');
+    $('o-done').classList.add('hide');
+    ofm.classList.remove('hide');
+    const wa = $('p-wa');
+    $('o-send').textContent = (wa && wa.textContent.trim()) || T.o_send;
+    od.showModal();
+    $('o-name').focus();
+  };
+
+  od.addEventListener('submit', e => {
+    if (ORDER_URL || e.target !== ofm) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if ($('o-hp').value) return;
+    const err = $('o-err'), phone = normPhone($('o-phone').value);
+    if (!phone) { err.textContent = T.err_phone; err.classList.remove('hide'); return; }
+    const note = $('o-note').value.trim();
+    const text = msg(
+      T.wa_interest.replace('%n', current.n),
+      lbl('o-name') + ': ' + $('o-name').value.trim() + '.',
+      lbl('o-phone') + ': ' + phone + '.',
+      T.wa_date.replace('%s', fmt($('o-date').value)),
+      T.wa_guests.replace('%s', $('o-guests').value),
+      note ? lbl('o-note').split(/[（(]/)[0].trim() + ': ' + note + '.' : '',
+      T.wa_ask
+    );
+    window.open(waLink(text), '_blank', 'noopener');
+    od.close();
+  }, true);
+
+  /* Tombol pesan yang selalu tampil */
+  const p = $('p-order');
+  const text = ((p && p.textContent) || '').trim() || 'Pesan';
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'kst-sticky';
+  btn.innerHTML = '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/></svg>';
+  btn.setAttribute('aria-label', text);
+  btn.title = text;
+  btn.addEventListener('click', () => startOrder(0, {}));
+  document.body.append(btn);
+  setTimeout(() => btn.classList.add('on'), 700);
+})();
+
+/* kst-reveal: elemen muncul halus saat digulir (hilang otomatis bila gerak dikurangi) */
+(() => {
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const sel = '.sec-head,.ab-text,.ab-card,.card,.step,.booking-next,.route-slides,.faq details,.cta .wrap';
+  const items = Array.from(document.querySelectorAll(sel));
+  const clean = el => { el.classList.remove('kst-reveal', 'kst-in'); el.style.removeProperty('--d'); };
+  const io = new IntersectionObserver(list => {
+    list.forEach(en => {
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      el.classList.add('kst-in');
+      io.unobserve(el);
+      setTimeout(() => clean(el), 1400);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  items.forEach(el => {
+    const sibs = el.parentElement ? Array.from(el.parentElement.children).filter(c => c.matches(sel)) : [];
+    el.style.setProperty('--d', (Math.max(0, sibs.indexOf(el)) % 4) * 90 + 'ms');
+    el.classList.add('kst-reveal');
+    io.observe(el);
+  });
+  setTimeout(() => items.forEach(clean), 6000);
 })();

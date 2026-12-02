@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
 :root {
   --navy: #071923;
@@ -402,3 +403,231 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
 }
 
 .eyebrow[hidden]{display:none!important}
+
+
+/* =====================================================================
+   v2 — Tema "Laut malam & pasir merah muda"
+   Hanya mengubah tampilan. Struktur, data (kapal.json), terjemahan,
+   formulir, dan SEO tetap sama di semua 11 halaman bahasa.
+   ===================================================================== */
+:root{
+  --deep:#04151d; --bay:#0a2f3b; --bay2:#12414f;
+  --sand:#f4ead9; --mist:#a9bdc1; --pink:#f1b9a3; --pink2:#f7cdbb;
+  --gold:#c9a45c; --gold2:#e8cf9a;
+  --serif:"Fraunces","Lora",Georgia,"Times New Roman",serif;
+  --sans:"Figtree","Nunito Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+body{font-family:var(--sans);font-size:1.0625rem;background:var(--deep)}
+body::before{background:linear-gradient(rgba(4,21,29,.74),rgba(4,21,29,.92)),url("bg.webp") center/cover no-repeat}
+h1,h2{font-weight:400;letter-spacing:-.025em}
+h3{font-weight:600;letter-spacing:-.01em}
+.eyebrow{color:var(--gold2);letter-spacing:.2em;font-weight:600}
+.sec-head h2{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.08}
+.sec-head p{max-width:56ch}
+
+/* Tombol */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;background:var(--pink);color:#2a0f06;font:700 .95rem var(--sans);letter-spacing:.02em;text-transform:none;transition:transform .2s,background .2s}
+.btn:hover{background:var(--pink2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:inherit}
+.btn.ghost:hover{background:rgba(244,234,217,.1);transform:none}
+.cari .btn{background:var(--pink);color:#2a0f06;font-size:1rem;letter-spacing:.02em;text-transform:none}
+.cari .btn:hover{background:var(--pink2)}
+a.btn[data-wa],#p-wa,#o-wa{background:#1f9266!important;color:#fff!important}
+a.btn[data-wa]:hover,#p-wa:hover,#o-wa:hover{background:#177350!important}
+
+/* Header: transparan di atas hero, kaca gelap saat digulir */
+header.top{position:fixed;left:0;right:0;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+.scrolled header.top{background:rgba(4,21,29,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:rgba(244,234,217,.14)}
+.logo{text-transform:none;letter-spacing:.01em;font-size:1.25rem;font-weight:600}
+.logo i{background:var(--pink)}
+nav.menu{text-transform:none;letter-spacing:.01em;font-size:.95rem}
+nav.menu a:hover{color:var(--pink);border-color:var(--pink)}
+.lang{border:0;padding:0}
+.lang[open] ul{background:var(--bay);border:1px solid rgba(244,234,217,.16);border-radius:16px}
+
+/* Hero */
+.glow{display:none}
+.hero h1{max-width:12ch;font-size:clamp(2.4rem,8vw,6rem);line-height:1;letter-spacing:-.035em;font-weight:400;font-variation-settings:"opsz" 144}
+.hero h1 em{color:var(--pink)}
+.hero .eyebrow,.hero-cta-note strong{color:var(--gold2)}
+.hero .eyebrow,.hero h1,.hero .lead,.facts,.cari,.hero-cta-note{animation:kst-rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.12s}.hero .lead{animation-delay:.24s}.facts{animation-delay:.34s}.cari{animation-delay:.46s}.hero-cta-note{animation-delay:.56s}
+@keyframes kst-rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.facts div b{font-family:var(--serif);color:var(--gold2);font-weight:400}
+
+/* Kotak cek ketersediaan: kaca gelap */
+.cari{--line:rgba(244,234,217,.16);background:rgba(4,21,29,.74);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(244,234,217,.28);color:var(--sand);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.cari label{color:var(--mist);letter-spacing:.08em}
+.cari input,.cari select{color:var(--sand);color-scheme:dark}
+.cari select option{color:#111}
+.dph span{color:var(--mist)}
+
+/* Tentang kami */
+.ab-card{background:rgba(10,47,59,.6);border-color:rgba(244,234,217,.18);border-radius:24px}
+.ab-card .ck{background:var(--pink);color:#2a0f06}
+.ab-facts b{font-family:var(--serif);color:var(--gold2);font-weight:400}
+
+/* Kartu paket (dibuat oleh kapal.json) */
+.card{background:var(--sand);border:0;border-radius:22px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.3);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 28px 54px rgba(0,0,0,.4)}
+.thumb{border-radius:14px}
+.tag{background:rgba(4,21,29,.82);border:0;color:var(--gold2);letter-spacing:.14em;font-weight:700}
+.card h3{font-family:var(--serif);font-weight:600;color:#10232d}
+.where{color:#5e6d73}
+.card .body .meta{margin-top:auto;border-top:1px solid rgba(16,35,45,.14);padding-top:12px}
+.price .price-old{color:#a4361f}
+.price strong{font-family:var(--serif);font-weight:600;color:#10232d}
+.more{color:#8a4a36;border-bottom:2px solid var(--pink2)}
+
+/* Rute perjalanan */
+.route-slide,.route-slide+.route-slide{background:linear-gradient(165deg,#10404d,var(--bay));border-radius:22px;border-color:rgba(244,234,217,.16)}
+.route-slide .route-stops b,.route-slide .stops b{font-family:var(--serif);font-weight:400;color:var(--pink)}
+.route-slide .eyebrow{color:var(--gold2)}
+@media (max-width:760px){
+  .route-tabs button[aria-selected="true"]{background:var(--pink);border-color:var(--pink);color:#2a0f06}
+}
+
+/* Langkah memesan + nota kertas */
+.step{border-top:2px solid var(--gold2)}
+.step::before{font-size:2.4rem;color:var(--pink);font-weight:400;line-height:1.1}
+.booking-next{position:relative;max-width:760px;background:var(--sand);color:#10232d;border:0;border-radius:6px 6px 22px 22px;padding:clamp(24px,4vw,40px);box-shadow:0 30px 70px rgba(0,0,0,.4);transform:rotate(-.4deg);margin-bottom:22px}
+.booking-next::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:radial-gradient(circle at 10px 0,var(--sand) 9px,transparent 10px) 0 0/20px 10px repeat-x}
+.booking-next h3{font-family:var(--serif);font-size:1.5rem}
+.booking-next p,.booking-next ul{color:#3d4d55}
+@media (max-width:600px){.booking-next{transform:none}}
+
+/* FAQ */
+summary{font-weight:600}
+summary::after{color:var(--pink)}
+.faq details{border-bottom-color:rgba(244,234,217,.2)}
+
+/* CTA, footer, dialog */
+.cta{background:radial-gradient(ellipse 60% 90% at 50% 100%,rgba(241,185,163,.32),transparent 70%),var(--bay)}
+.cta h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:400}
+footer.foot{background:#030f16;border-top:1px solid rgba(244,234,217,.14)}
+dialog.od{background:var(--sand)}
+dialog.od::backdrop{background:rgba(4,21,29,.74);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.od h2{font-family:var(--serif);font-weight:400}
+.panel .p-body h2{font-weight:400}
+
+@media (max-width:600px){
+  .logo{font-size:clamp(.9rem,4.2vw,1.05rem);letter-spacing:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero .eyebrow,.hero h1,.hero .lead,.facts,.cari,.hero-cta-note{animation:none}
+}
+
+
+/* ---- Rute: tab pil + garis titik-titik (sama seperti desain contoh) ---- */
+.rute{background:var(--bay);border-color:rgba(244,234,217,.12)}
+.route-tabs{display:flex!important;flex-wrap:wrap;gap:10px;margin:0 0 30px}
+.route-tabs button{min-height:48px;padding:10px 22px;border-radius:999px;border:1px solid rgba(244,234,217,.22);background:transparent;color:var(--sand);font:600 .98rem var(--sans);cursor:pointer;transition:background .2s,color .2s}
+.route-tabs button:hover{background:rgba(244,234,217,.08)}
+.route-tabs button[aria-selected="true"]{background:var(--sand);border-color:var(--sand);color:var(--deep)}
+.route-slides{display:block}
+.route-slide,.route-slide+.route-slide{background:transparent;border:0;box-shadow:none;padding:0}
+.route-slide-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,80px);align-items:start}
+.route-slide .sec-head{margin-bottom:0}
+.route-stops{list-style:none;position:relative;padding:0 0 0 34px;margin:0}
+.route-stops::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(180deg,var(--gold) 0 7px,transparent 7px 14px)}
+.route-stops li,.route-slide .route-stops li{display:block;position:relative;padding:0 0 28px;border:0}
+.route-stops li:last-child{padding-bottom:0}
+.route-stops li::before{content:"";position:absolute;left:-34px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bay);border:2px solid var(--pink)}
+.route-stops li>b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.route-stops h3{font-family:var(--serif);font-size:1.3rem;font-weight:600}
+.route-stops p{font-size:.98rem}
+.route-time{color:var(--gold2);font-weight:600}
+@media (max-width:900px){.route-slide-grid{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .route-tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-6px;padding:0 6px 6px;scrollbar-width:none}
+  .route-tabs button{white-space:nowrap;background:transparent;border-color:rgba(244,234,217,.22);color:var(--sand)}
+  .route-tabs button[aria-selected="true"]{background:var(--sand);border-color:var(--sand);color:var(--deep)}
+}
+[dir="rtl"] .route-stops{padding:0 34px 0 0}
+[dir="rtl"] .route-stops::before{left:auto;right:7px}
+[dir="rtl"] .route-stops li::before{left:auto;right:-34px}
+
+/* ---- Tombol pesan yang selalu tampil + animasi ---- */
+.kst-sticky{position:fixed;z-index:35;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px 0 26px;border:0;border-radius:999px;background:var(--pink);color:#2a0f06;font:700 1.02rem var(--sans);cursor:pointer;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.45);opacity:0;transform:translateY(18px);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1),background .2s;animation:kst-pulse 2.8s ease-out infinite}
+.kst-sticky.on{opacity:1;transform:none}
+.kst-sticky:hover{background:var(--pink2)}
+.kst-sticky:active{transform:scale(.97)}
+.kst-sticky svg{transition:transform .25s}
+.kst-sticky:hover svg{transform:translateX(4px)}
+.kst-sticky::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:kst-shine 5s ease-in-out infinite}
+body.lock .kst-sticky,.mnav.on~.kst-sticky{display:none}
+@keyframes kst-pulse{0%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 0 rgba(241,185,163,.6)}70%,100%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 20px rgba(241,185,163,0)}}
+@keyframes kst-shine{0%,62%{left:-60%}100%{left:130%}}
+@media (max-width:700px){
+  .kst-sticky{left:14px;right:14px;min-height:58px}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+}
+
+/* Muncul halus saat digulir */
+.kst-reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.kst-reveal.kst-in{opacity:1;transform:none}
+.booking-next.kst-reveal{transform:translateY(26px) rotate(-.4deg)}
+.booking-next.kst-reveal.kst-in{transform:rotate(-.4deg)}
+@media (max-width:600px){.booking-next.kst-reveal,.booking-next.kst-reveal.kst-in{transform:none}.booking-next.kst-reveal:not(.kst-in){transform:translateY(26px)}}
+
+/* Latar hero bergeser pelan */
+.hero{animation:kst-pan 26s ease-in-out infinite alternate}
+@keyframes kst-pan{from{background-position:0 0,0 0,50% 58%}to{background-position:0 0,0 0,50% 44%}}
+
+/* Formulir pesanan */
+dialog.od[open]{animation:kst-pop .38s cubic-bezier(.2,.8,.2,1)}
+dialog.od[open]::backdrop{animation:kst-fade .3s ease}
+@keyframes kst-pop{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes kst-fade{from{opacity:0}to{opacity:1}}
+.od label{display:block;font-weight:700;margin-bottom:4px}
+.od input,.od select,.od textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid #c9bfa9;border-radius:14px;background:#fff;color:#10232d;font:1rem var(--sans)}
+.od textarea{min-height:84px}
+.od input:focus,.od select:focus,.od textarea:focus{outline:3px solid var(--gold);outline-offset:1px}
+@media (prefers-reduced-motion:reduce){
+  .kst-sticky,.kst-sticky::after,.hero,dialog.od[open],dialog.od[open]::backdrop{animation:none}
+  .kst-sticky{transition:none}
+}
+.od label{text-transform:none;letter-spacing:0;font-size:1rem;font-weight:700;color:#10232d}
+
+/* ---- Tombol pesan: hanya ikon, bulat ---- */
+.kst-sticky{width:62px;height:62px;min-height:0;padding:0;right:18px;gap:0}
+.kst-sticky:hover svg{transform:scale(1.1) rotate(-6deg)}
+@media (max-width:700px){
+  .kst-sticky{left:auto;right:16px;min-height:0}
+  body{padding-bottom:0}
+}
+
+/* ---- Rute sehari (.stops) memakai gaya garis titik yang sama ---- */
+.stops{list-style:none;position:relative;padding:0 0 0 34px;margin:0}
+.stops::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(180deg,var(--gold) 0 7px,transparent 7px 14px)}
+.stops li,.route-slide .stops li{display:block;position:relative;padding:0 0 28px;border:0}
+.stops li:last-child{padding-bottom:0}
+.stops li::before{content:"";position:absolute;left:-34px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bay);border:2px solid var(--pink)}
+.stops li>b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.stops h3{font-family:var(--serif);font-size:1.3rem;font-weight:600;color:#f7f5ef}
+.stops p{font-size:.98rem;color:#dce6e8}
+[dir="rtl"] .stops{padding:0 34px 0 0}
+[dir="rtl"] .stops::before{left:auto;right:7px}
+[dir="rtl"] .stops li::before{left:auto;right:-34px}
+
+/* ---- Animasi lembut untuk rute ---- */
+.route-stops::after,.stops::after{content:"";position:absolute;left:3px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px 4px rgba(241,185,163,.55);opacity:0;animation:kst-sail 6s ease-in-out 1.4s infinite;pointer-events:none}
+[dir="rtl"] .route-stops::after,[dir="rtl"] .stops::after{left:auto;right:3px}
+@keyframes kst-sail{0%{top:6px;opacity:0}12%{opacity:.9}88%{opacity:.9}100%{top:calc(100% - 16px);opacity:0}}
+.route-slide:not([hidden]) .route-stops::before,.route-slide:not([hidden]) .stops::before{transform-origin:top;animation:kst-line 1s cubic-bezier(.3,.7,.2,1) both}
+.route-slide:not([hidden]) li{animation:kst-step .7s cubic-bezier(.2,.7,.2,1) both}
+.route-slide:not([hidden]) li:nth-child(1){animation-delay:.05s}
+.route-slide:not([hidden]) li:nth-child(2){animation-delay:.18s}
+.route-slide:not([hidden]) li:nth-child(3){animation-delay:.31s}
+.route-slide:not([hidden]) li:nth-child(4){animation-delay:.44s}
+.route-slide:not([hidden]) li:nth-child(5){animation-delay:.57s}
+.route-slide:not([hidden]) li:nth-child(6){animation-delay:.7s}
+.route-slide:not([hidden]) li:nth-child(n+7){animation-delay:.8s}
+.route-slide:not([hidden]) li::before{animation:kst-dot .6s cubic-bezier(.3,1.6,.5,1) both;animation-delay:inherit}
+.route-slide:not([hidden]) .sec-head{animation:kst-step .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes kst-line{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes kst-step{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes kst-dot{from{transform:scale(0)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){
+  .route-stops::after,.stops::after,.route-slide li,.route-slide li::before,.route-slide .sec-head,.route-stops::before,.stops::before{animation:none!important}
+}
