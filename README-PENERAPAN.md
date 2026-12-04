@@ -1,13 +1,22 @@
-# Cara menerapkan koreksi
+# Panduan menerapkan paket koreksi SEO
 
-Paket ini berisi 11 halaman HTML bahasa dan `kapal.json` yang sudah dikoreksi.
+ZIP ini adalah salinan proyek lengkap yang siap diperiksa dan diterapkan pada repositori GitHub Pages `darwin9415/Web-trip2`. Generator membuat 44 halaman paket statis (empat paket dalam 11 bahasa), menyelaraskan fallback paket pada beranda, dan membangun sitemap 55 URL.
 
-1. Cadangkan versi repo saat ini.
-2. Ekstrak isi ZIP ke root repositori `Web-trip2`, lalu izinkan penggantian file dengan nama yang sama.
-3. Periksa `git diff` sebelum menerbitkan.
-4. Commit perubahan ke branch `main`. Workflow GitHub Pages yang ada akan menerbitkan pembaruan.
-5. Setelah deploy, buka situs dalam mode privat atau hapus cache untuk memastikan teks terbaru tampil.
+## Sebelum menerbitkan
 
-Jangan terbitkan sebelum memastikan durasi City Tour sekitar 8 jam memang sesuai layanan operator. Jika durasi aslinya berbeda, perbarui `kapal.json` di semua bahasa sebelum deploy.
+1. Cadangkan atau buat branch baru dari versi repositori saat ini.
+2. Ekstrak isi ZIP ke root repositori `Web-trip2`, dengan struktur folder tetap dipertahankan.
+3. Jalankan `python3 scripts/build_seo_pages.py`, lalu `python3 scripts/validate_seo_output.py` dari root.
+4. Periksa `git diff` dan pastikan tidak ada perubahan yang tidak diinginkan pada isi komersial.
+5. Commit perubahan ke branch `main` setelah setuju. GitHub Actions akan membangun ulang halaman dan menerbitkan GitHub Pages.
+6. Setelah workflow berhasil, buka URL beranda, beberapa halaman detail, `robots.txt`, dan `sitemap.xml` melalui browser atau jendela privat.
 
-File dalam paket: `index.html`, `en.html`, `zh.html`, `ms.html`, `ru.html`, `es.html`, `pt.html`, `it.html`, `de.html`, `fr.html`, `ar.html`, dan `kapal.json`.
+Isi ini tidak mengubah harga yang ditetapkan, nomor WhatsApp `6285337591753`, biaya resmi, fasilitas, atau kebijakan pembatalan. Generator hanya menampilkan promo sesuai nominal yang telah berlaku dan memastikan City Tour tidak salah terklasifikasi karena nama terjemahannya.
+
+## Setelah deploy
+
+- Pastikan Search Console sudah memverifikasi properti situs, lalu kirim `https://darwin9415.github.io/Web-trip2/sitemap.xml` dan periksa halaman contoh dengan URL Inspection. Google menentukan sendiri apakah/kapankah URL diindeks.
+- Jika bisnis memenuhi syarat, pemilik dapat mengelola Google Business Profile memakai informasi bisnis yang benar dan terverifikasi. Jangan menambahkan alamat, ulasan, jam, atau klaim yang belum dipastikan.
+- Ukur halaman beranda dan paket lewat PageSpeed Insights, lalu pantau impresi, klik, kueri, dan halaman di Search Console sebelum memilih optimasi lanjutan.
+
+Jangan mengedit file di `packages/` sebagai sumber utama; file tersebut dihasilkan dari `kapal.json` saat build. Ubah `kapal.json`, jalankan generator, dan validasi ulang.

@@ -1,35 +1,36 @@
-# Komodo Season Trip – Web Publik (11 bahasa)
+# Komodo Season Trip — situs statis multibahasa
 
-Halaman per bahasa (semua ada di folder yang sama, tanpa subfolder):
-index.html (Indonesia), en.html, zh.html, ms.html, ru.html, es.html, pt.html, it.html, de.html, fr.html, ar.html
+Situs publik GitHub Pages ini memiliki 11 beranda bahasa dan 44 halaman detail paket statis yang dihasilkan dari `kapal.json`.
 
-Berkas lain:
-- kapal.json : data paket, harga, nomor WhatsApp, dan terjemahan paket. Diperbarui lewat admin.
-- kontak.json : info usaha di footer (email, Instagram, alamat, izin usaha). Kosong = tidak tampil. Lihat contoh di bawah.
-- hero.webp, bg.webp : foto latar.
-- pukaya-*.webp, halfday-*.webp, citytour-*.webp, charter-*.webp : foto galeri paket.
-- robots.txt : mengizinkan mesin pencari dan menunjuk ke sitemap.
-- sitemap.xml : daftar URL publik untuk mesin pencari.
-- set-base-url.sh : mengganti alamat situs di semua berkas (lihat bawah).
+Alamat publik saat ini: <https://darwin9415.github.io/Web-trip2/>
 
-Alamat situs saat ini: https://darwin9415.github.io/Komodo-season-trip2/
-Canonical, hreflang, og:url, og:image, sitemap.xml, dan robots.txt memakai alamat ini. Gambar preview sosial adalah `og-komodo.jpg` (JPEG) supaya lebih kompatibel saat tautan dibagikan.
-Jika situs dipindah ke alamat lain, jalankan satu perintah:
+## Struktur penting
 
-    sh set-base-url.sh https://alamat-baru.example/
+- `index.html`, `en.html`, `zh.html`, `ms.html`, `ru.html`, `es.html`, `pt.html`, `it.html`, `de.html`, `fr.html`, `ar.html`: beranda per bahasa.
+- `kapal.json`: sumber data paket, harga, nomor WhatsApp, fasilitas, itinerary, kebijakan, dan terjemahan.
+- `packages/`: halaman statis detail paket, satu halaman per paket dan bahasa.
+- `scripts/build_seo_pages.py`: menyelaraskan fallback paket pada beranda, metadata, robots/sitemap, dan membangun halaman detail.
+- `scripts/validate_seo_output.py`: memeriksa canonical, hreflang, sitemap, structured data, tautan pemesanan, dan harga tampilan.
+- `.github/workflows/static.yml`: menjalankan generator dan validasi sebelum menerbitkan ke GitHub Pages.
+- `package-pages.css`: tampilan responsif halaman detail, termasuk dukungan tata letak Arab.
+- `kontak.json`: informasi kontak yang digunakan footer; kosong berarti tidak ditampilkan.
+- `og-komodo.jpg`, `hero.webp`, `bg.webp`, serta berkas gambar lain: aset situs.
 
-Isi kontak.json (hapus bagian yang tidak dipakai; "h" boleh kosong, harus diawali https://, mailto:, atau tel:):
+## Membuat dan menguji halaman
 
-    {"items":[
-      {"l":"Email","t":"halo@contoh.com","h":"mailto:halo@contoh.com"},
-      {"l":"Instagram","t":"@akun_anda","h":"https://instagram.com/akun_anda"},
-      {"l":"Alamat","t":"Jl. ..., Labuan Bajo, NTT"},
-      {"l":"Izin usaha","t":"NIB / nomor izin Anda"}
-    ]}
+Dengan Python 3.12 atau yang lebih baru, jalankan dari root repositori:
 
-Catatan SEO:
-1. Daftarkan situs di Google Search Console, lalu kirim sitemap:
-   https://darwin9415.github.io/Komodo-season-trip2/sitemap.xml
-2. Tag canonical dan hreflang tertulis tetap di setiap halaman (bukan dibuat skrip). Ubah dengan set-base-url.sh. Setiap halaman juga memiliki Open Graph dan Twitter Card untuk pratinjau tautan.
-3. Pengindeksan tidak dijamin langsung; setelah GitHub Pages memperbarui situs, gunakan URL Inspection di Search Console untuk meminta perayapan halaman utama.
-4. Paket baru yang ditambah lewat admin tampil dalam bahasa Indonesia di halaman bahasa lain sampai terjemahannya ditambahkan. Halaman fr dan ar memakai teks paket berbahasa Inggris sampai terjemahan paketnya ada di kapal.json.
+```sh
+python3 scripts/build_seo_pages.py
+python3 scripts/validate_seo_output.py
+```
+
+Workflow GitHub Actions menjalankan kedua langkah tersebut saat perubahan didorong ke branch `main`, lalu menerbitkan isi repositori ke GitHub Pages. Halaman di `packages/` juga disertakan dalam salinan proyek.
+
+Jika alamat situs berubah, jalankan `sh set-base-url.sh https://alamat-baru.example/`, kemudian jalankan ulang generator dan validator. Periksa hasil `git diff` sebelum menerbitkan.
+
+## Catatan pemilik situs
+
+Sitemap setelah koreksi berada di <https://darwin9415.github.io/Web-trip2/sitemap.xml>. Setelah deploy, pemilik dapat memverifikasi properti di Google Search Console dan mengirim sitemap tersebut; pengindeksan tetap diputuskan oleh Google. Bila bisnis memenuhi syarat, lengkapi Google Business Profile dengan data, area layanan, jam, foto, dan ulasan yang benar-benar milik usaha. Jangan menambahkan alamat atau klaim yang belum terverifikasi. Pantau performa melalui Search Console dan ukur halaman dengan PageSpeed Insights sebelum memilih optimasi performa.
+
+Informasi komersial—harga yang ditetapkan, nomor WhatsApp, biaya resmi, fasilitas, dan kebijakan pembatalan—harus ditinjau sebelum perubahan konten. Perubahan SEO dalam paket ini tidak dimaksudkan untuk mengubah ketentuan tersebut.
