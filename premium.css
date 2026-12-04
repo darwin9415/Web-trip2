@@ -631,3 +631,64 @@ dialog.od[open]::backdrop{animation:kst-fade .3s ease}
 @media (prefers-reduced-motion:reduce){
   .route-stops::after,.stops::after,.route-slide li,.route-slide li::before,.route-slide .sec-head,.route-stops::before,.stops::before{animation:none!important}
 }
+
+
+/* Kartu paket: bedakan tombol ringkasan cepat dari tautan halaman detail penuh. */
+.meta {
+  grid-template-columns: minmax(0, 1fr) minmax(100px, .8fr);
+  align-items: center;
+  gap: 12px;
+}
+.card-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
+}
+.card-actions .quick-view,
+.card-actions .full-detail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 9px 10px;
+  border: 1px solid rgba(16, 35, 45, .16);
+  border-radius: 999px;
+  background: var(--bay2);
+  color: var(--sand);
+  font: 600 .78rem/1.25 var(--sans);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .18s ease, transform .18s ease, border-color .18s ease;
+}
+.card-actions .quick-view:hover {
+  background: var(--bay);
+  transform: translateY(-1px);
+}
+.card-actions .full-detail {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: #2a0f06;
+}
+.card-actions .full-detail:hover {
+  border-color: var(--pink2);
+  background: var(--pink2);
+  transform: translateY(-1px);
+}
+.card-actions .quick-view:focus-visible,
+.card-actions .full-detail:focus-visible {
+  outline: 3px solid var(--gold2);
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  .meta { grid-template-columns: minmax(0, 1fr); }
+  .card-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-actions .quick-view,
+  .card-actions .full-detail { min-height: 44px; padding-inline: 8px; font-size: .8rem; }
+}
+@media (max-width: 340px) {
+  .card-actions { grid-template-columns: minmax(0, 1fr); }
+}
