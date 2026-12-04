@@ -692,3 +692,19 @@ dialog.od[open]::backdrop{animation:kst-fade .3s ease}
 @media (max-width: 340px) {
   .card-actions { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Kartu paket bisa diketuk seluruhnya untuk membuka detail. */
+.card { cursor: pointer; }
+
+/* Layar kecil: harga di kiri, tombol di kanan. */
+@media (max-width: 600px) {
+  .meta { grid-template-columns: minmax(0, 1fr) minmax(132px, .9fr); align-items: end; gap: 10px; }
+  .card-actions { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Menu bahasa: teks terang di latar gelap; item aktif/hover tetap gelap di latar terang. */
+.lang[open] ul a { color: #f4ead9; }
+.lang[open] ul a:hover,
+.lang[open] ul a:focus-visible,
+.lang[open] ul a[aria-current] { color: #10232d; }
+.lang li a { white-space: nowrap; }

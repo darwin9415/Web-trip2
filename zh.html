@@ -523,7 +523,7 @@ body.nav-open{overflow:hidden}
 .booking-next{padding:20px 18px}
 .booking-next ul{padding-inline-start:1.1rem}
 </style>
-<link rel="stylesheet" href="premium.css?v=6">
+<link rel="stylesheet" href="premium.css?v=7">
 <meta name="twitter:title" content="拉布安巴霍出发科莫多岛旅游｜Komodo Season Trip">
 <meta name="twitter:description" content="科莫多国家公园旅游，拉布安巴焦出发：豪华快艇一日游、卡龙岛日落半日游、私人包船及朗科洞穴城市游。小团出行，可通过 WhatsApp 预订。">
 <meta name="twitter:image" content="https://darwin9415.github.io/Web-trip2/og-komodo.jpg">
@@ -798,7 +798,7 @@ function closeBoat(){
 }
 ['input','change'].forEach(function(ev){dateSel.addEventListener(ev,function(){$('p-dph').classList.toggle('has',!!dateSel.value);if(current)updateWA()})});
 overlay.addEventListener('click',closeBoat);
-function pick(e){var b=e.target.closest('button[data-open]');return b?+b.dataset.open:null}
+function pick(e){if(e.target.closest('a'))return null;var c=e.target.closest('.card[data-i]');return c?+c.dataset.i:null}
 $('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});
 document.addEventListener('keydown',function(e){
   if(!panel.classList.contains('on')||$('od').open)return;
