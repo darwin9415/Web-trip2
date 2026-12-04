@@ -714,19 +714,16 @@ function normPhone(v){var s=String(v).trim(),plus=s.charAt(0)==='+',d=s.replace(
 function norm(b,i){b=applySalePrice(b);b.t='t'+((i%3)+1);b.i=b.ik==='phinisi'?SHIP:(b.ik==='darat'?CAR:BOAT);return b}
 function waLink(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
 
-var PACKAGE_SLUGS=["one-day-trip-komodo", "half-day-kelor-manjarite-kalong", "private-charter-speedboat", "city-tour-labuan-bajo"];var DETAIL_LINK_LABELS={"id":"Itinerary lengkap","en":"Full itinerary","zh":"查看完整行程","ms":"Lihat itinerari penuh","ru":"Полный маршрут","es":"Itinerario completo","pt":"Roteiro completo","it":"Itinerario completo","de":"Vollständiger Reiseplan","fr":"Itinéraire complet","ar":"البرنامج الكامل"};
 /* ---------- render ---------- */
 function mount(){
   $('cards').innerHTML=BOATS.map(function(b0,i){
     var b=loc(b0);var th=b.img?' has-photo'+(b.fit==='contain'?' fit-contain':'')+'" style="background-image:url('+b.img+')':'';
     var sc=String(b.s||'').split(' · ');
-    var detailLabel=DETAIL_LINK_LABELS[LANG]||DETAIL_LINK_LABELS.en;
-    var detailHref='./packages/'+PACKAGE_SLUGS[i]+'-'+LANG+'.html';
     return '<article class="card" data-i="'+i+'">'+
       '<div class="thumb '+b.t+th+'">'+(b.tag?'<span class="tag">'+esc(b.tag)+'</span>':'')+b.i+'</div>'+
       '<div class="body"><h3>'+esc(b.n)+'</h3><p class="where">'+esc(b.w)+'</p>'+
       (b.s?'<div class="score"><b>'+esc(sc[0])+'</b> '+esc(sc[1]||'')+(b.r?' · '+esc(b.r)+' ulasan':'')+'</div>':'')+
-      '<div class="meta"><div class="price">'+(b.pu?'<small>'+esc(T.from)+'</small>':'')+(b.oldp?'<del class="price-old">'+esc(b.oldp)+'</del>':'')+'<strong>'+esc(b.p)+'</strong>'+(b.pu?'<em> / '+esc(b.pu)+'</em>':'')+'</div><div class="card-actions"><button type="button" class="quick-view" data-open="'+i+'" aria-label="'+esc(T.view+' '+b.n)+'">'+esc(T.view)+'</button><a class="full-detail" href="'+detailHref+'" aria-label="'+esc(detailLabel+' '+b.n)+'">'+esc(detailLabel)+'</a></div></div></div></article>';
+      '<div class="meta"><div class="price">'+(b.pu?'<small>'+esc(T.from)+'</small>':'')+(b.oldp?'<del class="price-old">'+esc(b.oldp)+'</del>':'')+'<strong>'+esc(b.p)+'</strong>'+(b.pu?'<em> / '+esc(b.pu)+'</em>':'')+'</div><div class="card-actions"><button type="button" class="quick-view" data-open="'+i+'" aria-label="'+esc(T.view+' '+b.n)+'">'+esc(T.view)+'</button></div></div></div></article>';
   }).join('');
   $('h-pkg').innerHTML=BOATS.map(function(b,i){return '<option value="'+i+'">'+esc(loc(b).n)+'</option>'}).join('');
 }
