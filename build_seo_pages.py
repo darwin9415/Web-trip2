@@ -415,11 +415,17 @@ function applyWA(){'''
     doc = mount_pattern.sub("var FULL_LABEL=" + json.dumps(FULL_LABELS[lang], ensure_ascii=False) + ";\n" + new_mount, doc, count=1)
 
     old_events = "function pick(e){var c=e.target.closest('.card[data-i]');return c?+c.dataset.i:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});\n$('cards').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){var i=pick(e);if(i!==null){e.preventDefault();openBoat(i)}}});"
-    new_events = "function pick(e){var b=e.target.closest('button[data-open]');return b?+b.dataset.open:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});"
-    if old_events in doc:
-        doc = doc.replace(old_events, new_events, 1)
-    elif new_events not in doc:
-        raise ValueError(f"Could not find card event handlers in {path.name}")
+    button_events = "function pick(e){var b=e.target.closest('button[data-open]');return b?+b.dataset.open:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});"
+    # Seluruh kartu bisa diketuk untuk membuka panel detail (sama seperti tombol
+    # "Lihat detail"); tautan "Itinerary lengkap" tetap menuju halaman paketnya.
+    new_events = "function pick(e){if(e.target.closest('a'))return null;var c=e.target.closest('.card[data-i]');return c?+c.dataset.i:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});"
+    for previous in (old_events, button_events):
+        if previous in doc:
+            doc = doc.replace(previous, new_events, 1)
+            break
+    else:
+        if new_events not in doc:
+            raise ValueError(f"Could not find card event handlers in {path.name}")
     path.write_text(doc, encoding="utf-8")
 
 
