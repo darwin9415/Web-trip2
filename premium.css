@@ -693,18 +693,164 @@ dialog.od[open]::backdrop{animation:kst-fade .3s ease}
   .card-actions { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Kartu paket bisa diketuk seluruhnya untuk membuka detail. */
-.card { cursor: pointer; }
 
-/* Layar kecil: harga di kiri, tombol di kanan. */
-@media (max-width: 600px) {
-  .meta { grid-template-columns: minmax(0, 1fr) minmax(132px, .9fr); align-items: end; gap: 10px; }
-  .card-actions { grid-template-columns: minmax(0, 1fr); }
+/* =====================================================================
+   v3 — Tema "Laut & Emas" (krem, teal laut, emas, tombol merah-koral)
+   Hanya mengubah warna. Struktur, data (kapal.json), terjemahan, formulir,
+   skrip pesanan, dan SEO tetap sama di semua 11 halaman bahasa.
+   Psikologi: teal = tenang & tepercaya | krem = hangat & bersih |
+   emas = premium (keberuntungan/kemakmuran) | merah-koral = ajakan bertindak
+   (merah = warna hoki dalam tradisi Tionghoa).
+   ===================================================================== */
+:root{
+  --cream:#FFF8EC; --cream2:#FBF0DB;
+  --teal:#0F8B8D; --teal-deep:#0B6E70;
+  --navy:#0B3C49; --navy2:#0B4A55;
+  --gold:#E8B04A; --gold2:#F3CD83; --gold-ink:#946614;
+  --coral:#D9441F; --coral2:#BF3716;
+  --ink:#0B3C49; --muted:#456A72; --line:#E8DCC2;
+  --deep:#0B3C49; --bay:#0B4A55; --bay2:#0B6E70;
+  --sand:#FFF8EC; --mist:#456A72;
+  --pink:#E8B04A; --pink2:#F3CD83;
+  --ivory:#FFF8EC; --stone:#FBF0DB; --sea:#0B6E70; --sea-deep:#085659;
+}
+::selection{background:var(--gold2);color:var(--ink)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.hero :focus-visible,.rute :focus-visible,.cta :focus-visible,footer.foot :focus-visible,.top :focus-visible{outline-color:var(--gold2)}
+
+/* Halaman: krem hangat dengan foto latar yang sangat samar */
+html body{background:var(--cream);color:var(--ink)}
+body::before{background:linear-gradient(rgba(255,248,236,.93),rgba(255,248,236,.97)),url("bg.webp") center/cover no-repeat}
+
+/* Header: putih di atas foto, krem kaca saat digulir */
+.logo i{background:var(--gold)}
+nav.menu a:hover{color:var(--gold2);border-color:var(--gold)}
+.scrolled header.top{background:rgba(255,248,236,.93);border-bottom-color:rgba(11,60,73,.12);box-shadow:0 6px 24px rgba(11,60,73,.08)}
+.scrolled header.top .logo,.scrolled header.top nav.menu a{color:var(--ink);text-shadow:none}
+.scrolled header.top nav.menu a:hover{color:var(--coral);border-color:var(--coral)}
+.scrolled header.top .lang summary,.scrolled header.top .nav-toggle{color:var(--ink);border-color:rgba(11,60,73,.28);background:rgba(11,60,73,.05)}
+.lang[open] ul,.lang ul{background:#fff;color:var(--ink);border:1px solid rgba(11,60,73,.12)}
+.lang li a:hover,.lang li a[aria-current]{background:var(--cream2)}
+
+/* Hero: foto laut dengan nuansa teal */
+.hero{background-image:
+  linear-gradient(90deg,rgba(7,48,58,.84) 0%,rgba(11,60,73,.5) 55%,rgba(15,139,141,.12) 100%),
+  linear-gradient(180deg,rgba(7,48,58,.5) 0%,rgba(7,48,58,0) 36%,rgba(7,48,58,0) 58%,rgba(7,48,58,.72) 100%),
+  url("hero.webp")}
+.hero h1 em{color:var(--gold2)}
+.hero .eyebrow,.hero-cta-note strong,.facts div b{color:var(--gold2)}
+
+/* Kotak cek ketersediaan: krem terang, tombol merah-koral */
+.cari{--line:rgba(11,60,73,.14);background:rgba(255,248,236,.96);border:1px solid rgba(232,176,74,.65);color:var(--ink);box-shadow:0 24px 60px rgba(7,48,58,.38)}
+.cari label,.dph span{color:var(--muted)}
+.cari input,.cari select{color:var(--ink);color-scheme:light}
+.cari select option{color:#111}
+.dph:not(.has) input:not(:focus){color:transparent}
+
+/* Tombol ajakan bertindak: merah-koral (warna hoki + dorongan beraksi) */
+.btn,.cari .btn,.card-actions .full-detail{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn:hover,.cari .btn:hover,.card-actions .full-detail:hover{background:var(--coral2);border-color:var(--coral2);color:#fff}
+.btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
+.btn.ghost:hover{background:rgba(255,248,236,.14)}
+a.btn[data-wa],#p-wa,#o-wa{background:var(--coral)!important;color:#fff!important}
+a.btn[data-wa]:hover,#p-wa:hover,#o-wa:hover{background:var(--coral2)!important}
+.kst-sticky{background:var(--coral);color:#fff}
+.kst-sticky:hover{background:var(--coral2)}
+@keyframes kst-pulse{
+  0%{box-shadow:0 14px 34px rgba(11,60,73,.4),0 0 0 0 rgba(217,68,31,.55)}
+  70%,100%{box-shadow:0 14px 34px rgba(11,60,73,.4),0 0 0 20px rgba(217,68,31,0)}
 }
 
-/* Menu bahasa: teks terang di latar gelap; item aktif/hover tetap gelap di latar terang. */
-.lang[open] ul a { color: #f4ead9; }
-.lang[open] ul a:hover,
-.lang[open] ul a:focus-visible,
-.lang[open] ul a[aria-current] { color: #10232d; }
-.lang li a { white-space: nowrap; }
+/* Judul & teks di atas krem */
+.eyebrow,#paket .eyebrow,#cara .eyebrow,#faq .eyebrow{color:var(--gold-ink)}
+.hero .eyebrow,.rute .eyebrow,.route-slide .eyebrow,.cta .eyebrow{color:var(--gold2)}
+.pil h3,.sec-head h2,.step h3,summary{color:var(--ink)}
+.pil p,.sec-head p,.note,.step p,details p{color:var(--muted)}
+.pil b,.step::before{color:var(--coral)}
+.pil,.step{border-top-color:var(--gold)}
+details,.faq details{border-bottom-color:rgba(11,60,73,.16)}
+summary::after{color:var(--coral)}
+.lang summary::after{color:inherit}
+
+/* Tentang kami */
+.about{color:var(--ink)}
+.ab-text h2{color:var(--ink)}
+.ab-text p{color:var(--muted)}
+.ab-facts{border-top-color:rgba(11,60,73,.16)}
+.ab-facts b{color:var(--teal-deep)}
+.ab-facts span{color:var(--muted)}
+.ab-card{background:#fff;border:1px solid rgba(232,176,74,.6);box-shadow:0 18px 44px rgba(11,60,73,.12);-webkit-backdrop-filter:none;backdrop-filter:none}
+.ab-card h3,.ab-card li b{color:var(--ink)}
+.ab-card li{border-top-color:rgba(11,60,73,.12)}
+.ab-card li p{color:var(--muted)}
+.ab-card .ck{background:var(--teal-deep);color:#fff}
+
+/* Kartu paket */
+.card{background:#fff;border:1px solid rgba(232,176,74,.35);box-shadow:0 14px 34px rgba(11,60,73,.12)}
+.card:hover{box-shadow:0 24px 50px rgba(11,60,73,.22)}
+.tag{background:rgba(11,60,73,.84);color:var(--gold2)}
+.card h3,.price strong{color:var(--ink)}
+.where,.price small,.price em{color:var(--muted)}
+.card .body .meta{border-top-color:rgba(11,60,73,.12)}
+.more{color:var(--coral);border-bottom-color:var(--gold)}
+.card-actions .quick-view{background:var(--teal-deep);border-color:var(--teal-deep);color:#fff}
+.card-actions .quick-view:hover{background:var(--navy)}
+
+/* Rute perjalanan: panel teal laut dengan aksen emas */
+.rute{background:linear-gradient(160deg,#0B3C49 0%,#0B5A63 62%,#0F7F82 130%);border-color:rgba(232,176,74,.4)}
+.rute h2,.rute h3,.rute .sec-head h2,.route-slide .sec-head h2,.stops h3,.route-stops h3{color:var(--cream)}
+.rute .sec-head p,.rute p,.stops p,.route-stops p{color:rgba(255,248,236,.88)}
+.route-tabs button{border-color:rgba(255,248,236,.32);color:var(--cream)}
+.route-tabs button:hover{background:rgba(255,248,236,.1)}
+.route-tabs button[aria-selected="true"],
+.route-tabs button[aria-selected="true"]:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+@media (max-width:760px){
+  .route-tabs button{border-color:rgba(255,248,236,.32);color:var(--cream)}
+  .route-tabs button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+}
+.route-stops li::before,.stops li::before{background:var(--navy);border-color:var(--gold)}
+.route-stops::after,.stops::after{background:var(--gold);box-shadow:0 0 14px 4px rgba(232,176,74,.55)}
+.route-slide .route-stops b,.route-slide .stops b,.route-time{color:var(--gold2)}
+
+/* Cara memesan + nota */
+.booking-next{background:#fff;color:var(--ink);border:1px solid rgba(232,176,74,.6);box-shadow:0 18px 44px rgba(11,60,73,.14)}
+.booking-next::after{background:radial-gradient(circle at 10px 0,#fff 9px,transparent 10px) 0 0/20px 10px repeat-x}
+.booking-next h3{color:var(--ink)!important}
+.booking-next p,.booking-next ul{color:var(--muted)}
+
+/* CTA & footer */
+.cta{background:radial-gradient(ellipse 60% 90% at 50% 100%,rgba(243,205,131,.16),transparent 70%),linear-gradient(140deg,#0B3C49,#0B6E70);color:#fff}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,248,236,.92)}
+footer.foot{background:#072F3A;color:rgba(255,248,236,.86);border-top:2px solid var(--gold)}
+.foot a:hover{color:var(--gold2)}
+.foot .copy{border-top-color:rgba(255,248,236,.16)}
+
+/* Panel detail & formulir pesanan */
+dialog.od{background:var(--cream)}
+dialog.od::backdrop{background:rgba(7,48,58,.7)}
+.od .o-boat,.p-score b{color:var(--gold-ink)}
+.od input:focus,.od select:focus,.od textarea:focus{outline:3px solid var(--gold)}
+.callout{background:var(--cream2)}
+.warn,.acc[open]>summary{background:var(--cream2)}
+.acc.yes .ilist li::before{color:var(--teal-deep)}
+.p-close:hover{border-color:var(--gold)}
+
+
+/* =====================================================================
+   v4 — 3D (scene3d.js): hero laut 3D + peta rute 3D. Dipakai hanya jika
+   WebGL2 aktif; jika tidak, foto hero dan tampilan lama tetap dipakai.
+   ===================================================================== */
+.k3d-hero{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block;pointer-events:none}
+.hero.k3d{animation:none;background-image:
+  radial-gradient(circle at 72% 43%,rgba(255,236,190,.95),rgba(243,205,131,.4) 12%,transparent 30%),
+  linear-gradient(180deg,#0B3C49 0%,#0F7F86 24%,#F3CD83 40%,#F7D9A0 45%,#8FD3CB 53%,#0F8B8D 100%)}
+.hero.k3d::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(7,48,58,.78),rgba(7,48,58,.32) 58%,transparent)}
+@media (max-width:700px){.hero.k3d::after{background:linear-gradient(180deg,rgba(7,48,58,.72),rgba(7,48,58,.5))}}
+.hero.k3d .wrap{z-index:2}
+.k3d-route{position:sticky;top:84px;z-index:6;height:clamp(190px,34vh,320px);margin:0 0 22px;border-radius:24px;overflow:hidden;border:1px solid rgba(232,176,74,.55);background:linear-gradient(180deg,#0B3C49 0%,#0F7F86 38%,#F3CD83 56%,#8FD3CB 62%,#0F8B8D 100%);box-shadow:0 14px 36px rgba(0,0,0,.3)}
+.k3d-route[hidden]{display:none}
+.k3d-route canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.k3d-cap{position:absolute;left:16px;right:16px;bottom:12px;display:flex;gap:10px;align-items:baseline;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.k3d-cap b{font:600 1.6rem var(--serif);color:var(--gold2)}
+.k3d-cap span{font:600 1.1rem var(--serif)}
