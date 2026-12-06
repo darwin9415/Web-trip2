@@ -23,6 +23,20 @@ SLUGS = [
     "private-charter-speedboat",
     "city-tour-labuan-bajo",
 ]
+# Label tombol di kartu paket yang menuju halaman detail statis di packages/.
+FULL_LABELS = {
+    "id": "Itinerary lengkap",
+    "en": "Full itinerary",
+    "zh": "完整行程",
+    "ms": "Itinerari lengkap",
+    "ru": "Полный маршрут",
+    "es": "Itinerario completo",
+    "pt": "Roteiro completo",
+    "it": "Itinerario completo",
+    "de": "Vollständige Reiseroute",
+    "fr": "Itinéraire complet",
+    "ar": "البرنامج الكامل",
+}
 
 HOME_TITLES = {
     "id": "Paket Wisata Komodo dari Labuan Bajo | Komodo Season Trip",
@@ -265,7 +279,7 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(meta_description)}">
   <meta name="twitter:image" content="{e(image)}">
-  <link rel="stylesheet" href="../package-pages.css?v=7">
+  <link rel="stylesheet" href="../package-pages.css">
   <script type="application/ld+json">{ld1}</script>
   <script type="application/ld+json">{ld2}</script>
 </head>
@@ -370,16 +384,17 @@ def sync_homepage(lang: str) -> None:
 
     # Build a compact, fully localized no-JS fallback from the current package data.
     data = json.loads((ROOT / "kapal.json").read_text(encoding="utf-8"))
-    fallback = [merged_package(b, lang) for b in data["boats"]]
+    fallback = [dict(merged_package(b, lang), slug=SLUGS[i]) for i, b in enumerate(data["boats"])]
     fallback_json = json.dumps(fallback, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     boats_pattern = re.compile(r"var BOATS=\[.*?\];", re.S)
     if not boats_pattern.search(doc):
         raise ValueError(f"Could not find embedded BOATS fallback in {path.name}")
     doc = boats_pattern.sub(lambda _: "var BOATS=" + fallback_json + ";", doc, count=1)
 
-    # Remove the former full-itinerary card-link declarations; package pages remain
-    # available through their direct URLs and the sitemap.
+    # Kartu paket menautkan ke halaman detail statis ("Itinerary lengkap"). Hapus
+    # deklarasi lama lebih dulu supaya build tetap idempoten.
     doc = re.sub(r"var PACKAGE_SLUGS=.*?;\n", "", doc, count=1)
+    doc = re.sub(r"var FULL_LABEL=.*?;\n", "", doc, count=1)
 
     new_mount = r'''function mount(){
   $('cards').innerHTML=BOATS.map(function(b0,i){
@@ -389,7 +404,7 @@ def sync_homepage(lang: str) -> None:
       '<div class="thumb '+b.t+th+'">'+(b.tag?'<span class="tag">'+esc(b.tag)+'</span>':'')+b.i+'</div>'+
       '<div class="body"><h3>'+esc(b.n)+'</h3><p class="where">'+esc(b.w)+'</p>'+
       (b.s?'<div class="score"><b>'+esc(sc[0])+'</b> '+esc(sc[1]||'')+(b.r?' · '+esc(b.r)+' ulasan':'')+'</div>':'')+
-      '<div class="meta"><div class="price">'+(b.pu?'<small>'+esc(T.from)+'</small>':'')+(b.oldp?'<del class="price-old">'+esc(b.oldp)+'</del>':'')+'<strong>'+esc(b.p)+'</strong>'+(b.pu?'<em> / '+esc(b.pu)+'</em>':'')+'</div><div class="card-actions"><button type="button" class="quick-view" data-open="'+i+'" aria-label="'+esc(T.view+' '+b.n)+'">'+esc(T.view)+'</button></div></div></div></article>';
+      '<div class="meta"><div class="price">'+(b.pu?'<small>'+esc(T.from)+'</small>':'')+(b.oldp?'<del class="price-old">'+esc(b.oldp)+'</del>':'')+'<strong>'+esc(b.p)+'</strong>'+(b.pu?'<em> / '+esc(b.pu)+'</em>':'')+'</div><div class="card-actions"><button type="button" class="quick-view" data-open="'+i+'" aria-label="'+esc(T.view+' '+b.n)+'">'+esc(T.view)+'</button>'+(b0.slug?'<a class="full-detail" href="packages/'+b0.slug+'-'+LANG+'.html" aria-label="'+esc(FULL_LABEL+' '+b.n)+'">'+esc(FULL_LABEL)+'</a>':'')+'</div></div></div></article>';
   }).join('');
   $('h-pkg').innerHTML=BOATS.map(function(b,i){return '<option value="'+i+'">'+esc(loc(b).n)+'</option>'}).join('');
 }
@@ -397,14 +412,20 @@ function applyWA(){'''
     mount_pattern = re.compile(r"function mount\(\)\{.*?function applyWA\(\)\{", re.S)
     if not mount_pattern.search(doc):
         raise ValueError(f"Could not find mount() in {path.name}")
-    doc = mount_pattern.sub(new_mount, doc, count=1)
+    doc = mount_pattern.sub("var FULL_LABEL=" + json.dumps(FULL_LABELS[lang], ensure_ascii=False) + ";\n" + new_mount, doc, count=1)
 
     old_events = "function pick(e){var c=e.target.closest('.card[data-i]');return c?+c.dataset.i:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});\n$('cards').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){var i=pick(e);if(i!==null){e.preventDefault();openBoat(i)}}});"
-    new_events = "function pick(e){var b=e.target.closest('button[data-open]');return b?+b.dataset.open:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});"
-    if old_events in doc:
-        doc = doc.replace(old_events, new_events, 1)
-    elif new_events not in doc:
-        raise ValueError(f"Could not find card event handlers in {path.name}")
+    button_events = "function pick(e){var b=e.target.closest('button[data-open]');return b?+b.dataset.open:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});"
+    # Seluruh kartu bisa diketuk untuk membuka panel detail (sama seperti tombol
+    # "Lihat detail"); tautan "Itinerary lengkap" tetap menuju halaman paketnya.
+    new_events = "function pick(e){if(e.target.closest('a'))return null;var c=e.target.closest('.card[data-i]');return c?+c.dataset.i:null}\n$('cards').addEventListener('click',function(e){var i=pick(e);if(i!==null)openBoat(i)});"
+    for previous in (old_events, button_events):
+        if previous in doc:
+            doc = doc.replace(previous, new_events, 1)
+            break
+    else:
+        if new_events not in doc:
+            raise ValueError(f"Could not find card event handlers in {path.name}")
     path.write_text(doc, encoding="utf-8")
 
 
