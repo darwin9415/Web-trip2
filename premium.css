@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
 :root {
   --navy: #071923;
@@ -414,9 +414,9 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
   --deep:#04151d; --bay:#0a2f3b; --bay2:#12414f;
   --sand:#f4ead9; --mist:#a9bdc1; --pink:#f1b9a3; --pink2:#f7cdbb;
   --gold:#c9a45c; --gold2:#e8cf9a;
-  --serif:"Archivo",Arial,sans-serif;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
-  --sans:"Work Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --sans:"Jost","Segoe UI",system-ui,-apple-system,sans-serif;
 }
 body{font-family:var(--sans);font-size:1.0625rem;background:var(--deep)}
 body::before{background:linear-gradient(rgba(4,21,29,.74),rgba(4,21,29,.92)),url("bg.webp") center/cover no-repeat}
@@ -729,3 +729,22 @@ h1,h2{line-height:1.1}
 html[lang="ar"] .ab-text p{text-align:right;hyphens:manual}
 .ab-card h3,.booking-next h3,.od h2{font-family:var(--display);font-weight:600}
 .ab-text p{text-wrap:pretty}
+
+/* ===== Tipografi premium luxury: Cormorant Garamond + Jost ===== */
+body{font-family:var(--sans);font-weight:400;letter-spacing:.01em;line-height:1.7;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,.logo,.facts div b,.ab-facts b,.stops b,.route-stops b,.step::before,.price strong,summary,.acc>summary,.tiers b{
+  font-family:var(--serif);font-variant-numeric:lining-nums;
+}
+h1{font-weight:500;letter-spacing:-.005em;line-height:1.05}
+h2{font-weight:500;letter-spacing:0;line-height:1.1}
+h3{font-weight:600;letter-spacing:.005em}
+.logo{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:1.05rem}
+.facts div b,.ab-facts b{font-weight:500}
+.eyebrow{font-family:var(--sans);font-weight:500;letter-spacing:.28em;font-size:.72rem}
+.ab-facts span,.facts div span,.cari label{font-family:var(--sans);font-weight:500;letter-spacing:.2em}
+.btn,.cari .btn,.kst-sticky{font-family:var(--sans);font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem}
+nav a,.lang a{font-family:var(--sans);font-weight:400;letter-spacing:.06em}
+.ab-card li p,.ab-text p{font-weight:300}
+.ab-text p{font-size:1.06rem}
+html[lang="ar"] .logo,html[lang="ar"] .eyebrow,html[lang="ar"] .btn{letter-spacing:0;text-transform:none}
+html[lang="zh"] .logo,html[lang="zh"] .eyebrow,html[lang="zh"] .btn{letter-spacing:.05em}
