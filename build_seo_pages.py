@@ -210,10 +210,6 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
     price, old_price = apply_display_price(p, pkg_index)
     unit = p.get("pu") or labels["unit"]
     dir_attr = ' dir="rtl"' if lang == "ar" else ""
-    noto_link = {
-        "zh": '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">',
-        "ar": '<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">',
-    }.get(lang, "")
     home_file = HOME[lang]
     wa_text = WHATSAPP_TEXT[lang].format(name=name)
     wa_url = "https://wa.me/" + WA_NUMBER + "?text=" + quote(wa_text, safe="")
@@ -283,7 +279,6 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(meta_description)}">
   <meta name="twitter:image" content="{e(image)}">
-  {noto_link}
   <link rel="stylesheet" href="../package-pages.css">
   <script type="application/ld+json">{ld1}</script>
   <script type="application/ld+json">{ld2}</script>
