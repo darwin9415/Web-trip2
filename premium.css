@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
 :root {
   --navy: #071923;
@@ -414,8 +414,8 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
   --deep:#04151d; --bay:#0a2f3b; --bay2:#12414f;
   --sand:#f4ead9; --mist:#a9bdc1; --pink:#f1b9a3; --pink2:#f7cdbb;
   --gold:#c9a45c; --gold2:#e8cf9a;
-  --serif:"Fraunces","Lora",Georgia,"Times New Roman",serif;
-  --sans:"Figtree","Nunito Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+  --serif:"Archivo",Arial,sans-serif;
+  --sans:"Work Sans","Segoe UI",system-ui,-apple-system,sans-serif;
 }
 body{font-family:var(--sans);font-size:1.0625rem;background:var(--deep)}
 body::before{background:linear-gradient(rgba(4,21,29,.74),rgba(4,21,29,.92)),url("bg.webp") center/cover no-repeat}
