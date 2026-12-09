@@ -748,3 +748,112 @@ nav a,.lang a{font-family:var(--sans);font-weight:400;letter-spacing:.06em}
 .ab-text p{font-size:1.06rem}
 html[lang="ar"] .logo,html[lang="ar"] .eyebrow,html[lang="ar"] .btn{letter-spacing:0;text-transform:none}
 html[lang="zh"] .logo,html[lang="zh"] .eyebrow,html[lang="zh"] .btn{letter-spacing:.05em}
+
+/* =====================================================
+   UPDATE — Hybrid Dark Elegant + Bold Yellow Accent
+   Fokus: warna + tipografi + hero
+   Ditambahkan agar mudah di-rollback jika diperlukan
+   ===================================================== */
+
+:root {
+  --yellow: #F5C518;
+  --yellow-hover: #e0b200;
+  --yellow-soft: #f8e08a;
+}
+
+/* Hero lebih kuat */
+.hero {
+  min-height: clamp(700px, 88svh, 900px) !important;
+  background-image:
+    linear-gradient(90deg, rgba(4, 18, 26, .88) 0%, rgba(4, 18, 26, .55) 50%, rgba(4, 18, 26, .25) 100%),
+    linear-gradient(180deg, rgba(4, 18, 26, .65) 0%, rgba(4, 18, 26, .1) 40%, rgba(4, 18, 26, .85) 100%),
+    url("hero.webp") !important;
+  background-position: center 50% !important;
+  background-size: cover !important;
+}
+
+/* Headline lebih bold & impactful */
+.hero h1 {
+  max-width: 15ch !important;
+  font-weight: 700 !important;
+  font-size: clamp(3rem, 6.5vw, 5.2rem) !important;
+  line-height: 1.03 !important;
+  letter-spacing: -0.04em !important;
+  color: #fff !important;
+}
+
+/* Aksen kuning pada kata penting */
+.hero h1 em {
+  color: var(--yellow) !important;
+  font-style: normal !important;
+  font-weight: 700 !important;
+}
+
+/* Eyebrow & highlight kuning */
+.hero .eyebrow,
+.hero-cta-note strong {
+  color: var(--yellow) !important;
+}
+
+/* Facts angka */
+.facts div b {
+  color: var(--yellow) !important;
+  font-size: 2rem !important;
+}
+
+/* Form booking */
+.cari {
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  background: rgba(4, 21, 29, 0.78) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.38) !important;
+}
+
+/* Tombol utama → kuning bold */
+.cari .btn,
+.btn-primary,
+.cta .btn,
+button.btn[type="submit"] {
+  background: var(--yellow) !important;
+  color: #111 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  border-radius: 16px !important;
+  transition: all 0.25s ease !important;
+}
+
+.cari .btn:hover,
+.btn-primary:hover,
+.cta .btn:hover,
+button.btn[type="submit"]:hover {
+  background: var(--yellow-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(245, 197, 24, 0.38) !important;
+}
+
+/* Navigasi hover */
+nav.menu a:hover {
+  color: var(--yellow) !important;
+}
+
+/* Step numbers & checklist */
+.step::before {
+  color: var(--yellow) !important;
+}
+
+.ab-card .ck {
+  background: var(--yellow) !important;
+  color: #111 !important;
+}
+
+/* Harga */
+.meta .price strong {
+  color: var(--yellow) !important;
+}
+
+/* Focus state */
+:focus-visible {
+  outline-color: var(--yellow) !important;
+}
