@@ -1,0 +1,10 @@
+/* enhance.css — tambahan aman, tidak menimpa gaya utama */
+html{scroll-behavior:smooth}
+img{max-width:100%;height:auto}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.is-visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}

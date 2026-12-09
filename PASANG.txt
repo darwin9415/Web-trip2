@@ -1,0 +1,9 @@
+1) Taruh enhance.css dan enhance.js satu folder dengan file HTML kamu.
+
+2) Di dalam <head>, setelah CSS yang sudah ada:
+<link rel="stylesheet" href="enhance.css">
+
+3) Sebelum </body>:
+<script src="enhance.js" defer></script>
+
+Opsional: tambahkan class "reveal" pada elemen yang ingin muncul dengan animasi saat di-scroll.
