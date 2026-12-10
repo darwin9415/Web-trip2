@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,800;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
 :root {
@@ -749,13 +750,105 @@ nav a,.lang a{font-family:var(--sans);font-weight:400;letter-spacing:.06em}
 html[lang="ar"] .logo,html[lang="ar"] .eyebrow,html[lang="ar"] .btn{letter-spacing:0;text-transform:none}
 html[lang="zh"] .logo,html[lang="zh"] .eyebrow,html[lang="zh"] .btn{letter-spacing:.05em}
 
-/* ===== Kartu paket: harga hitam, keterangan lebih tebal ===== */
-.card .price strong,
-.card .meta .price strong { color: #000 !important; }
-.card .where,
-.card .price small,
-.card .price em {
-  font-weight: 500;
-  color: #2a3a41;
+
+/* =====================================================================
+   v3 — Tema "Fitness Gear": hitam-navy + satu warna utama biru
+   Hanya mengubah tampilan. Struktur, data, terjemahan, SEO tetap.
+   ===================================================================== */
+:root{
+  --deep:#030812; --bay:#0a1628; --bay2:#10233f;
+  --blue:#1a7bff; --blue2:#4aa8ff; --blue-dark:#0d5fe0;
+  --sand:#0d1b30; --mist:#9fb4d1; --pink:#1a7bff; --pink2:#4aa8ff;
+  --gold:#2f8cff; --gold2:#6bb8ff;
+  --navy:#030812; --navy2:#0a1628; --ivory:#eef4ff; --stone:#12233d;
+  --ink:#eef4ff; --muted:#9fb4d1; --line:rgba(120,170,255,.18);
+  --sea:#1a7bff; --sea-deep:#0d5fe0;
+  --serif:"Montserrat","Segoe UI",system-ui,sans-serif;
+  --display:"Montserrat","Segoe UI",system-ui,sans-serif;
+  --sans:"Montserrat","Segoe UI",system-ui,sans-serif;
 }
-.card .where { font-size: .95rem; }
+body{background:var(--deep);color:#eef4ff;font-family:var(--sans)}
+body::before{background:radial-gradient(ellipse 80% 50% at 70% 0%,rgba(26,123,255,.28),transparent 60%),linear-gradient(rgba(3,8,18,.82),rgba(3,8,18,.95)),url("bg.webp") center/cover no-repeat}
+h1,h2,h3,.logo{font-family:var(--display);font-style:italic;font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
+h1,h2{line-height:1.05}
+h3,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.od h2{font-family:var(--display);font-style:italic;font-weight:800;text-transform:none;letter-spacing:-.01em}
+.logo{font-weight:900;letter-spacing:.02em}
+.eyebrow{color:var(--blue2);font-family:var(--sans);font-weight:700;letter-spacing:.2em}
+body,.ab-text p,.ab-card li p{font-weight:400;letter-spacing:0}
+.facts div b,.ab-facts b,.price strong,.tiers b,summary,.acc>summary,.step::before,.stops b,.route-stops b{font-family:var(--sans);font-style:normal;font-weight:800}
+.hero h1 span,.hero h1 em,h1 em,h2 em{color:var(--blue2);font-style:italic}
+
+/* Tombol: gradasi biru */
+.btn,.cari .btn,.kst-sticky,.route-tabs button[aria-selected="true"]{
+  background:linear-gradient(135deg,#2f8cff,#0d5fe0);color:#fff;border:0;
+  font-family:var(--sans);font-weight:700;letter-spacing:.06em;text-transform:none;font-size:.95rem;
+  box-shadow:0 10px 28px rgba(26,123,255,.4)}
+.btn:hover,.cari .btn:hover{background:linear-gradient(135deg,#4aa8ff,#1a7bff);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1.5px solid var(--blue2);color:#fff;box-shadow:none}
+.btn.ghost:hover{background:rgba(26,123,255,.16)}
+.ab-card .ck{background:var(--blue);color:#fff}
+@keyframes kst-pulse{0%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 0 rgba(26,123,255,.65)}70%,100%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 20px rgba(26,123,255,0)}}
+/* WhatsApp tetap hijau agar dikenali */
+a.btn[data-wa],#p-wa,#o-wa{background:#1f9266!important;color:#fff!important;box-shadow:none}
+
+/* Header & menu */
+.scrolled header.top{background:rgba(3,8,18,.88);border-bottom-color:rgba(120,170,255,.2)}
+.lang[open] ul{background:var(--bay);border-color:rgba(120,170,255,.25)}
+.lang[open] ul a{color:#eef4ff}
+.lang[open] ul a:hover,.lang[open] ul a:focus-visible,.lang[open] ul a[aria-current]{color:#fff;background:var(--blue)}
+.mnav{background:rgba(3,8,18,.98)}
+
+/* Hero */
+.hero{background-color:var(--deep)}
+.glow{background:radial-gradient(circle,rgba(26,123,255,.55),rgba(26,123,255,0) 66%)}
+.hero .lead,.hero-cta-note{color:#dce8ff}
+
+/* Form pencarian */
+.cari{background:rgba(6,14,28,.78);border-color:rgba(120,170,255,.3);color:#eef4ff;--line:rgba(120,170,255,.2)}
+.cari label{color:var(--blue2)}
+.cari select option{color:#111}
+
+/* Kartu paket: gelap + aksen biru */
+.card{background:linear-gradient(160deg,#0f2038,#0a1628);border:1px solid rgba(120,170,255,.16);color:#eef4ff;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card:hover{border-color:rgba(74,168,255,.55);box-shadow:0 24px 54px rgba(26,123,255,.22)}
+.card h3{color:#fff}
+.where,.card p,.card .body p{color:#9fb4d1}
+.tag{background:rgba(26,123,255,.92);color:#fff;border:0;letter-spacing:.12em}
+.card .body .meta{border-top-color:rgba(120,170,255,.2)}
+.price strong,.price strong b{color:#fff}
+.price .price-old,.meta .price .price-old{color:#7f93b3;text-decoration-color:#ff6b6b}
+.more{color:var(--blue2);border-bottom:2px solid var(--blue)}
+
+/* Rute */
+.rute{background:var(--bay);border-color:rgba(120,170,255,.16)}
+.route-slide,.route-slide+.route-slide{background:linear-gradient(165deg,#10294a,var(--bay));border-color:rgba(120,170,255,.2)}
+.route-slide .stops b,.stops b{color:var(--blue2)}
+.route-tabs button{border-color:rgba(120,170,255,.3);color:#eef4ff;background:transparent}
+.route-tabs button:hover{background:rgba(26,123,255,.15)}
+.route-stops::after,.stops::after{background:var(--blue2);box-shadow:0 0 14px 4px rgba(26,123,255,.6)}
+.route-slides{background:linear-gradient(180deg,rgba(10,22,40,.9),rgba(8,18,34,.85))!important;border-color:rgba(120,170,255,.2)!important}
+.route-swipe-hint{background:rgba(10,22,40,.8)!important;color:#9fb4d1!important;border-color:rgba(120,170,255,.3)!important}
+.route-swipe-hint span{color:var(--blue2)!important}
+
+/* Tentang, langkah, FAQ, CTA, footer */
+.ab-card{background:rgba(10,22,40,.75);border-color:rgba(120,170,255,.28)}
+.ab-facts{border-top-color:rgba(120,170,255,.35)}
+.step{border-top-color:var(--blue)}
+.faq details,details{border-bottom-color:rgba(120,170,255,.22)}
+.booking-next{background:linear-gradient(160deg,#0f2038,#0a1628);color:#eef4ff;border:1px solid rgba(120,170,255,.25);transform:none}
+.booking-next p,.booking-next ul{color:#c3d3ee}
+.cta{background:radial-gradient(ellipse 60% 90% at 50% 100%,rgba(26,123,255,.45),transparent 70%),var(--bay)}
+footer.foot{background:#02060d;border-top-color:rgba(120,170,255,.2)}
+.warn,.acc[open]>summary{background:#0f2038}
+.callout{background:#0f2038;color:#eef4ff}
+.warn{border-left-color:var(--blue)}
+.lang li a:hover,.lang li a[aria-current]{background:var(--blue)}
+
+/* Dialog pemesanan */
+dialog.od{background:#0a1628;color:#eef4ff}
+dialog.od::backdrop{background:rgba(3,8,18,.8)}
+.od input,.od select,.od textarea{background:#0f2038;border-color:rgba(120,170,255,.3);color:#fff}
+.od label,.od h2{color:#fff}
+.od h2{text-transform:none}
+:focus-visible{outline-color:var(--blue2)}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
