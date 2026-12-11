@@ -1049,3 +1049,39 @@ h1 .hl{color:#1e90ff!important}
 .card-actions .quick-view:hover{background:#285a73!important}
 .card-actions .full-detail{background:#1a7bff!important;border:1.5px solid #1a7bff!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
 .card-actions .full-detail:hover{background:#3b8fff!important;border-color:#3b8fff!important}
+
+/* =====================================================================
+   v6 — Perapian layout kartu & sistem warna
+   Peran warna: #082432 halaman · #11374a kartu · #1f4558 elemen dalam ·
+   biru #1a7bff hanya untuk aksi (tombol/tautan) · putih/abu-biru untuk teks.
+   ===================================================================== */
+
+/* Kartu paket: harga di atas, tombol di bawah — tidak lagi bertumpuk */
+.card .body .meta,.meta{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+  align-items:start!important;gap:14px!important;
+  margin-top:auto;padding-top:16px;border-top:1px solid #1f4558}
+.meta .price{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;max-width:100%}
+.meta .price small{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#91b7ca!important}
+.meta .price .price-old{font-size:.9rem;color:#7fa3b6!important;text-decoration-color:rgba(255,107,107,.85);white-space:normal}
+.meta .price strong{font-size:1.5rem;line-height:1.2;overflow-wrap:anywhere;word-break:normal;max-width:100%;color:#fff!important}
+.meta .price strong.is-text,.meta .price strong:only-child{font-size:1.25rem}
+.meta .price em{font-style:normal;font-weight:500;font-size:.92rem;color:#91b7ca}
+.card-actions{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))!important;gap:10px!important;width:100%}
+.card-actions .quick-view,.card-actions .full-detail{min-height:46px;padding:10px 14px;font-size:.92rem;white-space:normal;line-height:1.25}
+.card .body{display:flex;flex-direction:column}
+.card .body p,.card .body .where{overflow-wrap:anywhere}
+
+/* Gambar kolase berlatar putih: samakan dengan kartu */
+.thumb.has-photo.fit-contain,.p-hero.has-photo.fit-contain{background-color:#0b2b3c!important}
+
+/* Tombol chat melayang: bersih, tanpa halo kotak */
+.kst-sticky{animation:none!important;box-shadow:0 10px 26px rgba(0,0,0,.4)!important}
+.kst-sticky::after{display:none}
+
+/* Kontras & konsistensi teks */
+.price .price-old{color:#7fa3b6}
+.where{color:#91b7ca!important}
+.tag{background:rgba(8,36,50,.82);backdrop-filter:blur(6px);color:#fff}
+header.top{background:rgba(8,36,50,.9);border-bottom:1px solid #1f4558}
+.nav-toggle,.lang summary{background:#11374a;border:0}
