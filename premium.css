@@ -1108,3 +1108,10 @@ h1 .hl{color:#fff!important}
 .callout b{font-size:0!important;position:relative;flex:none;width:22px;height:22px;border-radius:50%;background:#1a7bff!important;color:#fff;margin-top:2px;display:block!important;overflow:hidden}
 .callout b::before{content:"i";position:absolute;inset:0;display:grid;place-items:center;font:italic 700 .8rem/1 var(--sans);color:#fff}
 .callout span{flex:1;min-width:0;color:#e3eef7}
+
+/* v7 Ringkasan paket: label berupa lencana biru, nilai mudah dibaca */
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:12px!important;background:transparent!important;border:0!important;border-radius:0;overflow:visible}
+.spec div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;background:#11374a!important;border-radius:16px;padding:14px 16px!important;min-width:0}
+.spec small{display:inline-block!important;background:#2196f3;color:#fff!important;font-family:var(--sans);font-style:normal;font-weight:700;font-size:.78rem!important;line-height:1;letter-spacing:.03em!important;text-transform:uppercase;padding:7px 12px;border-radius:10px;max-width:100%}
+.spec b{display:block;font-family:var(--sans)!important;font-style:normal!important;font-weight:600!important;font-size:.95rem!important;line-height:1.55;color:#fff!important;overflow-wrap:anywhere}
+@media(max-width:420px){.spec{grid-template-columns:1fr}}
