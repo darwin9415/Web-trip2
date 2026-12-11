@@ -23,27 +23,27 @@ h1{margin:.1rem 0 1rem;font-size:clamp(2rem,4.3vw,3.5rem);line-height:1.12;lette
 @media(max-width:480px){.site-header{padding:.9rem 1rem}.page-wrap{padding:0 1rem 2rem}.back-link{max-width:48%;text-align:end}.package{border-radius:18px}.hero>img{min-height:220px}.specs,.price-tiers dl{grid-template-columns:1fr}.itinerary li{grid-template-columns:1fr;gap:.1rem}.price-box strong{font-size:1.55rem}}
 
 /* ===== v3 Tema Fitness Gear (biru) ===== */
-:root{color-scheme:dark;--ink:#eef4ff;--muted:#9fb4d1;--line:rgba(120,170,255,.2);--paper:#030812;--white:#0a1628;--green:#4aa8ff;--green-dark:#1a7bff;--sand:#0d1b30;--shadow:0 18px 50px rgba(0,0,0,.5)}
-body{background:radial-gradient(ellipse 80% 40% at 70% 0%,rgba(26,123,255,.25),transparent 60%),#030812;color:var(--ink);font-family:"Montserrat","Segoe UI",system-ui,sans-serif}
+:root{color-scheme:dark;--ink:#eef4ff;--muted:#c0d4e4;--line:rgba(150,205,240,.2);--paper:#1f4558;--white:#24566e;--green:#4aa8ff;--green-dark:#1a7bff;--sand:#24566e;--shadow:0 18px 50px rgba(0,0,0,.5)}
+body{background:radial-gradient(ellipse 80% 40% at 70% 0%,rgba(26,123,255,.25),transparent 60%),#1f4558;color:var(--ink);font-family:"Montserrat","Segoe UI",system-ui,sans-serif}
 h1,h2,h3,.brand{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-style:italic;font-weight:800}
 h1{text-transform:uppercase}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
 .brand,.site-footer a{color:#fff}
 a{color:#4aa8ff}
-.package{background:#0a1628;border-color:var(--line)}
-.hero{background:#0a1628}
-.hero>img{background:#10233f}
+.package{background:#24566e;border-color:var(--line)}
+.hero{background:#24566e}
+.hero>img{background:#2a5f78}
 .eyebrow{color:#4aa8ff}
-.price-box{background:#0f2038;border-color:var(--line)}
-.price-box del{color:#7f93b3}.price-box strong{color:#fff}
+.price-box{background:#2b6580;border-color:var(--line)}
+.price-box del{color:#a8bfd2}.price-box strong{color:#fff}
 .book-button{background:linear-gradient(135deg,#2f8cff,#0d5fe0);color:#fff;box-shadow:0 10px 28px rgba(26,123,255,.4)}
 .book-button:hover{background:linear-gradient(135deg,#4aa8ff,#1a7bff)}
-.specs>div,.price-tiers dl>div{background:#0f2038;border-color:var(--line)}
-.warning{background:#0f2038}.warning h2{color:#6bb8ff}
-.note{background:#0f2038;color:#c3d3ee;border-inline-start-color:#1a7bff}
-.itinerary li{background:#0f2038}.itinerary time{color:#4aa8ff}
+.specs>div,.price-tiers dl>div{background:#2b6580;border-color:var(--line)}
+.warning{background:#2b6580}.warning h2{color:#6bb8ff}
+.note{background:#2b6580;color:#d6e4ef;border-inline-start-color:#1a7bff}
+.itinerary li{background:#2b6580}.itinerary time{color:#4aa8ff}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#4aa8ff}
 .content-block h2,.detail-section h3,.faq summary,.hero-copy h1{color:#fff}
-.content-block,.detail-section,.faq details p{color:#dce8ff}
-.faq details p,.description,.breadcrumbs{color:#a9bddb}
+.content-block,.detail-section,.faq details p{color:#e8f1f8}
+.faq details p,.description,.breadcrumbs{color:#c8dae8}
 .bottom-cta{color:#fff}
