@@ -61,7 +61,7 @@ h1,h2,h3,.brand{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-st
 /* v5 font & warna font */
 body{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;color:#fff}
 h1,h2{font-style:italic;font-weight:800;text-transform:uppercase;color:#fff}
-h1{font-weight:900}h1::first-line{color:#1e90ff}
+h1{font-weight:900}
 h3,.brand,.faq summary,.price-box strong{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-style:italic;font-weight:800;text-transform:none;color:#fff}
 .eyebrow,.itinerary time{color:#1e90ff;font-style:italic}
 .description,.faq details p,.breadcrumbs,.site-footer,.price-box small,.specs dt{color:#b4cddf}

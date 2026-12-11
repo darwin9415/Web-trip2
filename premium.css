@@ -1022,7 +1022,6 @@ p,li,dd,dt,span,small,label,td,.ab-text p,.ab-card li p,.sec-head p,.hero .lead,
 /* Judul: tebal, miring, kapital */
 h1,h2,.logo,.p-body h2,.od h2{font-family:var(--display)!important;font-style:italic!important;font-weight:800!important;text-transform:uppercase!important;letter-spacing:-.01em!important;color:var(--txt)}
 h1{font-weight:900!important;letter-spacing:-.02em!important}
-h1::first-line{color:var(--txt-blue)}
 h3,h4,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.p-body h3,.price strong,.meta .price strong,.facts div b,.ab-facts b,.tiers b,.spec b,.stops b,.route-stops b,.step::before,summary,.acc>summary,.qa>summary{
   font-family:var(--display)!important;font-style:italic!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.005em!important}
 h3,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.p-body h3,.price strong,.facts div b,.ab-facts b,.tiers b,.spec b,summary,.acc>summary,.qa>summary{color:var(--txt)!important}
@@ -1040,5 +1039,13 @@ nav a,nav.menu a,.mnav a,.lang a,.lang summary,.foot a,.foot,.foot .copy{font-fa
 .od label,.cari label{font-style:normal;font-weight:600;letter-spacing:.04em;text-transform:none}
 
 /* Bahasa non-Latin: tanpa miring/kapital */
-html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .logo,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3,html[lang="zh"] .logo,html[lang="ru"] h1::first-line{font-style:normal!important;text-transform:none!important}
-html[lang="ar"] h1::first-line,html[lang="zh"] h1::first-line{color:var(--txt-blue)}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .logo,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3,html[lang="zh"] .logo{font-style:normal!important;text-transform:none!important}
+/* v5.1 Judul utama: kata destinasi biru, sisanya putih */
+h1{color:#fff!important}
+h1 .hl{color:#1e90ff!important}
+
+/* v5.1 Tombol di kartu paket: terlihat jelas */
+.card-actions .quick-view{background:#1f4558!important;border:1.5px solid #1e90ff!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
+.card-actions .quick-view:hover{background:#285a73!important}
+.card-actions .full-detail{background:#1a7bff!important;border:1.5px solid #1a7bff!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
+.card-actions .full-detail:hover{background:#3b8fff!important;border-color:#3b8fff!important}
