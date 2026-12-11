@@ -852,3 +852,83 @@ dialog.od::backdrop{background:rgba(3,8,18,.8)}
 .od h2{text-transform:none}
 :focus-visible{outline-color:var(--blue2)}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
+
+/* ===== v3.1 Perbaikan kontras: panel detail, bar pemesanan, FAQ, dialog ===== */
+.panel{background:linear-gradient(180deg,#0c1a30,#071121)!important;color:#eef4ff;border:1px solid rgba(120,170,255,.22);box-shadow:0 28px 80px rgba(0,0,0,.65),0 0 0 1px rgba(26,123,255,.12)}
+.overlay{background:rgba(2,6,14,.72)}
+.panel .scroll{background:transparent}
+.p-body,.p-body p,.p-body li,.p-body dd,.p-body dt,.p-body span{color:#dce8ff}
+.p-body h2,.p-body h3,.p-body h4,.p-body b,.p-body strong{color:#fff}
+.p-body h3::before{background:var(--blue)}
+.p-sub,.p-score,.p-body .desc{color:#a9bddb!important}
+.p-score b{color:var(--blue2)}
+.p-body .eyebrow,.p-body .tag-line{color:var(--blue2)}
+.p-hero{background-color:#0a1628}
+.p-hero.has-photo.fit-contain,.thumb.has-photo.fit-contain{background-color:#0a1628}
+.gal figure.ct{background:#0a1628}
+.gal .nav,.gal .cnt,.gal .swipe-hint,.p-close{background:rgba(3,8,18,.7);border-color:rgba(120,170,255,.5)}
+.gal .dots i{background:rgba(255,255,255,.45)}
+.gal .dots i.on,.gal .dots i.active,.gal .dots i[aria-current="true"]{background:var(--blue2)}
+.p-close:hover{background:var(--blue);border-color:var(--blue2)}
+
+/* Spesifikasi, tier harga, chips, jadwal */
+.spec{background:rgba(120,170,255,.2);border-color:rgba(120,170,255,.2)}
+.spec div{background:#0f2038!important}
+.spec div span,.spec div small{color:#9fb4d1}
+.spec div b,.tiers b{color:#fff}
+.tiers>*{background:#0f2038;border:1px solid rgba(120,170,255,.2);color:#dce8ff}
+.chips li{background:rgba(26,123,255,.14);border-color:rgba(120,170,255,.35);color:#dce8ff}
+.itin{border-left-color:var(--blue)}
+.itin li,.itin li *{color:#dce8ff}
+.itin li b,.itin li strong,.itin time{color:var(--blue2)}
+.itin li::before{background:var(--blue)!important;border-color:var(--blue2)!important;box-shadow:0 0 0 4px rgba(26,123,255,.2)}
+
+/* Akordeon & FAQ */
+.acc{background:#0f2038!important;border-color:rgba(120,170,255,.22)!important}
+.acc>summary,.qa>summary{color:#fff!important}
+.acc[open]>summary{background:#13294a!important;border-bottom-color:rgba(120,170,255,.22)}
+.acc>summary::after,.qa>summary::after{color:var(--blue2)}
+.accb,.accb p,.ilist li,.qa p{color:#dce8ff!important}
+.accb p.inote{color:#9fb4d1!important}
+.ilist li::before{background:var(--blue)}
+ol.ilist li::before{background:var(--blue);color:#fff}
+.acc.yes .ilist li::before{color:#3ddc97}
+.acc.no .ilist li::before{color:#ff7a7a}
+.qa{border-top-color:rgba(120,170,255,.2)}
+.warn{background:#10294a!important;color:#dce8ff;border-left-color:var(--blue)}
+.callout{background:#10294a!important;color:#dce8ff!important}
+
+/* Bar bawah: harga + pilih tanggal + WhatsApp */
+.book{background:#071121!important;border-top:1px solid rgba(120,170,255,.25)!important;color:#eef4ff}
+.book .price,.book .price *{color:#dce8ff}
+.book .price strong,.book .price b{color:#fff}
+.book .price small,.book .price span,.book label,.book .unit,#p-from,#p-unit{color:#9fb4d1!important}
+.book .price-old,#p-old-price{color:#7f93b3!important;text-decoration-color:#ff6b6b}
+.book input[type=date],#p-date{background:#0f2038!important;color:#fff!important;border:1px solid rgba(120,170,255,.4)!important;color-scheme:dark}
+.book .btn.ghost,#p-order{background:transparent;color:#fff!important;border:1.5px solid var(--blue2)!important}
+.book .btn.ghost:hover,#p-order:hover{background:rgba(26,123,255,.2)}
+
+/* Dialog pesanan */
+dialog.od{background:linear-gradient(180deg,#0c1a30,#071121)!important;color:#eef4ff!important;border:1px solid rgba(120,170,255,.25)}
+.od h2,.od p,.od span,.od small{color:#eef4ff}
+.od .o-boat{color:var(--blue2)}
+.od label{color:#9fb4d1!important}
+.od input,.od textarea,.od select{background:#0f2038!important;color:#fff!important;border-color:rgba(120,170,255,.35)!important;color-scheme:dark}
+.od input::placeholder,.od textarea::placeholder{color:#6f84a6}
+.od .btn.ghost{color:#fff;border-color:var(--blue2)}
+.o-err{color:#ff8a8a}
+
+/* Tombol ghost & kartu secara umum */
+.btn.ghost,.card .btn.ghost,.card .btn{color:#fff}
+.card .btn.ghost{border:1.5px solid var(--blue2);background:transparent}
+.card .btn.ghost:hover,.card .btn:hover{background:rgba(26,123,255,.2)}
+.card .btn:not(.ghost){background:linear-gradient(135deg,#2f8cff,#0d5fe0)}
+.card .btn:not(.ghost):hover{background:linear-gradient(135deg,#4aa8ff,#1a7bff)}
+.card *{border-color:rgba(120,170,255,.2)}
+.route-slide .sec-head h2,.route-stops h3,.rute h2,.rute h3,.rute p,.rute li{color:#eef4ff}
+.rute p,.route-stops p{color:#c3d3ee}
+.booking-next h3{color:#fff!important}
+.booking-next p,.booking-next li{color:#c3d3ee!important}
+.cari input,.cari select{color:#fff}
+.cari input[type=date]{color-scheme:dark}
+::selection{background:var(--blue);color:#fff}

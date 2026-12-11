@@ -43,3 +43,7 @@ a{color:#4aa8ff}
 .note{background:#0f2038;color:#c3d3ee;border-inline-start-color:#1a7bff}
 .itinerary li{background:#0f2038}.itinerary time{color:#4aa8ff}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#4aa8ff}
+.content-block h2,.detail-section h3,.faq summary,.hero-copy h1{color:#fff}
+.content-block,.detail-section,.faq details p{color:#dce8ff}
+.faq details p,.description,.breadcrumbs{color:#a9bddb}
+.bottom-cta{color:#fff}
