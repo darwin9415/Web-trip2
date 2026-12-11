@@ -1,0 +1,65 @@
+============================================================
+  KOREKSI VISUAL — Komodo Season Trip (siap rilis)
+============================================================
+
+Isi paket:
+  • release-polish.css   → CSS final (font, warna, CTA, mobile)
+  • pasang-koreksi.sh    → skrip otomatis (disarankan)
+  • CARA-PASANG.txt      → file ini
+
+------------------------------------------------------------
+CARA CEPAT (disarankan)
+------------------------------------------------------------
+1. Clone / download repo GitHub Anda (Web-trip2).
+2. Ekstrak ZIP ini.
+3. Salin file release-polish.css dan pasang-koreksi.sh
+   ke root repo (satu folder dengan index.html).
+4. Buka terminal di root repo, jalankan:
+
+     bash pasang-koreksi.sh
+
+5. Commit & push:
+
+     git add release-polish.css premium.css *.html
+     git commit -m "Visual polish v2: font, warna, mobile"
+     git push
+
+6. Tunggu GitHub Pages build, lalu hard-refresh situs
+   (Ctrl+Shift+R / Cmd+Shift+R).
+
+------------------------------------------------------------
+CARA MANUAL
+------------------------------------------------------------
+1. Ganti file release-polish.css di root repo dengan
+   file dari ZIP ini.
+2. Di SEMUA file .html, ubah:
+
+     release-polish.css?v=1
+   menjadi
+     release-polish.css?v=2
+
+   (supaya cache browser tidak memuat CSS lama)
+3. (Opsional) Di premium.css, hapus baris yang mengandung:
+     family=Montserrat
+4. Commit, push, hard-refresh.
+
+------------------------------------------------------------
+APA YANG DIPERBAIKI
+------------------------------------------------------------
+• Satu palet warna konsisten (laut malam + coral + pasir)
+• Font: Cormorant Garamond (judul) + Jost (teks/UI)
+• Hapus konflik pink vs coral antar layer CSS
+• Select paket di mobile tidak terpotong aneh
+• Hierarki tombol jelas:
+    - Primary (Cek ketersediaan, sticky): coral
+    - Secondary (Lihat detail): teal gelap
+    - WhatsApp: hijau
+• Kontras teks & focus state lebih aman
+• Tidak mengubah harga, WhatsApp, konten, atau JS
+
+------------------------------------------------------------
+CATATAN
+------------------------------------------------------------
+Struktur HTML, kapal.json, terjemahan 11 bahasa, dan
+logika booking TIDAK diubah. Hanya lapisan visual.
+============================================================
