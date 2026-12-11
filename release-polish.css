@@ -1,0 +1,328 @@
+/* Komodo Season Trip — visual polish before release.
+   Layered after premium.css so the original structure and interactions remain intact.
+   Palette: deep sea, warm sand, coral accent. Typography: Cormorant Garamond + Jost.
+*/
+:root {
+  --deep: #082a32;
+  --bay: #103b44;
+  --bay2: #174b55;
+  --sand: #f4eee3;
+  --sand-soft: #fbf8f1;
+  --ink: #19343a;
+  --muted: #5c7074;
+  --line: #d9d2c5;
+  --coral: #efb49c;
+  --coral-light: #f6c9b5;
+  --sea: #247b70;
+  --sea-deep: #1b625a;
+  --txt: #f8f4ec;
+  --txt-soft: #e4eeea;
+  --txt-mute: #b8ccca;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Jost", "Segoe UI", system-ui, sans-serif;
+}
+
+html { scroll-padding-top: 96px; }
+body {
+  background: var(--deep) !important;
+  color: var(--txt);
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: .005em;
+  text-rendering: optimizeLegibility;
+}
+body::before {
+  background:
+    linear-gradient(180deg, rgba(8,42,50,.90), rgba(8,42,50,.96)),
+    url("bg.webp") center / cover no-repeat !important;
+}
+
+/* Type: editorial travel look, no forced italics or all-caps headings. */
+h1, h2, h3, h4,
+.logo, .p-body h2, .od h2, .card h3,
+.stops h3, .route-stops h3, .ab-card h3,
+.booking-next h3 {
+  font-family: var(--serif) !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  letter-spacing: -.015em !important;
+}
+h1, h2 { font-weight: 600 !important; line-height: 1.08; }
+h3, h4 { font-weight: 600 !important; line-height: 1.22; }
+h1 { color: #fff !important; font-size: clamp(2.8rem, 6.4vw, 5.25rem); }
+h1 .hl, h1 em, h2 em { color: var(--coral) !important; font-style: italic !important; }
+h2 { color: var(--txt); font-size: clamp(2rem, 4.3vw, 3.15rem); }
+h3 { color: var(--txt); }
+.hero h1 { max-width: 12ch; letter-spacing: -.025em !important; text-shadow: 0 3px 28px rgba(0,0,0,.28); }
+.hero .lead { color: rgba(255,255,255,.94); max-width: 49ch; line-height: 1.65; }
+.logo { color: #fff; font-size: 1.15rem !important; font-weight: 600 !important; letter-spacing: .04em !important; }
+.logo i { background: var(--coral) !important; }
+.eyebrow { color: #e8c98f !important; font: 600 .74rem/1.4 var(--sans); letter-spacing: .16em; }
+
+/* Fixed navigation remains legible over both hero and scrolled content. */
+header.top {
+  background: rgba(6,34,41,.76) !important;
+  border-bottom: 1px solid rgba(244,238,227,.12) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.scrolled header.top { background: rgba(6,34,41,.94) !important; }
+.top .wrap { min-height: 70px; }
+nav.menu { gap: clamp(12px, 1.8vw, 25px); }
+nav.menu a, .mnav a { color: #fff; font-style: normal; text-transform: none; letter-spacing: .035em; }
+nav.menu a:hover { color: var(--coral) !important; border-color: var(--coral) !important; }
+.lang summary, .nav-toggle {
+  background: rgba(23,75,85,.86) !important;
+  border: 1px solid rgba(244,238,227,.2) !important;
+  color: #fff !important;
+}
+.lang[open] ul, .lang[open] ul a { background: var(--bay) !important; color: var(--sand) !important; }
+.lang[open] ul a:hover, .lang[open] ul a[aria-current] { background: var(--bay2) !important; color: #fff !important; }
+.mnav { background: rgba(6,34,41,.98) !important; }
+.mnav a:hover, .mnav a:focus-visible { color: var(--coral) !important; }
+
+/* Hero image and booking form. */
+.hero {
+  background-color: var(--deep) !important;
+  background-image:
+    linear-gradient(90deg, rgba(5,27,33,.76) 0%, rgba(5,27,33,.46) 55%, rgba(5,27,33,.12) 100%),
+    linear-gradient(180deg, rgba(5,27,33,.42) 0%, rgba(5,27,33,0) 40%, rgba(5,27,33,.74) 100%),
+    url("hero.webp") !important;
+  background-position: center 55% !important;
+}
+.hero .eyebrow, .hero-cta-note strong { color: #f3d9a3 !important; }
+.hero-cta-note, .cari-micro { color: rgba(255,255,255,.9); }
+.facts div b, .ab-facts b { color: #f0d69e !important; font-family: var(--serif) !important; font-weight: 600 !important; }
+.facts div span, .ab-facts span { color: rgba(255,255,255,.8) !important; }
+.cari {
+  background: rgba(10,43,51,.92) !important;
+  color: var(--sand) !important;
+  border: 1px solid rgba(244,238,227,.25) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 22px 54px rgba(0,0,0,.32) !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.cari > div { border-color: rgba(244,238,227,.16) !important; }
+.cari label { color: #c6d6d2 !important; letter-spacing: .08em; }
+.cari input, .cari select { color: #fff !important; background: transparent !important; }
+.cari select option { color: #19343a !important; }
+.cari input[type="date"] { color-scheme: dark; }
+.dph span { color: #c6d6d2 !important; }
+.cari .btn {
+  min-height: 52px;
+  background: var(--coral) !important;
+  color: #2a241e !important;
+  border: 0 !important;
+  border-radius: 15px !important;
+  box-shadow: none !important;
+  font: 600 .95rem var(--sans) !important;
+  letter-spacing: .015em !important;
+  text-transform: none !important;
+}
+.cari .btn:hover { background: var(--coral-light) !important; transform: translateY(-1px); }
+
+/* About: readable, calm paragraphs (never justified with stretched word spacing). */
+.about { scroll-margin-top: 96px; padding-top: clamp(96px, 10vw, 132px); }
+.ab-grid { gap: clamp(28px, 5vw, 66px); }
+.ab-text h2 { max-width: 17ch; }
+.ab-text p {
+  max-width: 62ch !important;
+  color: rgba(248,244,236,.9) !important;
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+  line-height: 1.72 !important;
+  text-align: left !important;
+  text-justify: auto !important;
+  hyphens: manual !important;
+  overflow-wrap: break-word;
+}
+.ab-card {
+  background: rgba(16,59,68,.82) !important;
+  border: 1px solid rgba(232,201,143,.28) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.2);
+}
+.ab-card h3, .ab-card li b { color: #fff !important; }
+.ab-card li p { color: rgba(248,244,236,.86) !important; font-weight: 400 !important; }
+.ab-card .ck { background: var(--sea) !important; color: #fff !important; }
+.ab-facts { border-top-color: rgba(232,201,143,.32) !important; }
+
+/* Route section: restrained deep teal with warm markers. */
+.rute {
+  background: linear-gradient(145deg, #103b44, #0b3038) !important;
+  border: 1px solid rgba(232,201,143,.18) !important;
+  border-radius: 28px !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.18) !important;
+}
+.rute .sec-head h2, .route-slide .sec-head h2,
+.route-stops h3, .stops h3 { color: #fff !important; }
+.rute .sec-head p, .route-stops p, .stops p { color: #d8e5e0 !important; }
+.route-slide, .route-slide + .route-slide { background: transparent !important; }
+.route-stops li, .stops li { border-color: rgba(244,238,227,.16) !important; }
+.route-stops b, .stops b, .route-time { color: var(--coral) !important; }
+.route-stops::before, .stops::before { background: repeating-linear-gradient(180deg, #d4b574 0 7px, transparent 7px 14px) !important; }
+.route-stops li::before, .stops li::before { border-color: var(--coral) !important; background: var(--bay) !important; }
+.route-stops::after, .stops::after { background: var(--coral) !important; box-shadow: 0 0 12px 3px rgba(239,180,156,.38) !important; }
+.route-tabs button {
+  border: 1px solid rgba(244,238,227,.24) !important;
+  background: rgba(255,255,255,.035) !important;
+  color: var(--sand) !important;
+  border-radius: 999px !important;
+  font: 500 .9rem var(--sans) !important;
+}
+.route-tabs button:hover { background: rgba(255,255,255,.1) !important; }
+.route-tabs button[aria-selected="true"] { background: var(--coral) !important; border-color: var(--coral) !important; color: #2a241e !important; }
+
+/* Package cards become warm, high-contrast surfaces against the dark sea backdrop. */
+.card {
+  background: var(--sand-soft) !important;
+  color: var(--ink) !important;
+  border: 1px solid rgba(244,238,227,.72) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 14px 34px rgba(0,0,0,.22) !important;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.card:hover { background: #fff !important; box-shadow: 0 22px 44px rgba(0,0,0,.28) !important; }
+.card h3, .card .body h3 { color: var(--ink) !important; font-family: var(--serif) !important; font-size: 1.35rem; }
+.card .body p, .card .body .where, .card .score { color: #586b6d !important; }
+.card .body .meta { border-top-color: #ddd5c7 !important; }
+.meta .price small { color: #6b7776 !important; }
+.meta .price strong, .price strong, .meta .price strong b { color: var(--ink) !important; font-family: var(--serif) !important; font-style: normal !important; }
+.meta .price .price-old, .price .price-old { color: #8d6960 !important; text-decoration-color: #bd7261 !important; }
+.tag { background: rgba(8,42,50,.88) !important; color: #f4d59f !important; border: 0 !important; border-radius: 999px !important; }
+.more { color: var(--sea-deep) !important; border-color: var(--sea-deep) !important; }
+.card-actions .quick-view { background: var(--bay) !important; border-color: var(--bay) !important; color: #fff !important; }
+.card-actions .quick-view:hover { background: var(--bay2) !important; }
+.card-actions .full-detail { background: var(--coral) !important; border-color: var(--coral) !important; color: #2a241e !important; }
+.card-actions .full-detail:hover { background: var(--coral-light) !important; border-color: var(--coral-light) !important; }
+
+/* Booking steps, FAQ, CTA and footer. */
+.step { border-top-color: rgba(232,201,143,.55) !important; }
+.step::before { color: var(--coral) !important; font-family: var(--serif) !important; font-style: normal !important; }
+.step h3 { color: #fff !important; }
+.step p { color: #d8e5e0 !important; }
+.booking-next {
+  background: var(--sand-soft) !important;
+  color: var(--ink) !important;
+  border: 1px solid rgba(244,238,227,.66) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 16px 38px rgba(0,0,0,.18) !important;
+  transform: none !important;
+}
+.booking-next h3 { color: var(--ink) !important; }
+.booking-next p, .booking-next ul, .booking-next li { color: #425b5e !important; }
+.booking-next::after { display: none !important; }
+.faq summary, .acc > summary, .qa > summary { color: #fff !important; font-family: var(--serif) !important; font-style: normal !important; }
+.faq details { border-color: rgba(244,238,227,.2) !important; }
+.faq details p, .qa p { color: #d8e5e0 !important; }
+summary::after, .acc > summary::after, .qa > summary::after { color: var(--coral) !important; }
+.cta {
+  background: radial-gradient(ellipse 58% 90% at 50% 100%, rgba(36,123,112,.35), transparent 70%), linear-gradient(140deg, #103b44, #082a32) !important;
+  border: 1px solid rgba(232,201,143,.16);
+  box-shadow: 0 18px 48px rgba(0,0,0,.18) !important;
+}
+footer.foot { background: #061f26 !important; border-top: 1px solid rgba(232,201,143,.18) !important; }
+.foot .copy { border-top-color: rgba(244,238,227,.14) !important; }
+
+/* Consistent actions: coral for primary, green only for WhatsApp. */
+.btn:not(.ghost):not([data-wa]), .kst-sticky {
+  background: var(--coral) !important;
+  color: #2a241e !important;
+  border: 0 !important;
+  box-shadow: 0 9px 22px rgba(0,0,0,.2) !important;
+  font: 600 .95rem var(--sans) !important;
+  letter-spacing: .01em !important;
+  text-transform: none !important;
+}
+.btn:not(.ghost):not([data-wa]):hover, .kst-sticky:hover { background: var(--coral-light) !important; }
+.btn.ghost, #p-order, .book .btn.ghost {
+  background: transparent !important;
+  color: inherit !important;
+  border: 1px solid currentColor !important;
+  box-shadow: none !important;
+}
+a.btn[data-wa], #p-wa, #o-wa { background: #21845f !important; color: #fff !important; box-shadow: none !important; }
+a.btn[data-wa]:hover, #p-wa:hover, #o-wa:hover { background: #176a4b !important; }
+.kst-sticky { animation: none !important; }
+.kst-sticky::after { display: none !important; }
+
+/* Detail panel and order dialog: light interiors, dark text, clear form controls. */
+.panel {
+  background: var(--sand-soft) !important;
+  color: var(--ink) !important;
+  border: 1px solid rgba(244,238,227,.8) !important;
+  box-shadow: 0 28px 80px rgba(0,0,0,.48) !important;
+}
+.panel .scroll, .p-body { background: var(--sand-soft) !important; }
+.p-body, .p-body p, .p-body li, .p-body dd, .p-body dt, .p-body span,
+.p-body .desc, .p-sub, .p-score { color: #425b5e !important; }
+.p-body h2, .p-body h3, .p-body h4, .p-body b, .p-body strong { color: var(--ink) !important; }
+.p-body h3::before { background: var(--sea) !important; }
+.spec { background: transparent !important; border: 0 !important; gap: 10px !important; }
+.spec div, .tiers > * { background: #fff !important; color: var(--ink) !important; border: 1px solid #e6ded0 !important; border-radius: 14px; }
+.spec small { background: #e6f0ea !important; color: var(--sea-deep) !important; }
+.spec b, .tiers b { color: var(--ink) !important; }
+.chips li { background: #e6f0ea !important; border-color: #ccddd5 !important; color: var(--ink) !important; }
+.acc { background: #fff !important; border-color: #e4dccf !important; }
+.acc > summary, .qa > summary { color: var(--ink) !important; }
+.acc[open] > summary { background: #f1eadf !important; }
+.accb, .accb p, .ilist li, .qa p { color: #425b5e !important; }
+.accb p.inote { color: #6f7c7b !important; }
+.warn { background: #f5ead5 !important; color: var(--ink) !important; border-left-color: #c99b52 !important; }
+.callout { background: #e8f0eb !important; color: var(--ink) !important; }
+.callout span { color: #425b5e !important; }
+.book { background: var(--bay) !important; border-top-color: rgba(244,238,227,.2) !important; color: #fff !important; }
+.book .price, .book .price * { color: #f8f4ec !important; }
+.book .price small, .book label, #p-from, #p-unit { color: #c6d6d2 !important; }
+.book input[type="date"], #p-date { background: #fff !important; color: var(--ink) !important; border: 1px solid #d5cdbf !important; color-scheme: light; }
+.p-close, .gal .nav, .gal .cnt, .gal .swipe-hint { background: rgba(8,42,50,.82) !important; border-color: rgba(255,255,255,.55) !important; }
+.gal .dots i.on, .gal .dots i[aria-current="true"] { background: var(--coral) !important; }
+dialog.od { background: var(--sand-soft) !important; color: var(--ink) !important; border: 1px solid #e3dbce !important; }
+.od h2, .od p, .od span { color: var(--ink) !important; }
+.od label { color: #425b5e !important; }
+.od input, .od select, .od textarea {
+  background: #fff !important;
+  border: 1px solid #d5cdbf !important;
+  color: var(--ink) !important;
+  color-scheme: light;
+}
+.od input::placeholder, .od textarea::placeholder { color: #748283 !important; }
+::selection { background: var(--coral); color: #2a241e; }
+
+/* Keep anchors clear of the fixed bar and prevent typography/layout regressions on mobile. */
+[id] { scroll-margin-top: 96px; }
+@media (max-width: 980px) {
+  .about { padding-top: 76px; }
+}
+@media (max-width: 600px) {
+  body { font-size: .98rem; }
+  .top .wrap { min-height: 64px; }
+  .logo { font-size: clamp(.82rem, 3.6vw, 1rem) !important; letter-spacing: .015em !important; }
+  .hero h1 { font-size: clamp(2.45rem, 10vw, 3.4rem); line-height: 1.02; }
+  .hero .lead { font-size: .96rem; }
+  .about { padding-top: 58px; }
+  .ab-grid { gap: 24px; }
+  .rute, .cta { margin-inline: 10px; border-radius: 24px !important; }
+  .card { border-radius: 18px !important; }
+  .booking-next { border-radius: 18px !important; }
+  .panel { width: calc(100vw - 16px) !important; max-width: calc(100vw - 16px) !important; }
+  .book { gap: 10px; }
+}
+@media (max-width: 360px) {
+  .hero h1 { font-size: 2.25rem; }
+  .logo { font-size: .76rem !important; }
+}
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3,
+html[lang="zh"] h1, html[lang="zh"] h2, html[lang="zh"] h3 { font-style: normal !important; }
+html[lang="ar"] .ab-text p { text-align: right !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* The visible prompt sits above the native date field until a date is selected. */
+.dph:not(.has) input[type="date"]:not(:focus) { color: transparent !important; }
+.dph.has input[type="date"], .dph input[type="date"]:focus { color: #fff !important; }
