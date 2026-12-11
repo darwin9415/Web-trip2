@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700;1,800;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
 :root {
@@ -1006,3 +1006,39 @@ footer.foot{background:#061c27;border-top:0}
 .foot .copy{border-top-color:#1f4558}
 .faq details,details{border-bottom-color:#1f4558}
 html[lang="ar"] .btn,html[lang="zh"] .btn{letter-spacing:0}
+
+
+/* =====================================================================
+   v5 — Hanya font & warna font: gaya kartu biru "FITNESS GEAR"
+   (judul tebal miring kapital, teks biasa putih bersih, aksen biru)
+   ===================================================================== */
+:root{--serif:"Montserrat","Segoe UI",system-ui,sans-serif;--display:"Montserrat","Segoe UI",system-ui,sans-serif;--sans:"Montserrat","Segoe UI",system-ui,sans-serif;
+  --txt:#ffffff;--txt-soft:#e3eef7;--txt-mute:#b4cddf;--txt-blue:#1e90ff}
+html,body,button,input,select,textarea,summary,.btn{font-family:var(--sans)}
+body{color:var(--txt);font-weight:400;letter-spacing:0}
+p,li,dd,dt,span,small,label,td,.ab-text p,.ab-card li p,.sec-head p,.hero .lead,.hero-cta-note,.cari-micro,.accb,.accb p,.ilist li,.qa p,.p-body p,.p-body li,.p-body span,.rute p,.route-stops p,.stops p,.where,.card p,.booking-next p,.booking-next li,.od p{color:var(--txt-soft)}
+.p-sub,.p-score,.p-body .desc,.cari label,.accb p.inote,.spec small,.spec div span,.book small,.book label,#p-from,#p-unit,.price small,.route-swipe-hint,.route-swipe-hint *{color:var(--txt-mute)!important}
+
+/* Judul: tebal, miring, kapital */
+h1,h2,.logo,.p-body h2,.od h2{font-family:var(--display)!important;font-style:italic!important;font-weight:800!important;text-transform:uppercase!important;letter-spacing:-.01em!important;color:var(--txt)}
+h1{font-weight:900!important;letter-spacing:-.02em!important}
+h1::first-line{color:var(--txt-blue)}
+h3,h4,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.p-body h3,.price strong,.meta .price strong,.facts div b,.ab-facts b,.tiers b,.spec b,.stops b,.route-stops b,.step::before,summary,.acc>summary,.qa>summary{
+  font-family:var(--display)!important;font-style:italic!important;font-weight:800!important;text-transform:none!important;letter-spacing:-.005em!important}
+h3,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.p-body h3,.price strong,.facts div b,.ab-facts b,.tiers b,.spec b,summary,.acc>summary,.qa>summary{color:var(--txt)!important}
+.stops b,.route-stops b,.step::before,.p-score b{color:var(--txt-blue)!important}
+.eyebrow{font-family:var(--sans);font-style:italic;font-weight:700;color:var(--txt-blue)!important}
+.tag{font-family:var(--sans);font-style:italic;font-weight:700;color:#fff}
+.price .price-old,#p-old-price{font-style:normal;font-weight:500}
+
+/* Navigasi & tombol: sans medium, putih */
+nav a,nav.menu a,.mnav a,.lang a,.lang summary,.foot a,.foot,.foot .copy{font-family:var(--sans);font-style:normal;font-weight:500;color:var(--txt)}
+.foot .copy{color:var(--txt-mute)}
+.btn,.cari .btn,.kst-sticky,.route-tabs button,.book .btn,#p-order,#p-wa,#o-wa,a.btn[data-wa],.book-button{font-family:var(--sans)!important;font-style:normal!important;font-weight:600!important;color:#fff!important;text-transform:none!important;letter-spacing:0!important}
+.more{font-family:var(--sans);font-style:normal;font-weight:600;color:var(--txt-blue)}
+.cari input,.cari select,.od input,.od textarea,.od select,#p-date{font-family:var(--sans);font-weight:500;color:#fff}
+.od label,.cari label{font-style:normal;font-weight:600;letter-spacing:.04em;text-transform:none}
+
+/* Bahasa non-Latin: tanpa miring/kapital */
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .logo,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3,html[lang="zh"] .logo,html[lang="ru"] h1::first-line{font-style:normal!important;text-transform:none!important}
+html[lang="ar"] h1::first-line,html[lang="zh"] h1::first-line{color:var(--txt-blue)}
