@@ -16,3 +16,6 @@ Paket ini merapikan tipografi, warna, jarak, header, panel pemesanan, kartu pake
 5. Jika sudah sesuai, commit ke branch yang dipakai GitHub Pages. Situs live tidak diubah oleh paket ini.
 
 Perubahan ini hanya visual: harga, konten paket, nomor WhatsApp, data pemesanan, terjemahan, dan kebijakan tidak disentuh. Jangan rilis sebelum memeriksa ulang harga, fasilitas, biaya yang belum termasuk, dan ketentuan perjalanan.
+
+
+Pembaruan terakhir juga merapikan dock pemesanan di panel detail ponsel: latar krem yang menyatu dengan panel, harga lebih kontras, input tanggal mint muda, dan tombol WhatsApp hijau yang lebih terbaca. Prompt tanggal tetap terbaca tanpa bertumpuk dengan segmen tanggal native.
