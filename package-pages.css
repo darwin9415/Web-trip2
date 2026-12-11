@@ -67,3 +67,6 @@ h3,.brand,.faq summary,.price-box strong{font-family:"Montserrat","Segoe UI",sys
 .description,.faq details p,.breadcrumbs,.site-footer,.price-box small,.specs dt{color:#b4cddf}
 .book-button{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-weight:600;font-style:normal;color:#fff}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
+.itinerary li{grid-template-columns:minmax(10.5rem,.36fr) minmax(0,1fr);column-gap:1.1rem;align-items:start}
+.itinerary time{line-height:1.4}
+@media(max-width:640px){.itinerary li{grid-template-columns:1fr;gap:.2rem}}
