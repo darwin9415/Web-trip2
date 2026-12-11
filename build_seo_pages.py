@@ -365,7 +365,7 @@ def sync_homepage(lang: str) -> None:
         old_inner = re.sub(r"^<h1\b[^>]*>|</h1>$", "", old_html, flags=re.S | re.I)
         tagline = html.unescape(re.sub(r"<[^>]+>", "", old_inner)).strip()
         is_current_h1 = tagline == HOME_H1[lang]
-        doc = doc[:h1_match.start()] + f"<h1>{e(HOME_H1[lang])}</h1>" + doc[h1_match.end():]
+        doc = doc[:h1_match.start()] + f"<h1>{highlight_h1(e(HOME_H1[lang]))}</h1>" + doc[h1_match.end():]
         lead_match = re.search(r'<p\s+class="lead"\s*>', doc, re.I)
         if lead_match and tagline and not is_current_h1:
             start = lead_match.end()
@@ -427,6 +427,14 @@ function applyWA(){'''
         if new_events not in doc:
             raise ValueError(f"Could not find card event handlers in {path.name}")
     path.write_text(doc, encoding="utf-8")
+
+
+H1_HIGHLIGHT = re.compile("(" + "|".join(map(re.escape, ["Labuan-Баджо", "Лабуан-Баджо", "لابوان باجو", "拉布安巴焦", "Labuan Bajo", "科莫多", "كومودو", "Комодо", "Komodo"])) + ")")
+
+
+def highlight_h1(text):
+    """Bungkus nama destinasi pada H1 agar dapat diberi warna aksen biru."""
+    return H1_HIGHLIGHT.sub(r'<span class="hl">\1</span>', text)
 
 
 def main() -> None:
