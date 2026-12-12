@@ -1,5 +1,10 @@
 # Komodo Season Trip — Modernisasi 2026
 
+## Identitas visual utama
+- Deep Ocean Blue sebagai warna dasar, Ivory sebagai latar konten, dan Coral sebagai aksen tombol serta interaksi.
+- Stylesheet homepage dimuat dengan urutan yang benar pada 11 bahasa.
+- Stylesheet detail paket dimuat pada 44 halaman dan versi generator disamakan.
+
 ## Pembaruan
 - Tema visual baru untuk 11 beranda bahasa: ocean teal, coral, ivory, tipografi modern, hero foto, navigasi sticky, kartu paket, form pencarian, FAQ, dan CTA.
 - Tema baru untuk 44 halaman detail paket.
