@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 BASE = "https://darwin9415.github.io/Web-trip2"
 WA_NUMBER = "6285337591753"  # Preserve the site's existing booking number.
 
@@ -280,6 +280,7 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta name="twitter:description" content="{e(meta_description)}">
   <meta name="twitter:image" content="{e(image)}">
   <link rel="stylesheet" href="../package-pages.css">
+  <link rel="stylesheet" href="../modern-package.css?v=1">
   <script type="application/ld+json">{ld1}</script>
   <script type="application/ld+json">{ld2}</script>
 </head>
