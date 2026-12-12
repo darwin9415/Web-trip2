@@ -203,3 +203,62 @@
   });
   setTimeout(() => items.forEach(clean), 6000);
 })();
+
+/* v8 — press ripple + card press + image skeleton shimmer */
+(() => {
+  const pressSel = '.btn, .card-actions .quick-view, .card-actions .full-detail, .cari .btn, #p-wa, #o-wa, #p-order';
+  function setRipple(el, e) {
+    const r = el.getBoundingClientRect();
+    const x = (('clientX' in e) ? e.clientX : (e.touches && e.touches[0] ? e.touches[0].clientX : r.left + r.width / 2)) - r.left;
+    const y = (('clientY' in e) ? e.clientY : (e.touches && e.touches[0] ? e.touches[0].clientY : r.top + r.height / 2)) - r.top;
+    el.style.setProperty('--rx', (x / r.width * 100) + '%');
+    el.style.setProperty('--ry', (y / r.height * 100) + '%');
+  }
+  function onDown(e) {
+    const el = e.target.closest(pressSel);
+    if (!el) return;
+    setRipple(el, e);
+    el.classList.add('is-press');
+  }
+  function onUp() {
+    document.querySelectorAll(pressSel + '.is-press').forEach(el => el.classList.remove('is-press'));
+    document.querySelectorAll('.card.is-press').forEach(el => el.classList.remove('is-press'));
+  }
+  document.addEventListener('pointerdown', onDown, { passive: true });
+  document.addEventListener('pointerup', onUp, { passive: true });
+  document.addEventListener('pointercancel', onUp, { passive: true });
+  document.addEventListener('pointerleave', e => {
+    if (e.target && e.target.classList) e.target.classList.remove('is-press');
+  }, true);
+
+  /* Card press feedback */
+  document.addEventListener('pointerdown', e => {
+    const c = e.target.closest('.card');
+    if (!c || e.target.closest('a,button')) return;
+    c.classList.add('is-press');
+  }, { passive: true });
+
+  /* Image skeleton while loading */
+  function wireThumbs(root) {
+    (root || document).querySelectorAll('.thumb img, .p-hero.gal img').forEach(img => {
+      const wrap = img.closest('.thumb') || img.closest('figure') || img.parentElement;
+      if (!wrap || wrap.dataset.skelWired) return;
+      wrap.dataset.skelWired = '1';
+      if (img.complete && img.naturalWidth) return;
+      wrap.classList.add('img-loading');
+      const done = () => wrap.classList.remove('img-loading');
+      img.addEventListener('load', done, { once: true });
+      img.addEventListener('error', done, { once: true });
+    });
+  }
+  wireThumbs();
+  const cards = document.getElementById('cards');
+  if (cards && 'MutationObserver' in window) {
+    new MutationObserver(() => wireThumbs(cards)).observe(cards, { childList: true, subtree: true });
+  }
+  /* Panel gallery images */
+  const panel = document.getElementById('panel');
+  if (panel && 'MutationObserver' in window) {
+    new MutationObserver(() => wireThumbs(panel)).observe(panel, { childList: true, subtree: true });
+  }
+})();

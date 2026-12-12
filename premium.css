@@ -1115,3 +1115,266 @@ h1 .hl{color:#fff!important}
 .spec small{display:inline-block!important;background:#2196f3;color:#fff!important;font-family:var(--sans);font-style:normal;font-weight:700;font-size:.78rem!important;line-height:1;letter-spacing:.03em!important;text-transform:uppercase;padding:7px 12px;border-radius:10px;max-width:100%}
 .spec b{display:block;font-family:var(--sans)!important;font-style:normal!important;font-weight:600!important;font-size:.95rem!important;line-height:1.55;color:#fff!important;overflow-wrap:anywhere}
 @media(max-width:420px){.spec{grid-template-columns:1fr}}
+
+/* =====================================================================
+   v8 — Animasi tekan + hover kartu + skeleton shimmer
+   3 warna kolaborasi:
+     --c-deep  #082432  → kedalaman laut / latar
+     --c-blue  #1A7BFF  → aksi (tombol, fokus, energi)
+     --c-gold  #D4A84B  → aksen premium / sorotan
+   ===================================================================== */
+:root{
+  --c-deep:#082432;
+  --c-blue:#1A7BFF;
+  --c-blue-2:#3B8FFF;
+  --c-gold:#D4A84B;
+  --c-gold-2:#E8C97A;
+  --ease-out:cubic-bezier(.2,.8,.2,1);
+  --ease-spring:cubic-bezier(.34,1.45,.64,1);
+}
+
+/* ----- Tombol: hover naik, tekan mengecil + kilau ----- */
+.btn,
+.card-actions .quick-view,
+.card-actions .full-detail,
+.cari .btn,
+#p-wa,
+#o-wa,
+#p-order,
+.kst-sticky,
+.route-tabs button,
+.nav-toggle{
+  position:relative;
+  overflow:hidden;
+  -webkit-tap-highlight-color:transparent;
+  transition:
+    transform .22s var(--ease-out),
+    background .22s ease,
+    border-color .22s ease,
+    box-shadow .28s var(--ease-out),
+    color .2s ease !important;
+}
+.btn:hover,
+.card-actions .quick-view:hover,
+.card-actions .full-detail:hover,
+.cari .btn:hover,
+#p-wa:hover,
+#o-wa:hover,
+#p-order:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 24px rgba(26,123,255,.28);
+}
+.btn:active,
+.card-actions .quick-view:active,
+.card-actions .full-detail:active,
+.cari .btn:active,
+#p-wa:active,
+#o-wa:active,
+#p-order:active,
+.kst-sticky:active,
+.route-tabs button:active,
+.nav-toggle:active{
+  transform:scale(.94) translateY(1px) !important;
+  box-shadow:0 2px 8px rgba(8,36,50,.35) !important;
+  transition-duration:.08s !important;
+}
+
+/* Kilau saat tekan (ripple soft) */
+.btn::after,
+.card-actions .quick-view::after,
+.card-actions .full-detail::after,
+.cari .btn::after,
+#p-wa::after,
+#o-wa::after,
+#p-order::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at var(--rx,50%) var(--ry,50%), rgba(255,255,255,.45) 0%, transparent 55%);
+  opacity:0;
+  transform:scale(.4);
+  transition:opacity .35s ease, transform .45s var(--ease-out);
+  pointer-events:none;
+  border-radius:inherit;
+}
+.btn.is-press::after,
+.card-actions .quick-view.is-press::after,
+.card-actions .full-detail.is-press::after,
+.cari .btn.is-press::after,
+#p-wa.is-press::after,
+#o-wa.is-press::after,
+#p-order.is-press::after{
+  opacity:1;
+  transform:scale(1.6);
+}
+
+/* Aksi utama: biru fitness */
+.btn:not(.ghost):not([data-wa]),
+.cari .btn,
+.card-actions .full-detail{
+  background:var(--c-blue) !important;
+  border-color:var(--c-blue) !important;
+  color:#fff !important;
+}
+.btn:not(.ghost):not([data-wa]):hover,
+.cari .btn:hover,
+.card-actions .full-detail:hover{
+  background:var(--c-blue-2) !important;
+  border-color:var(--c-blue-2) !important;
+}
+.card-actions .quick-view{
+  background:#11374a !important;
+  border:1.5px solid var(--c-blue) !important;
+  color:#fff !important;
+}
+.card-actions .quick-view:hover{
+  background:#1a4a63 !important;
+  border-color:var(--c-blue-2) !important;
+}
+a.btn[data-wa],#p-wa,#o-wa{
+  background:#1f9266 !important;
+  color:#fff !important;
+}
+a.btn[data-wa]:hover,#p-wa:hover,#o-wa:hover{
+  background:#177350 !important;
+}
+
+/* Aksen emas untuk logo & highlight */
+.logo i{background:var(--c-gold) !important}
+h1 .hl{color:var(--c-gold-2) !important}
+.eyebrow{color:var(--c-gold-2) !important}
+.itin li::before,
+.callout b{background:var(--c-blue) !important}
+.itin{border-left-color:var(--c-blue) !important}
+.itin b{color:var(--c-blue-2) !important}
+
+/* ----- Kartu: hover angkat, tekan tekan-dalam ----- */
+.card{
+  transform:translateY(0) scale(1);
+  transition:
+    transform .32s var(--ease-out),
+    box-shadow .32s var(--ease-out),
+    border-color .25s ease !important;
+  will-change:transform;
+  -webkit-tap-highlight-color:transparent;
+  border:1px solid transparent;
+}
+.card:hover{
+  transform:translateY(-8px) scale(1.012);
+  box-shadow:
+    0 22px 48px rgba(0,0,0,.38),
+    0 0 0 1px rgba(26,123,255,.28),
+    0 0 28px rgba(26,123,255,.12) !important;
+  border-color:rgba(26,123,255,.35);
+}
+.card:active,
+.card.is-press{
+  transform:translateY(-2px) scale(.985) !important;
+  box-shadow:
+    0 8px 20px rgba(0,0,0,.32),
+    0 0 0 2px rgba(26,123,255,.45) !important;
+  transition-duration:.1s !important;
+}
+.card .thumb{
+  overflow:hidden;
+  transition:transform .45s var(--ease-out);
+}
+.card:hover .thumb{
+  transform:scale(1.04);
+}
+.card:active .thumb,
+.card.is-press .thumb{
+  transform:scale(1.01);
+}
+
+/* ----- Skeleton shimmer ----- */
+@keyframes kst-shimmer{
+  0%{background-position:200% 0}
+  100%{background-position:-200% 0}
+}
+.skel,
+.card.skel .thumb,
+.card.skel .body > *,
+.skel-line,
+.skel-block{
+  background:linear-gradient(
+    105deg,
+    #0f3040 0%,
+    #0f3040 38%,
+    #1a4a63 50%,
+    #0f3040 62%,
+    #0f3040 100%
+  ) !important;
+  background-size:200% 100% !important;
+  animation:kst-shimmer 1.35s ease-in-out infinite !important;
+  color:transparent !important;
+  border-color:transparent !important;
+  pointer-events:none;
+  user-select:none;
+}
+.skel-line{
+  display:block;
+  height:12px;
+  border-radius:8px;
+  margin:8px 0;
+}
+.skel-line.lg{height:18px;width:72%}
+.skel-line.sm{height:10px;width:48%}
+.skel-block{
+  display:block;
+  border-radius:16px;
+  min-height:160px;
+}
+.card.skel{
+  pointer-events:none;
+  box-shadow:none !important;
+  transform:none !important;
+}
+.card.skel .thumb{
+  min-height:180px;
+  border-radius:16px;
+}
+.card.skel .tag,
+.card.skel h3,
+.card.skel .where,
+.card.skel .price,
+.card.skel .card-actions{
+  opacity:.55;
+}
+
+/* Thumb image loading shimmer */
+.thumb.img-loading{
+  position:relative;
+  background:#0f3040;
+}
+.thumb.img-loading::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    105deg,
+    transparent 0%,
+    transparent 40%,
+    rgba(26,123,255,.18) 50%,
+    transparent 60%,
+    transparent 100%
+  );
+  background-size:200% 100%;
+  animation:kst-shimmer 1.2s ease-in-out infinite;
+  pointer-events:none;
+  border-radius:inherit;
+}
+.thumb.img-loading img{opacity:0;transition:opacity .35s ease}
+.thumb:not(.img-loading) img{opacity:1}
+
+/* Reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .btn,.card,.card .thumb,
+  .card-actions .quick-view,.card-actions .full-detail,
+  .cari .btn,#p-wa,#o-wa,#p-order,.kst-sticky,.route-tabs button{
+    transition:none !important;
+  }
+  .btn:hover,.card:hover,.card:active,.btn:active{transform:none !important}
+  .skel,.skel-line,.skel-block,.card.skel .thumb,
+  .thumb.img-loading::after{animation:none !important}
+}
