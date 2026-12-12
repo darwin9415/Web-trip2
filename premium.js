@@ -5,7 +5,7 @@
   const slides = Array.from(deck.querySelectorAll('.route-slide'));
   if (slides.length < 2) return;
 
-  const compact = window.matchMedia('(max-width: 760px)');
+  const compact = window.matchMedia('(min-width: 0px)');
   const tablist = document.createElement('div');
   const labels = {
     id: 'Pilih rute perjalanan', en: 'Choose an itinerary', de: 'Reiseroute wählen',
