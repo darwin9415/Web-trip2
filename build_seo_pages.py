@@ -280,7 +280,7 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta name="twitter:description" content="{e(meta_description)}">
   <meta name="twitter:image" content="{e(image)}">
   <link rel="stylesheet" href="../package-pages.css">
-  <link rel="stylesheet" href="../modern-package.css?v=1">
+  <link rel="stylesheet" href="../modern-package.css?v=2">
   <script type="application/ld+json">{ld1}</script>
   <script type="application/ld+json">{ld2}</script>
 </head>

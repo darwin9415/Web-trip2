@@ -27,3 +27,17 @@ nav.menu{gap:clamp(14px,2.4vw,34px);font-size:.75rem;font-weight:700;letter-spac
 @media(max-width:900px){.hero{min-height:820px}.cari{grid-template-columns:1fr 1fr}.cari>div:nth-child(2){border-right:0}.cari .btn{grid-column:1/-1}.facts div{padding-inline:17px}}
 @media(max-width:650px){.wrap{width:min(100% - 34px,1240px)}header.top{background:rgba(5,35,43,.82);backdrop-filter:blur(16px)}.top .wrap{padding-block:12px}.logo{font-size:.9rem}.hero{min-height:900px;min-height:100svh;padding:120px 0 52px;background-position:58% center}.hero:before{background:linear-gradient(90deg,rgba(3,26,34,.82),rgba(3,26,34,.42)),linear-gradient(0deg,rgba(3,26,34,.7),transparent 70%)}.hero h1{font-size:clamp(2.85rem,13vw,4.6rem);max-width:10ch}.hero .lead{font-size:.96rem}.facts{margin:25px 0 20px}.facts div{padding-inline:12px}.facts div b{font-size:1.45rem}.facts div span{font-size:.68rem}.hero-cta-note{font-size:.76rem}.cari{grid-template-columns:1fr 1fr;padding:10px;border-radius:18px;gap:4px}.cari>div{padding:8px;border:0;border-bottom:1px solid var(--kst-line)}.cari>div:nth-child(2){border-bottom:1px solid var(--kst-line)}.cari>div:nth-child(3){grid-column:1/-1}.cari .btn{grid-column:1/-1;min-height:50px}.about,#cara,#faq{padding:76px 0}.rute{padding:76px 0}#paket{padding:78px 0!important}.cards{grid-template-columns:1fr;gap:16px}.card .body{padding:19px}.cta{padding:76px 0}.panel{border-radius:24px 24px 0 0}.panel .p-body{padding:20px}.foot{padding-bottom:90px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Final theme consistency: Deep Ocean, Ivory and Coral */
+:root{--kst-deep:#062b35;--kst-ink:#102c35;--kst-sea:#0b5960;--kst-coral:#ff8066;--kst-sand:#f7f4ec;--kst-white:#fff}
+body{background:var(--kst-sand)}
+#paket,#faq{background:var(--kst-sand)}
+#cara{background:#edf3ef}
+.cari{border-color:rgba(255,255,255,.82)}
+.cari .btn,.btn,.kst-sticky{background:var(--kst-coral)}
+.cari .btn:hover,.btn:hover{background:#ff9b83}
+.card,.booking-next,.ab-card{box-shadow:var(--kst-shadow)}
+.card:focus-within{outline:2px solid var(--kst-coral);outline-offset:3px}
+nav.menu a:focus-visible,.lang summary:focus-visible,.nav-toggle:focus-visible{outline-color:#ff9b83}
+@media(max-width:650px){.hero{background-position:60% center}.cari{box-shadow:0 16px 44px rgba(0,0,0,.22)}}
