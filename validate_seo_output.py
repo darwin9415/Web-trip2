@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 
 from build_seo_pages import BASE, HOME, HOME_DESCRIPTIONS, HOME_TITLES, LANGS, SLUGS
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 WA_NUMBER = "6285337591753"
 PRICE_BY_PACKAGE = [
     ("Rp 1.200.000", "Rp 1.500.000"),
