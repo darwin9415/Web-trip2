@@ -1,0 +1,720 @@
+{
+ "lang": "it",
+ "meta": {
+  "about_title": "Chi Siamo | Komodo Season Trip Labuan Bajo",
+  "about_desc": "Komodo Season Trip è un servizio di prenotazione tour a Labuan Bajo che lavora con operatori di barche e partner locali per i viaggi nel Parco Nazionale di Komodo.",
+  "contact_title": "Contattaci | Komodo Season Trip Labuan Bajo",
+  "contact_desc": "Contatta Komodo Season Trip in Jalan Alo Tanis, Labuan Bajo. Il modo più rapido è WhatsApp +62 853-3759-1753 o l'email komodoseasontriplabuanbajo@gmail.com.",
+  "privacy_title": "Informativa sulla Privacy | Komodo Season Trip",
+  "privacy_desc": "Come Komodo Season Trip raccoglie, usa, conserva e protegge i dati degli ospiti, e come richiederne la cancellazione.",
+  "terms_title": "Termini e Condizioni | Komodo Season Trip",
+  "terms_desc": "Politiche di prenotazione, acconto, pagamento, trasferimento, spostamento date, cancellazione e meteo di Komodo Season Trip Labuan Bajo.",
+  "safety_title": "Sicurezza e Turismo Responsabile | Komodo Season Trip",
+  "safety_desc": "Sicurezza a bordo, condizioni del mare, regole per incontrare i draghi di Komodo nel Parco Nazionale e tutela dell'ambiente.",
+  "faq_title": "FAQ — Domande Frequenti | Komodo Season Trip",
+  "faq_desc": "Risposte alle domande più comuni su prenotazioni, acconto, trasferimento, biglietti del parco nazionale e politica di cancellazione.",
+  "gallery_title": "Galleria Foto e Video | Komodo Season Trip",
+  "gallery_desc": "Galleria di destinazioni del Parco Nazionale di Komodo, barche e attività turistiche intorno a Labuan Bajo dai viaggi di Komodo Season Trip.",
+  "blog_title": "Articoli di Viaggio | Komodo Season Trip",
+  "blog_desc": "Guide di viaggio per Labuan Bajo e il Parco Nazionale di Komodo: scegliere il pacchetto, i biglietti e la preparazione del viaggio.",
+  "booking_title": "Prenota il tuo Viaggio | Komodo Season Trip",
+  "booking_desc": "Modulo di prenotazione di Komodo Season Trip Labuan Bajo. Scegli il pacchetto, compila i dati e conferma via WhatsApp."
+ },
+ "ui": {
+  "site_name": "Komodo Season Trip",
+  "tagline": "Il tuo partner di viaggio a Labuan Bajo",
+  "nav": {
+   "home": "Home",
+   "packages": "Pacchetti",
+   "destinations": "Destinazioni",
+   "gallery": "Galleria",
+   "blog": "Articoli",
+   "about": "Chi siamo",
+   "faq": "FAQ",
+   "contact": "Contatti",
+   "book": "Prenota"
+  },
+  "footer": {
+   "about": "Komodo Season Trip è un servizio di prenotazione tour a Labuan Bajo che lavora con operatori di barche e partner locali. Ti aiutiamo a esplorare il Parco Nazionale di Komodo in sicurezza e comodità.",
+   "explore": "Esplora",
+   "our_trips": "I nostri pacchetti",
+   "contact": "Contatti",
+   "address": "Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Orientale, Indonesia",
+   "rights": "Tutti i diritti riservati.",
+   "payment_note": "Pagamenti: bonifico bancario, contanti, QRIS. I dati del conto vengono inviati nella fattura dopo la conferma della prenotazione.",
+   "partner_note": "In collaborazione con operatori di barche e partner locali di Labuan Bajo."
+  },
+  "common": {
+   "view_details": "Dettagli",
+   "book_now": "Prenota ora",
+   "from": "Da",
+   "per_person": "/ persona",
+   "per_group": "/ gruppo",
+   "wa": "WhatsApp",
+   "email": "Email",
+   "read_more": "Leggi tutto",
+   "back": "Torna",
+   "close": "Chiudi",
+   "search": "Cerca",
+   "search_ph": "Cerca pacchetti, destinazioni o domande…",
+   "currency": "Valuta",
+   "estimate": "stima",
+   "all": "Tutto",
+   "send": "Invia",
+   "sending": "Invio…",
+   "loading": "Caricamento…",
+   "no_result": "Nessun risultato corrispondente.",
+   "home": "Home",
+   "prev": "Precedente",
+   "next": "Successivo",
+   "menu": "Apri menu",
+   "menu_close": "Chiudi menu",
+   "language": "Lingua",
+   "share": "Condividi"
+  }
+ },
+ "home": {
+  "hero_eyebrow": "Labuan Bajo · Parco Nazionale di Komodo",
+  "hero_title": "Scopri Komodo, Realizza il Viaggio dei Sogni",
+  "hero_lead": "Un servizio locale di prenotazione tour che ti collega agli operatori e ai partner fidati di Labuan Bajo — da un'intera giornata nel Parco Nazionale di Komodo a un tramonto arancione sull'isola di Kalong.",
+  "hero_cta": "Prenota il tuo Viaggio",
+  "hero_cta2": "Vedi i Pacchetti",
+  "badges": [
+   [
+    "Risposte rapide su WhatsApp",
+    "Gestite direttamente dal nostro team"
+   ],
+   [
+    "Piccoli gruppi",
+    "Un'esperienza più comoda e personale"
+   ],
+   [
+    "Guide locali",
+    "Compagne che conoscono la loro terra"
+   ],
+   [
+    "Prezzi trasparenti",
+    "Tutto chiaro prima di pagare"
+   ]
+  ],
+  "qf": {
+   "title": "Inizia la prenotazione",
+   "date": "Data del tour",
+   "guests": "Partecipanti",
+   "package": "Pacchetto",
+   "submit": "Verifica e Prenota"
+  },
+  "dest": {
+   "title": "Destinazioni Popolari",
+   "lead": "I luoghi che i nostri ospiti aspettano di più intorno a Labuan Bajo e al Parco Nazionale di Komodo.",
+   "items": [
+    {
+     "id": "padar",
+     "name": "Isola di Padar",
+     "loc": "Parco Nazionale di Komodo",
+     "desc": "Tre baie colorate da una sola cima — il panorama più iconico di Komodo."
+    },
+    {
+     "id": "komodo",
+     "name": "Isola di Komodo",
+     "loc": "Parco Nazionale di Komodo",
+     "desc": "Casa dell'antico drago di Komodo. Cammina con una guida ufficiale."
+    },
+    {
+     "id": "pink",
+     "name": "Pink Beach",
+     "loc": "Parco Nazionale di Komodo",
+     "desc": "Sabbia rosa rara e acqua cristallina per fare snorkeling."
+    },
+    {
+     "id": "kelor",
+     "name": "Isola di Kelor",
+     "loc": "Vicino a Labuan Bajo",
+     "desc": "Piccola isola con una breve salita e viste sull'alba."
+    },
+    {
+     "id": "rangko",
+     "name": "Grotta di Rangko e Batu Cermin",
+     "loc": "Labuan Bajo",
+     "desc": "Una piscina in grotta cristallina e corridoi illuminati sulla terraferma di Flores."
+    },
+    {
+     "id": "sylvia",
+     "name": "Collina di Sylvia",
+     "loc": "Labuan Bajo",
+     "desc": "Una collina facile con il miglior tramonto sul porto di Labuan Bajo."
+    }
+   ]
+  },
+  "why": {
+   "title": "Perché Scegliere Komodo Season Trip",
+   "lead": "Non vendiamo solo biglietti. Ci assicuriamo che ogni passo — dalla prima domanda al ritorno in hotel — sia onesto, chiaro e sicuro.",
+   "items": [
+    {
+     "h": "Partner locali selezionati",
+     "p": "Lavoriamo con operatori di barche e partner locali che conosciamo a Labuan Bajo. I dettagli di barca ed equipaggio vengono confermati prima della partenza."
+    },
+    {
+     "h": "Prezzi trasparenti",
+     "p": "Il prezzo che vedi è il prezzo che paghi. Cosa è incluso e cosa no è scritto chiaramente in ogni pagina del pacchetto."
+    },
+    {
+     "h": "Prenotazione facile",
+     "p": "Compila il modulo online, ricevi un codice di prenotazione e conferma rapidamente su WhatsApp. Nessuna app aggiuntiva."
+    },
+    {
+     "h": "Sicurezza prima di tutto",
+     "p": "Programmiamo le uscite solo quando le condizioni del mare sono sicure. Se il tempo peggiora, offriamo lo spostamento gratuito."
+    },
+    {
+     "h": "Flessibilità quando serve",
+     "p": "I cambi di data dopo l'acconto sono possibili finché c'è disponibilità della barca. Anche il punto di trasferimento può cambiare."
+    },
+    {
+     "h": "Supporto linguistico",
+     "p": "Il sito è disponibile in 11 lingue e il nostro team assiste ospiti da molti paesi."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Come Si Prenota",
+   "lead": "Quattro semplici passi dalla scelta del pacchetto alla partenza.",
+   "items": [
+    {
+     "t": "Scegli pacchetto e data",
+     "d": "Scegli il pacchetto adatto, poi stabilisci data di viaggio e numero di partecipanti."
+    },
+    {
+     "t": "Compila e invia",
+     "d": "Inserisci nome, email, WhatsApp e punto di trasferimento. Accetta termini e informativa sulla privacy."
+    },
+    {
+     "t": "Conferma e acconto",
+     "d": "Verifichiamo la disponibilità della barca, poi inviamo la fattura con i dettagli dell'acconto del 30%."
+    },
+    {
+     "t": "Pronto a partire",
+     "d": "Dopo il saldo ricevi la conferma finale. Ti veniamo a prendere in hotel come previsto."
+    }
+   ]
+  },
+  "gallery": {
+   "title": "Galleria dei Viaggi",
+   "lead": "Momenti dai viaggi dei nostri ospiti — barche, destinazioni e tramonti di Flores.",
+   "cta": "Apri la galleria completa"
+  },
+  "reviews": {
+   "title": "Recensioni degli Ospiti",
+   "lead": "Recensioni autentiche di ospiti che hanno viaggiato con noi.",
+   "empty": "Ancora nessuna recensione visibile. Le recensioni degli ospiti appariranno qui dopo la verifica dell'amministratore."
+  },
+  "faq": {
+   "title": "Domande Frequenti",
+   "lead": "Le domande più comuni prima di prenotare.",
+   "cta": "Vedi tutte le FAQ"
+  },
+  "blog": {
+   "title": "Articoli di Viaggio",
+   "lead": "Guide brevi e sincere da leggere prima di partire per Labuan Bajo.",
+   "cta": "Tutti gli articoli"
+  },
+  "contact": {
+   "title": "Pronti a Partire? Parliamone",
+   "lead": "Chiedi disponibilità, itinerari o l'offerta migliore. Il nostro team risponde su WhatsApp.",
+   "addr_l": "Indirizzo",
+   "wa_l": "WhatsApp",
+   "email_l": "Email",
+   "map_title": "La nostra posizione a Labuan Bajo",
+   "cta": "Chatta su WhatsApp",
+   "response_note": "La conferma della disponibilità avviene manualmente da parte del nostro team in orario di lavoro."
+  }
+ },
+ "about": {
+  "title": "Chi è Komodo Season Trip",
+  "lead": "Un servizio locale di prenotazione tour a Labuan Bajo che collega gli ospiti a operatori e partner fidati del Parco Nazionale di Komodo.",
+  "sections": [
+   {
+    "h": "Chi Siamo",
+    "p": [
+     "Komodo Season Trip è un servizio di prenotazione tour con sede in Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Orientale, Indonesia. Aiutiamo ospiti indonesiani e stranieri a pianificare e prenotare viaggi nel Parco Nazionale di Komodo — tra cui l'isola di Padar, Pink Beach, l'isola di Komodo, Manta Point e altre destinazioni di Flores.",
+     "Lavoriamo insieme a operatori di barche e partner locali di Labuan Bajo. Nome della barca, contatto del proprietario e capitano vengono registrati per ogni viaggio, così ogni uscita ha un responsabile chiaro. Non rivendichiamo la proprietà di barche o equipaggi specifici; ciò che garantiamo è un processo di prenotazione ordinato, prezzi trasparenti e assistenza dalla prima domanda fino al rientro in hotel."
+    ]
+   },
+   {
+    "h": "Cosa Facciamo",
+    "p": [
+     "Offriamo quattro pacchetti principali: Half Day Trip, One Day Trip Komodo, City Tour Labuan Bajo e Private Charter. Ogni pagina del pacchetto riporta itinerario, servizi inclusi ed esclusi, informazioni sul trasferimento e un prezzo chiaro senza costi nascosti.",
+     "Per il Private Charter, l'amministrazione invia un preventivo scritto in base alla tua richiesta — numero di persone, durata e destinazioni scelte. Ogni offerta viene concordata per iscritto prima di qualsiasi pagamento."
+    ]
+   },
+   {
+    "h": "Come Lavoriamo",
+    "p": [
+     "La disponibilità della barca viene verificata manualmente dal nostro team prima di confermare una prenotazione. Non dichiariamo mai disponibilità senza prima verificarla. Se il meteo o le condizioni del mare non sono sicure, l'operatore può offrire spostamento gratuito, un'alternativa o il rimborso totale secondo le nostre politiche.",
+     "Il trasferimento gratuito vale per tutti i pacchetti nell'area di Labuan Bajo. Fuori area può esserci un supplemento in base alla distanza, calcolato manualmente e concordato prima della partenza."
+    ]
+   },
+   {
+    "h": "I Nostri Valori",
+    "p": [
+     "Onestà: pubblichiamo solo recensioni reali e non inventiamo servizi, orari o capacità. Trasparenza: prezzi e politiche scritti chiaramente in ogni pagina. Sicurezza: le uscite avvengono solo con mare sicuro e gli ospiti sono sempre accompagnati da guide locali."
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contattaci",
+  "lead": "Siamo pronti ad aiutarti a pianificare il tuo viaggio a Labuan Bajo e nel Parco Nazionale di Komodo.",
+  "form_title": "Invia una Richiesta",
+  "form_lead": "Usa questo modulo per domande generali, preventivi Private Charter o date di gruppo. Per prenotare direttamente, usa il pulsante Prenota nella pagina del pacchetto.",
+  "fields": {
+   "name": "Nome completo",
+   "email": "Email",
+   "phone": "Numero WhatsApp (facoltativo)",
+   "subject": "Oggetto",
+   "subjects": [
+    "Domanda generale",
+    "Preventivo Private Charter",
+    "Date di gruppo",
+    "Collaborazione",
+    "Altro"
+   ],
+   "message": "Il tuo messaggio",
+   "message_ph": "Raccontaci i tuoi piani di viaggio: date, numero di partecipanti e cosa vuoi chiedere…",
+   "consent": "Accetto che i miei dati siano trattati secondo l'Informativa sulla Privacy per rispondere a questa richiesta.",
+   "send": "Invia Richiesta",
+   "success_title": "Richiesta inviata",
+   "success_body": "Grazie! Il nostro team risponderà via email o WhatsApp. Per una risposta più rapida puoi contattarci direttamente su WhatsApp."
+  },
+  "info_title": "Informazioni di Contatto",
+  "address_l": "Indirizzo",
+  "wa_l": "WhatsApp",
+  "wa_note": "Il modo più rapido per contattarci",
+  "email_l": "Email",
+  "email_note": "Risposta entro 24 ore",
+  "response_note": "La disponibilità della barca è confermata manualmente in orario di lavoro."
+ },
+ "privacy": {
+  "title": "Informativa sulla Privacy",
+  "lead": "Questa informativa spiega quali dati raccogliamo, con quale scopo, per quanto tempo li conserviamo e come richiederne la cancellazione.",
+  "updated": "Ultimo aggiornamento: dicembre 2026",
+  "sections": [
+   {
+    "h": "Dati che Raccogliamo",
+    "p": [
+     "Quando invii il modulo di prenotazione raccogliamo: nome completo, indirizzo email, numero WhatsApp, data del viaggio scelta, numero di partecipanti, hotel o punto di trasferimento, note speciali e il codice di prenotazione generato dal sistema.",
+     "Quando invii il modulo di richiesta raccogliamo nome, email, numero WhatsApp (facoltativo), oggetto e messaggio. Non raccogliamo dati di carte di credito e non conserviamo dati di pagamento su questo sito."
+    ]
+   },
+   {
+    "h": "Uso dei Dati",
+    "p": [
+     "I dati di prenotazione servono a: elaborare e confermare la prenotazione, verificare la disponibilità della barca, emettere la fattura, registrare acconto e saldo, inviare promemoria del viaggio e contattarti in caso di variazioni di orario.",
+     "I dati delle richieste servono solo a rispondere alla tua domanda. Non vendiamo, noleggiamo né condividiamo i tuoi dati personali con terzi per scopi di marketing."
+    ]
+   },
+   {
+    "h": "Servizi di Terze Parti",
+    "p": [
+     "I dati di prenotazione sono conservati in Google Sheets sull'account Google di questa attività (komodoseasontriplabuanbajo@gmail.com) ed elaborati tramite Google Apps Script. Le notifiche email usano il servizio di Google. Inviando un modulo, comprendi che i tuoi dati passano attraverso questi servizi.",
+     "Questo sito usa pulsanti WhatsApp click-to-chat. Premendo il pulsante, il tuo messaggio arriva all'app WhatsApp secondo le impostazioni del tuo dispositivo."
+    ]
+   },
+   {
+    "h": "Conservazione dei Dati",
+    "p": [
+     "I dati di prenotazione sono conservati finché servono alle operazioni e alla contabilità — per la durata della prenotazione più un ragionevole periodo di archiviazione per una piccola impresa (massimo 5 anni).",
+     "Le richieste che non diventano prenotazioni sono conservate al massimo 12 mesi, poi eliminate."
+    ]
+   },
+   {
+    "h": "Sicurezza dei Dati",
+    "p": [
+     "L'accesso ai dati è riservato al titolare dell'attività tramite un account Google protetto da password. Il pannello amministratore è protetto da autenticazione. Non mostriamo mai numeri di conto o dati di pagamento su pagine pubbliche; i dati del conto sono inviati solo nella tua fattura privata."
+    ]
+   },
+   {
+    "h": "I Tuoi Diritti",
+    "p": [
+     "Puoi chiedere quali dati conserviamo su di te, richiedere correzioni e chiederne la cancellazione. Le richieste di cancellazione possono essere inviate via WhatsApp all'amministratore: +62 853-3759-1753, indicando il tuo codice di prenotazione.",
+     "I dati legati a obblighi contabili (numero di prenotazione e importo) possono restare in forma sintetica dopo una richiesta di cancellazione, come previsto dagli obblighi di registrazione dell'attività."
+    ]
+   },
+   {
+    "h": "Consenso Separati",
+    "p": [
+     "Nel modulo di prenotazione, l'accettazione dei Termini e Condizioni e l'accettazione dell'Informativa sulla Privacy sono richieste come due azioni separate. Puoi spuntarle in modo indipendente; il modulo si invia solo con entrambe accettate."
+    ]
+   },
+   {
+    "h": "Modifiche all'Informativa",
+    "p": [
+     "Se questa informativa cambia, la data di aggiornamento qui sopra verrà modificata e i cambi valgono per i dati raccolti dopo tale data."
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "title": "Termini e Condizioni",
+  "lead": "Leggi questi termini prima di inviare una prenotazione. Inviando il modulo di prenotazione e spuntando i consensi, accetti questi termini.",
+  "updated": "Ultimo aggiornamento: dicembre 2026",
+  "sections": [
+   {
+    "h": "1. Processo di Prenotazione",
+    "p": [
+     "La prenotazione inizia quando invii il modulo nella pagina di prenotazione. Il sistema genera un codice di prenotazione e registra i tuoi dati, ma lo stato resta “In attesa di conferma”.",
+     "Il nostro team verifica manualmente la disponibilità della barca prima di confermare. La conferma arriva via email o WhatsApp insieme alla fattura. Non dichiariamo mai disponibilità senza prima verificare."
+    ]
+   },
+   {
+    "h": "2. Prezzi e Contenuto dei Pacchetti",
+    "p": [
+     "Prezzi dei pacchetti regolari: Half Day Trip Rp600.000, One Day Trip Komodo Rp1.200.000 e City Tour Labuan Bajo Rp700.000 (a persona). Il Private Charter non ha prezzo fisso; l'amministrazione invia un preventivo in base alla tua richiesta.",
+     "I servizi inclusi ed esclusi sono elencati in ogni pagina del pacchetto e in fattura. I biglietti del Parco Nazionale di Komodo e le altre tariffe ufficiali non sono inclusi nel prezzo del pacchetto; le tariffe sono fissate dall'autorità del parco e possono cambiare in qualsiasi momento."
+    ]
+   },
+   {
+    "h": "3. Acconto e Pagamento",
+    "p": [
+     "L'acconto per i pacchetti regolari è del 30% del totale e va pagato entro 24 ore dall'emissione della fattura. Un promemoria viene inviato 6 ore prima della scadenza. Se l'acconto non arriva, la prenotazione resta “In attesa di conferma” — non cancelliamo automaticamente.",
+     "Per il Private Charter, l'importo dell'acconto si concorda per iscritto tra amministrazione e ospite. Il saldo può avvenire prima o il giorno del viaggio come convenuto. Metodi di pagamento: bonifico, contanti o QRIS. I dati del conto compaiono solo su fattura o informazioni di pagamento private dopo la conferma, mai su pagine pubbliche."
+    ]
+   },
+   {
+    "h": "4. Trasferimento",
+    "p": [
+     "Trasferimento gratuito per tutti i pacchetti nell'area di Labuan Bajo. Fuori area può esserci un supplemento in base alla distanza, calcolato manualmente e concordato prima della partenza.",
+     "Attesa massima al punto di ritrovo: 15 minuti. Se l'ospite non si presenta, l'amministrazione proverà prima a contattarlo. Il punto di trasferimento può cambiare dopo la prenotazione via WhatsApp dell'amministratore."
+    ]
+   },
+   {
+    "h": "5. Meteo e Condizioni del Mare",
+    "p": [
+     "Se meteo o mare non sono sicuri, l'operatore può proporre uno spostamento senza costi extra. Se la data alternativa non è disponibile o adatta, offriamo un'alternativa (ad esempio altro pacchetto o destinazioni). Se non accetti l'alternativa proposta, hai diritto al rimborso totale."
+    ]
+   },
+   {
+    "h": "6. Cancellazione e Cambio Data",
+    "p": [
+     "Cancellazione da parte dell'ospite dopo il pagamento dell'acconto: l'acconto non è rimborsabile.",
+     "Il cambio data dopo l'acconto è consentito finché c'è disponibilità della barca, senza costi extra. Contatta l'amministrazione via WhatsApp il prima possibile."
+    ]
+   },
+   {
+    "h": "7. Responsabilità dell'Ospite",
+    "p": [
+     "Gli ospiti devono fornire dati corretti, presentarsi puntuali al punto di ritrovo, seguire le istruzioni di guide e ranger e rispettare le regole del Parco Nazionale di Komodo. Biglietti del parco e altre tariffe ufficiali sono a carico dell'ospite salvo diversa indicazione nella pagina del pacchetto."
+    ]
+   },
+   {
+    "h": "8. Limitazione di Responsabilità",
+    "p": [
+     "Komodo Season Trip lavora con operatori e partner locali. Ci impegniamo a scegliere bene i partner e a verificare ogni viaggio, ma eventi fuori dal nostro controllo (meteo estremo, cambiamenti nelle regole del parco o emergenze) possono influire sull'uscita. In tal caso ti contatteremo al più presto offrendo una soluzione secondo le condizioni meteo sopra."
+    ]
+   }
+  ]
+ },
+ "safety": {
+  "title": "Sicurezza e Turismo Responsabile",
+  "lead": "Un bel viaggio è un viaggio sicuro, che rispetta la natura e le comunità locali. Ecco le linee guida che seguiamo e che ci auguriamo segua anche tu.",
+  "sections": [
+   {
+    "h": "Sicurezza a Bordo",
+    "p": [
+     "Tutte le uscite in mare sono gestite da operatori locali. Dati della barca, contatto del proprietario e nome del capitano vengono registrati per ogni viaggio. Consigliamo di indossare sempre il giubbotto salvagente sulle barche piccole o durante lo snorkeling e di seguire le istruzioni dell'equipaggio.",
+     "Porta con te i tuoi farmaci contro il mal di mare se ne hai bisogno, applica la protezione solare prima di uscire e riponi gli oggetti di valore in una busta impermeabile."
+    ]
+   },
+   {
+    "h": "Condizioni del Mare e Meteo",
+    "p": [
+     "Orari e ordine delle destinazioni possono cambiare in base a meteo, correnti e maree per comfort e sicurezza. La decisione di partire o rimandare spetta all'operatore e ti informiamo il prima possibile.",
+     "Se le condizioni non sono sicure, lo spostamento non ha costi extra. I dettagli seguono i termini della pagina Termini e Condizioni."
+    ]
+   },
+   {
+    "h": "Incontro con i Draghi di Komodo",
+    "p": [
+     "Il drago di Komodo è un predatore selvatico. Sulle isole di Komodo e Rinca gli ospiti devono camminare con un ranger ufficiale del parco, seguire i sentieri stabiliti, mantenere le distanze, non dare cibo agli animali, non avvicinarsi troppo per le foto e mai camminare da soli. Le regole ufficiali sono fissate dall'autorità del parco e possono cambiare — segui le istruzioni dei ranger sul posto.",
+     "Indossa scarpe chiuse comode, porta acqua e proteggiti dal caldo. Alle ospiti in gravidanza e a chi ha condizioni di salute particolari consigliamo di consultarci prima di prenotare un trekking."
+    ]
+   },
+   {
+    "h": "Proteggere il Mare e le Barriere",
+    "p": [
+     "Durante snorkeling o immersioni: mai toccare, calpestare o aggrapparsi ai coralli; mai toccare o inseguire mante e vita marina; mai buttare rifiuti in mare. Usa, quando possibile, crema solare rispettosa delle barriere.",
+     "Taka Makassar e le sue secche sabbiose sono aree molto sensibili — segui lì le istruzioni della guida."
+    ]
+   },
+   {
+    "h": "Rispetto per le Comunità Locali",
+    "p": [
+     "Labuan Bajo è casa delle comunità manggarai e bajo. Chiedi il permesso prima di fotografare le persone, vestiti in modo sobrio nei villaggi, compra souvenir dalle attività locali e tratta guide ed equipaggi con rispetto. Il buon turismo lascia benefici, non ferite."
+    ]
+   }
+  ],
+  "updated": "Ultimo aggiornamento: dicembre 2026"
+ },
+ "faq_page": {
+  "lead": "Non trovi la risposta? Chiedicelo direttamente su WhatsApp — saremo felici di aiutarti.",
+  "general_h": "Domande Generali",
+  "items": [
+   [
+    "Come prenoto un tour?",
+    "Scegli un pacchetto nella pagina Pacchetti, premi il pulsante di prenotazione e compila il modulo: data, numero di partecipanti, nome, email, numero WhatsApp e punto di trasferimento. Dopo l'invio ricevi un codice di prenotazione e vieni indirizzato su WhatsApp per confermare. Il nostro team verifica la disponibilità della barca prima di confermare."
+   ],
+   [
+    "La prenotazione è confermata automaticamente?",
+    "No. Ogni conferma avviene manualmente dopo la verifica della disponibilità della barca. La prenotazione resta “In attesa di conferma” finché non inviamo conferma e fattura."
+   ],
+   [
+    "Quant'è l'acconto?",
+    "L'acconto per i pacchetti regolari è del 30% del totale, da pagare entro 24 ore dalla fattura. Un promemoria automatico viene inviato 6 ore prima della scadenza. Per il Private Charter l'acconto si concorda con l'amministrazione in base alla tua richiesta."
+   ],
+   [
+    "Quali metodi di pagamento sono disponibili?",
+    "Bonifico bancario, contanti o QRIS. I dati del conto sono inviati solo sulla tua fattura privata dopo la conferma della prenotazione — non vengono mai mostrati su pagine pubbliche."
+   ],
+   [
+    "I biglietti del parco sono inclusi?",
+    "No. I biglietti del Parco Nazionale di Komodo e le altre tariffe ufficiali non sono inclusi nel prezzo del pacchetto. Le tariffe sono fissate dall'autorità del parco e possono cambiare; le informazioni aggiornate sono sul sito ufficiale del parco (tnkomodo.ksdae.kehutanan.go.id) o dal nostro team alla prenotazione."
+   ],
+   [
+    "Il trasferimento è gratuito?",
+    "Sì, per tutti i pacchetti nell'area di Labuan Bajo. Fuori area può esserci un supplemento in base alla distanza, calcolato manualmente e concordato prima della partenza."
+   ],
+   [
+    "E se piove o il mare non è sicuro?",
+    "La sicurezza viene prima. Se meteo o mare non sono sicuri, l'operatore propone spostamento gratuito o un'alternativa. Se l'alternativa non fa per te, hai diritto al rimborso totale."
+   ],
+   [
+    "L'acconto è rimborsabile in caso di cancellazione?",
+    "Purtroppo no. La cancellazione da parte dell'ospite dopo il pagamento dell'acconto non è rimborsabile. Tuttavia il cambio data è possibile finché c'è disponibilità della barca — contattaci il prima possibile su WhatsApp."
+   ],
+   [
+    "Possono partecipare i bambini?",
+    "Sì. Scrivi l'età dei bambini nelle note della prenotazione così prepariamo giubbotti salvagente adeguati e consigli sull'itinerario. Per i trekking a Padar o Komodo, valuta le condizioni dei bambini e consultaci."
+   ],
+   [
+    "Quanti partecipanti ci sono per tour?",
+    "L'One Day Trip è un open trip (condiviso) con altri ospiti su un solo gommone veloce. Half Day, City Tour e Private Charter sono privati per il vostro gruppo. La capacità dipende dal tipo di barca disponibile nella data."
+   ],
+   [
+    "Cosa devo portare?",
+    "Vestiti leggeri e un ricambio, scarpe chiuse o sandali da trekking, crema solare, cappello, occhiali da sole, farmaci personali, contanti per i biglietti del parco e le spese personali, e una busta impermeabile per l'elettronica."
+   ],
+   [
+    "Qual è il periodo migliore per Labuan Bajo?",
+    "La stagione secca, da aprile a dicembre circa, porta di solito mari più calmi e cieli più limpidi. Le condizioni però variano ogni anno — verifica la situazione attuale prima di prenotare la barca."
+   ],
+   [
+    "Posso chiedere un itinerario su misura?",
+    "Sì, con il Private Charter. Il percorso segue i pacchetti principali e si può adattare; ritmo e tempo in ogni destinazione seguono i tuoi desideri. Un preventivo scritto arriva prima del pagamento."
+   ]
+  ]
+ },
+ "gallery_page": {
+  "lead": "Queste foto provengono da viaggi e destinazioni intorno a Labuan Bajo che serviamo. Clicca per ingrandire.",
+  "cats": {
+   "all": "Tutto",
+   "dest": "Destinazioni",
+   "boat": "Barche e Viaggi",
+   "city": "Labuan Bajo"
+  }
+ },
+ "booking": {
+  "title": "Prenota il tuo Viaggio",
+  "lead": "Compila il modulo qui sotto — il sistema crea un codice di prenotazione, salva l'ordine e ti porta su WhatsApp per confermare.",
+  "steps": [
+   "Pacchetto e data",
+   "Dati ospite",
+   "Consenso",
+   "Fatto"
+  ],
+  "labels": {
+   "package": "Pacchetto turistico",
+   "date": "Data del tour",
+   "guests": "Numero di partecipanti",
+   "name": "Nome completo",
+   "email": "Email",
+   "wa": "Numero WhatsApp",
+   "pickup": "Hotel / punto di trasferimento",
+   "pickup_ph": "Es. Bintang Flores Hotel, Labuan Bajo",
+   "notes": "Note speciali (facoltativo)",
+   "notes_ph": "Età dei bambini, esigenze particolari, pasti, ecc.",
+   "terms": "Ho letto e accetto i Termini e Condizioni.",
+   "privacy": "Accetto l'Informativa sulla Privacy e il trattamento dei miei dati per gestire questa prenotazione.",
+   "charter": "Il Private Charter non ha prezzo fisso. Il nostro team invierà un preventivo in base alle tue esigenze dopo la ricezione dell'ordine."
+  },
+  "price": "Prezzo",
+  "total": "Totale",
+  "dp": "Acconto 30%",
+  "submit": "Invia Prenotazione",
+  "sending": "Invio…",
+  "err_name": "Inserisci il tuo nome completo.",
+  "err_email": "Il formato dell'email non è ancora valido.",
+  "err_wa": "Il numero WhatsApp non è ancora valido (es. 08123456789 o 628123456789).",
+  "err_date": "Scegli la data del tour (al più presto domani).",
+  "err_pickup": "Indica il tuo hotel o punto di trasferimento.",
+  "err_terms": "Accetta i Termini e Condizioni per continuare.",
+  "err_privacy": "Accetta l'Informativa sulla Privacy per continuare.",
+  "err_send": "Spiacenti, la prenotazione non è stata salvata. Riprova o continua via WhatsApp.",
+  "success_title": "Prenotazione ricevuta!",
+  "success_body": "Il tuo codice di prenotazione:",
+  "success_note": "Conserva questo codice. Un ultimo passo: conferma la prenotazione su WhatsApp così il nostro team può verificare la disponibilità della barca e inviare la fattura.",
+  "wa_confirm": "Conferma su WhatsApp",
+  "wa_summary_title": "Riepilogo della tua prenotazione",
+  "note_public": "La prenotazione non è confermata finché il nostro team non verifica la disponibilità della barca. Nessun pagamento prima dell'emissione della fattura."
+ },
+ "blog_page": {
+  "lead": "Guide brevi e sincere per pianificare il tuo viaggio a Labuan Bajo e nel Parco Nazionale di Komodo."
+ },
+ "posts": [
+  {
+   "slug": "choosing-komodo-tour-package",
+   "title": "Scegliere il Pacchetto Komodo Giusto per Te",
+   "date": "2026-11-28",
+   "read": "4 min",
+   "excerpt": "Half Day, One Day Trip, City Tour o Private Charter? Ecco come scegliere il pacchetto adatto al tuo tempo, budget e stile di viaggio.",
+   "body": [
+    [
+     "p",
+     "Labuan Bajo offre molti modi per vivere il Parco Nazionale di Komodo, e il pacchetto giusto dipende da tre cose: il tempo che hai, il budget e lo stile di viaggio. Ecco una panoramica pratica."
+    ],
+    [
+     "h",
+     "Half Day Trip: un tramonto tranquillo"
+    ],
+    [
+     "p",
+     "Se arrivi nel pomeriggio o preferisci un ritmo rilassato, l'Half Day Trip pomeridiano è perfetto. Navigherai intorno all'isola di Kelor, farai snorkeling a Manjarite e chiuderai la giornata guardando migliaia di volpi volanti attraversare il cielo al tramonto sull'isola di Kalong. Ideale per famiglie con bambini e per chi non vuole svegliarsi all'alba."
+    ],
+    [
+     "h",
+     "One Day Trip: sei destinazioni in un giorno"
+    ],
+    [
+     "p",
+     "L'opzione più completa per chi ha poco tempo: Padar, Pink Beach, isola di Komodo, Manta Point, Taka Makassar e un altro punto di snorkeling in una sola giornata su gommone veloce. Porta con te energia — i panorami li valgono tutti."
+    ],
+    [
+     "h",
+     "City Tour: il lato di terra di Flores"
+    ],
+    [
+     "p",
+     "Non tutte le meraviglie sono in mare. Il City Tour di Labuan Bajo ti porta alla grotta Batu Cermin, alla piscina cristallina della grotta Rangko e al tramonto dalla collina di Sylvia — un tour privato comodo per 2–6 ospiti."
+    ],
+    [
+     "h",
+     "Private Charter: dettami il tuo ritmo"
+    ],
+    [
+     "p",
+     "Vuoi il tuo ritmo, un gruppo più numeroso o un itinerario su misura? Il Private Charter riserva un'intera barca per voi. Ogni richiesta è diversa, quindi i nostri preventivi sono sempre scritti su misura."
+    ],
+    [
+     "p",
+     "Hai ancora dubbi? Raccontaci i tuoi programmi su WhatsApp — ti aiutiamo a scegliere, senza alcun obbligo di prenotare."
+    ]
+   ]
+  },
+  {
+   "slug": "komodo-national-park-tickets",
+   "title": "Biglietti del Parco Nazionale di Komodo: Cosa Sapere",
+   "date": "2026-12-05",
+   "read": "3 min",
+   "excerpt": "I biglietti del parco non sono inclusi nel prezzo del tour. Ecco perché e come prepararsi.",
+   "body": [
+    [
+     "p",
+     "Una delle domande più frequenti è: “I biglietti del Parco Nazionale di Komodo sono inclusi nel prezzo del pacchetto?” La risposta: no. Il nostro prezzo copre barca, guida e i servizi elencati nella pagina del pacchetto — mentre i biglietti e le altre tariffe ufficiali sono fissati dall'autorità del parco e pagati direttamente dagli ospiti."
+    ],
+    [
+     "h",
+     "Perché non includerli nel prezzo?"
+    ],
+    [
+     "p",
+     "Le tariffe ufficiali possono cambiare e differiscono tra categorie (visitatori nazionali e stranieri, attività come trekking o immersioni). Separando i biglietti dal prezzo manteniamo prezzi coerenti invece di mostrare una stima che può rivelarsi sbagliata."
+    ],
+    [
+     "h",
+     "Come prepararsi?"
+    ],
+    [
+     "p",
+     "Controlla le tariffe aggiornate sul sito ufficiale del parco (tnkomodo.ksdae.kehutanan.go.id) o chiedi al nostro team alla prenotazione. Porta contanti sufficienti, tieni pronto il documento (passaporto/KTP) e arriva in anticipo se acquisti il biglietto in biglietteria."
+    ],
+    [
+     "p",
+     "Nota: alcuni punti come Taka Makassar possono chiudere temporaneamente per riposo ambientale su decisione dell'autorità. Segui le istruzioni di guide e ranger sul posto — conoscono le regole valide quel giorno."
+    ]
+   ]
+  },
+  {
+   "slug": "labuan-bajo-trip-preparation",
+   "title": "Preparare il Viaggio a Labuan Bajo: Lista e Consigli",
+   "date": "2026-12-10",
+   "read": "4 min",
+   "excerpt": "Dalle scarpe da trekking ai contanti per i biglietti — la lista che consigliamo per esperienza maturata accompagnando gli ospiti sul campo.",
+   "body": [
+    [
+     "p",
+     "Un viaggio al Parco Nazionale di Komodo di solito occupa un'intera giornata sotto il sole tropicale e in mare. La giusta preparazione fa la differenza tra un viaggio normale e uno davvero piacevole."
+    ],
+    [
+     "h",
+     "Abbigliamento e calzature"
+    ],
+    [
+     "ul",
+     [
+      "Vestiti leggeri a asciatura rapida e un ricambio",
+      "Scarpe chiuse o sandali da trekking per Padar e Komodo",
+      "Infradito per barca e spiaggia",
+      "Una giacca leggera per le traversate mattutine di vento"
+     ]
+    ],
+    [
+     "h",
+     "Attrezzatura personale"
+    ],
+    [
+     "ul",
+     [
+      "Crema solare (meglio se reef-safe) e burrocacao",
+      "Cappello e occhiali da sole",
+      "Farmaci personali, compresi quelli per il mal di mare se servono",
+      "Busta impermeabile per telefono e macchina fotografica",
+      "Borraccia riutilizzabile"
+     ]
+    ],
+    [
+     "h",
+     "Documenti e denaro"
+    ],
+    [
+     "ul",
+     [
+      "Documento (passaporto/KTP) per l'acquisto dei biglietti",
+      "Contanti sufficienti per biglietti e spese personali sulle isole",
+      "Conferma e codice di prenotazione"
+     ]
+    ],
+    [
+     "h",
+     "Consigli di salute e sicurezza"
+    ],
+    [
+     "p",
+     "Dormi bene prima della giornata, fai colazione prima di uscire e bevi acqua con regolarità. Durante lo snorkeling resta vicino alla guida, indossa il salvagente se non nuoti con sicurezza e non toccare mai i coralli. Se hai una condizione di salute particolare, scrivicelo alla prenotazione così adattiamo i nostri consigli."
+    ],
+    [
+     "p",
+     "Del resto ci pensiamo noi. A presto a Labuan Bajo!"
+    ]
+   ]
+  }
+ ]
+}

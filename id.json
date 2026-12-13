@@ -1,0 +1,720 @@
+{
+ "lang": "id",
+ "meta": {
+  "about_title": "Tentang Kami | Komodo Season Trip Labuan Bajo",
+  "about_desc": "Komodo Season Trip adalah penyedia layanan perjalanan wisata di Labuan Bajo yang bekerja sama dengan operator dan mitra lokal untuk trip Taman Nasional Komodo.",
+  "contact_title": "Kontak Kami | Komodo Season Trip Labuan Bajo",
+  "contact_desc": "Hubungi Komodo Season Trip di Jalan Alo Tanis, Labuan Bajo. Cepat dijangkau lewat WhatsApp +62 853-3759-1753 atau email komodoseasontriplabuanbajo@gmail.com.",
+  "privacy_title": "Kebijakan Privasi | Komodo Season Trip",
+  "privacy_desc": "Bagaimana Komodo Season Trip mengumpulkan, menggunakan, menyimpan, dan melindungi data pribadi tamu, serta cara meminta penghapusan data.",
+  "terms_title": "Syarat & Ketentuan | Komodo Season Trip",
+  "terms_desc": "Ketentuan pemesanan, DP, pembayaran, penjemputan, perubahan jadwal, pembatalan, dan kebijakan cuaca Komodo Season Trip Labuan Bajo.",
+  "safety_title": "Keselamatan & Wisata Bertanggung Jawab | Komodo Season Trip",
+  "safety_desc": "Panduan keselamatan kapal, kondisi laut, aturan bertemu komodo di Taman Nasional Komodo, dan pelestarian lingkungan.",
+  "faq_title": "FAQ — Pertanyaan Umum | Komodo Season Trip",
+  "faq_desc": "Jawaban pertanyaan yang paling sering diajukan tentang pemesanan trip Komodo, DP, penjemputan, tiket taman nasional, dan kebijakan pembatalan.",
+  "gallery_title": "Galeri Foto & Video | Komodo Season Trip",
+  "gallery_desc": "Galeri foto destinasi Taman Nasional Komodo, kapal, dan aktivitas wisata di Labuan Bajo dari perjalanan Komodo Season Trip.",
+  "blog_title": "Artikel Wisata | Komodo Season Trip",
+  "blog_desc": "Artikel dan panduan wisata Labuan Bajo serta Taman Nasional Komodo: memilih paket, biaya tiket, dan persiapan perjalanan.",
+  "booking_title": "Pesan Trip Anda | Komodo Season Trip",
+  "booking_desc": "Formulir pemesanan trip Komodo Season Trip Labuan Bajo. Pilih paket, isi data tamu, dan konfirmasi lewat WhatsApp."
+ },
+ "ui": {
+  "site_name": "Komodo Season Trip",
+  "tagline": "Partner perjalanan Anda di Labuan Bajo",
+  "nav": {
+   "home": "Beranda",
+   "packages": "Paket Wisata",
+   "destinations": "Destinasi",
+   "gallery": "Galeri",
+   "blog": "Artikel",
+   "about": "Tentang",
+   "faq": "FAQ",
+   "contact": "Kontak",
+   "book": "Pesan Trip"
+  },
+  "footer": {
+   "about": "Komodo Season Trip adalah penyedia layanan perjalanan wisata di Labuan Bajo yang bekerja sama dengan operator dan mitra lokal. Kami membantu Anda menjelajah Taman Nasional Komodo dengan aman dan nyaman.",
+   "explore": "Jelajahi",
+   "our_trips": "Paket Kami",
+   "contact": "Kontak",
+   "address": "Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Timur, Indonesia",
+   "rights": "Semua hak dilindungi.",
+   "payment_note": "Pembayaran: Bank Transfer, Cash, QRIS. Rincian rekening dikirim pada invoice setelah pemesanan dikonfirmasi.",
+   "partner_note": "Bekerja sama dengan operator kapal dan mitra lokal Labuan Bajo."
+  },
+  "common": {
+   "view_details": "Lihat detail",
+   "book_now": "Pesan sekarang",
+   "from": "Mulai",
+   "per_person": "/ orang",
+   "per_group": "/ rombongan",
+   "wa": "WhatsApp",
+   "email": "Email",
+   "read_more": "Baca selengkapnya",
+   "back": "Kembali",
+   "close": "Tutup",
+   "search": "Cari",
+   "search_ph": "Cari paket, destinasi, atau pertanyaan…",
+   "currency": "Mata uang",
+   "estimate": "estimasi",
+   "all": "Semua",
+   "send": "Kirim",
+   "sending": "Mengirim…",
+   "loading": "Memuat…",
+   "no_result": "Tidak ada hasil yang cocok.",
+   "home": "Beranda",
+   "prev": "Sebelumnya",
+   "next": "Berikutnya",
+   "menu": "Buka menu",
+   "menu_close": "Tutup menu",
+   "language": "Bahasa",
+   "share": "Bagikan"
+  }
+ },
+ "home": {
+  "hero_eyebrow": "Labuan Bajo · Taman Nasional Komodo",
+  "hero_title": "Jelajahi Komodo, Wujudkan Perjalanan Impian",
+  "hero_lead": "Penyedia layanan perjalanan wisata lokal yang menghubungkan Anda dengan operator dan mitra terbaik Labuan Bajo — dari satu hari penuh menjelajahi Taman Nasional Komodo hingga senja berwarna jingga di Pulau Kalong.",
+  "hero_cta": "Pesan Trip Anda",
+  "hero_cta2": "Lihat Paket Wisata",
+  "badges": [
+   [
+    "Respon cepat via WhatsApp",
+    "Dibalas langsung oleh tim kami"
+   ],
+   [
+    "Grup kecil",
+    "Suasana lebih nyaman dan personal"
+   ],
+   [
+    "Pemandu lokal",
+    "Teman jalan yang paham daerahnya"
+   ],
+   [
+    "Harga transparan",
+    "Rincian jelas sebelum Anda bayar"
+   ]
+  ],
+  "qf": {
+   "title": "Mulai pesanan Anda",
+   "date": "Tanggal trip",
+   "guests": "Jumlah peserta",
+   "package": "Paket",
+   "submit": "Cek & Pesan"
+  },
+  "dest": {
+   "title": "Destinasi Populer",
+   "lead": "Tempat-tempat yang paling dinantikan tamu kami di sekitar Labuan Bajo dan Taman Nasional Komodo.",
+   "items": [
+    {
+     "id": "padar",
+     "name": "Pulau Padar",
+     "loc": "Taman Nasional Komodo",
+     "desc": "Tiga teluk berwarna dari satu puncak bukit — panorama paling ikonik di Komodo."
+    },
+    {
+     "id": "komodo",
+     "name": "Pulau Komodo",
+     "loc": "Taman Nasional Komodo",
+     "desc": "Rumah kadal purba Komodo. Berjalan bersama ranger resmi di habitat aslinya."
+    },
+    {
+     "id": "pink",
+     "name": "Pink Beach",
+     "loc": "Taman Nasional Komodo",
+     "desc": "Pasir merah muda langka dan air jernih untuk snorkeling."
+    },
+    {
+     "id": "kelor",
+     "name": "Pulau Kelor",
+     "loc": "Dekat Labuan Bajo",
+     "desc": "Pulau kecil dengan pendakian singkat dan pemandangan matahari terbit."
+    },
+    {
+     "id": "rangko",
+     "name": "Gua Rangko & Batu Cermin",
+     "loc": "Labuan Bajo",
+     "desc": "Kolam gua jernih dan lorong bercahaya di sisi daratan Flores."
+    },
+    {
+     "id": "sylvia",
+     "name": "Bukit Sylvia",
+     "loc": "Labuan Bajo",
+     "desc": "Bukit ringan dengan senja terbaik di atas pelabuhan Labuan Bajo."
+    }
+   ]
+  },
+  "why": {
+   "title": "Mengapa Memilih Komodo Season Trip",
+   "lead": "Kami bukan sekadar menjual tiket perjalanan. Kami memastikan setiap tahap — dari pertanyaan pertama hingga Anda kembali ke hotel — berjalan jujur, jelas, dan aman.",
+   "items": [
+    {
+     "h": "Mitra lokal terpilih",
+     "p": "Kami bekerja sama dengan operator kapal dan mitra lokal Labuan Bajo yang sudah kami kenal. Detail kapal dan kru dikonfirmasi sebelum keberangkatan."
+    },
+    {
+     "h": "Harga transparan",
+     "p": "Harga yang tampil adalah harga yang Anda bayar. Apa yang termasuk dan tidak termasuk kami tulis jelas di setiap halaman paket."
+    },
+    {
+     "h": "Pemesanan mudah",
+     "p": "Isi formulir online, dapatkan kode booking, lalu konfirmasi cepat lewat WhatsApp. Tidak perlu aplikasi tambahan."
+    },
+    {
+     "h": "Keselamatan dulu",
+     "p": "Kami hanya menjadwalkan perjalanan saat kondisi laut aman. Jika cuaca buruk, kami tawarkan penjadwalan ulang tanpa biaya."
+    },
+    {
+     "h": "Fleksibel seperlunya",
+     "p": "Perubahan tanggal setelah DP diperbolehkan selama jadwal kapal tersedia. Lokasi penjemputan pun bisa disesuaikan."
+    },
+    {
+     "h": "Dukungan bahasa",
+     "p": "Situs kami tersedia dalam 11 bahasa dan tim siap membantu tamu dari berbagai negara."
+    }
+   ]
+  },
+  "steps": {
+   "title": "Cara Pemesanan",
+   "lead": "Empat langkah sederhana dari memilih paket hingga berangkat.",
+   "items": [
+    {
+     "t": "Pilih paket & tanggal",
+     "d": "Pilih paket yang sesuai, tentukan tanggal perjalanan dan jumlah peserta."
+    },
+    {
+     "t": "Isi data & kirim",
+     "d": "Lengkapi nama, email, WhatsApp, dan lokasi penjemputan. Setujui ketentuan dan kebijakan privasi."
+    },
+    {
+     "t": "Konfirmasi & DP",
+     "d": "Tim kami memeriksa ketersediaan kapal, lalu mengirim invoice beserta rincian pembayaran DP 30%."
+    },
+    {
+     "t": "Siap berangkat",
+     "d": "Setelah pelunasan, Anda menerima konfirmasi akhir. Kami jemput Anda di hotel sesuai jadwal."
+    }
+   ]
+  },
+  "gallery": {
+   "title": "Galeri Perjalanan",
+   "lead": "Potongan momen dari perjalanan tamu kami — kapal, destinasi, dan senja Flores.",
+   "cta": "Buka galeri lengkap"
+  },
+  "reviews": {
+   "title": "Ulasan Tamu",
+   "lead": "Ulasan asli dari tamu yang telah berwisata bersama kami.",
+   "empty": "Belum ada ulasan yang ditampilkan. Ulasan tamu akan muncul di sini setelah diverifikasi admin."
+  },
+  "faq": {
+   "title": "Pertanyaan Umum",
+   "lead": "Yang paling sering ditanyakan sebelum memesan.",
+   "cta": "Lihat semua FAQ"
+  },
+  "blog": {
+   "title": "Artikel Wisata",
+   "lead": "Baca panduan singkat sebelum berangkat ke Labuan Bajo.",
+   "cta": "Semua artikel"
+  },
+  "contact": {
+   "title": "Siap Berangkat? Hubungi Kami",
+   "lead": "Tanyakan ketersediaan, itinerary, atau penawaran terbaik. Tim kami membalas lewat WhatsApp.",
+   "addr_l": "Alamat",
+   "wa_l": "WhatsApp",
+   "email_l": "Email",
+   "map_title": "Lokasi kami di Labuan Bajo",
+   "cta": "Chat WhatsApp Sekarang",
+   "response_note": "Konfirmasi ketersediaan dilakukan manual oleh tim kami pada jam kerja."
+  }
+ },
+ "about": {
+  "title": "Tentang Komodo Season Trip",
+  "lead": "Penyedia layanan perjalanan wisata lokal di Labuan Bajo yang menghubungkan tamu dengan operator dan mitra terbaik di destinasi Taman Nasional Komodo.",
+  "sections": [
+   {
+    "h": "Siapa Kami",
+    "p": [
+     "Komodo Season Trip adalah penyedia layanan perjalanan wisata yang berbasis di Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Timur. Kami membantu tamu dari Indonesia dan mancanegara merencanakan dan memesan perjalanan ke Taman Nasional Komodo, termasuk Pulau Padar, Pink Beach, Pulau Komodo, Manta Point, dan destinasi lain di sekitar Flores.",
+     "Kami bekerja sama dengan operator kapal dan mitra lokal Labuan Bajo. Nama kapal, kontak pemilik, dan kapten dicatat untuk setiap perjalanan, sehingga setiap trip memiliki penanggung jawab yang jelas. Kami tidak mengklaim kepemilikan kapal atau kru tertentu; yang kami jamin adalah proses pemesanan yang rapi, harga yang transparan, dan pendampingan dari pertanyaan pertama sampai Anda kembali ke hotel."
+    ]
+   },
+   {
+    "h": "Apa yang Kami Lakukan",
+    "p": [
+     "Kami menyediakan empat paket utama: Half Day Trip, One Day Trip Komodo, City Tour Labuan Bajo, dan Private Charter. Setiap halaman paket memuat itinerary, fasilitas yang termasuk dan tidak termasuk, informasi penjemputan, serta harga yang jelas tanpa biaya tersembunyi.",
+     "Untuk Private Charter, admin memberikan penawaran berdasarkan permintaan dan kebutuhan tamu — jumlah peserta, durasi, dan destinasi pilihan. Setiap penawaran tertulis dan disepakati sebelum pembayaran."
+    ]
+   },
+   {
+    "h": "Cara Kami Bekerja",
+    "p": [
+     "Ketersediaan kapal diperiksa manual oleh tim kami sebelum pemesanan dikonfirmasi. Kami tidak pernah mengklaim kapal tersedia sebelum diperiksa. Jika cuaca atau kondisi laut tidak aman, operator dapat menawarkan penjadwalan ulang tanpa biaya tambahan, alternatif destinasi, atau pengembalian dana penuh sesuai ketentuan.",
+     "Penjemputan gratis berlaku untuk semua paket di dalam wilayah Labuan Bajo. Di luar wilayah tersebut, biaya tambahan dihitung manual berdasarkan jarak dan disepakati sebelum keberangkatan."
+    ]
+   },
+   {
+    "h": "Nilai Kami",
+    "p": [
+     "Kejujuran: kami hanya menampilkan ulasan asli dan tidak mengarang fasilitas, jadwal, atau kapasitas. Transparansi: harga dan ketentuan ditulis jelas di setiap halaman. Keselamatan: perjalanan hanya berjalan saat kondisi laut aman dan tamu selalu didampingi pemandu lokal."
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "title": "Hubungi Kami",
+  "lead": "Kami siap membantu Anda merencanakan perjalanan di Labuan Bajo dan Taman Nasional Komodo.",
+  "form_title": "Kirim Pertanyaan",
+  "form_lead": "Isi formulir berikut untuk pertanyaan umum, permintaan penawaran Private Charter, atau jadwal grup. Untuk pemesanan langsung, gunakan tombol Pesan Trip di halaman paket.",
+  "fields": {
+   "name": "Nama lengkap",
+   "email": "Email",
+   "phone": "Nomor WhatsApp (opsional)",
+   "subject": "Subjek",
+   "subjects": [
+    "Pertanyaan umum",
+    "Permintaan penawaran Private Charter",
+    "Jadwal grup / rombongan",
+    "Kerja sama / kemitraan",
+    "Lainnya"
+   ],
+   "message": "Pesan Anda",
+   "message_ph": "Ceritakan rencana perjalanan Anda: tanggal, jumlah peserta, dan hal yang ingin Anda tanyakan…",
+   "consent": "Saya setuju data saya diproses sesuai Kebijakan Privasi untuk menanggapi pertanyaan ini.",
+   "send": "Kirim Pertanyaan",
+   "success_title": "Pertanyaan Anda terkirim",
+   "success_body": "Terima kasih. Tim kami akan menanggapi melalui email atau WhatsApp. Untuk respons tercepat, Anda juga bisa menghubungi kami langsung lewat WhatsApp."
+  },
+  "info_title": "Informasi Kontak",
+  "address_l": "Alamat",
+  "wa_l": "WhatsApp",
+  "wa_note": "Cara tercepat menghubungi kami",
+  "email_l": "Email",
+  "email_note": "Balasan dikirim maksimal 1×24 jam",
+  "response_note": "Konfirmasi ketersediaan kapal dilakukan manual oleh tim kami pada jam kerja."
+ },
+ "privacy": {
+  "title": "Kebijakan Privasi",
+  "lead": "Kebijakan ini menjelaskan data apa yang kami kumpulkan, untuk apa digunakan, berapa lama disimpan, dan bagaimana Anda dapat meminta penghapusannya.",
+  "updated": "Terakhir diperbarui: Desember 2026",
+  "sections": [
+   {
+    "h": "Data yang Kami Kumpulkan",
+    "p": [
+     "Saat Anda mengirim formulir pemesanan, kami mengumpulkan: nama lengkap, alamat email, nomor WhatsApp, tanggal trip yang dipilih, jumlah peserta, nama hotel atau lokasi penjemputan, catatan khusus yang Anda tulis, serta kode booking yang dihasilkan sistem.",
+     "Saat Anda mengirim formulir pertanyaan (inquiry), kami mengumpulkan nama, email, nomor WhatsApp (opsional), subjek, dan isi pesan Anda. Kami tidak mengumpulkan data kartu kredit dan tidak menyimpan data pembayaran di website."
+    ]
+   },
+   {
+    "h": "Tujuan Penggunaan Data",
+    "p": [
+     "Data pemesanan digunakan untuk: memproses dan mengonfirmasi pemesanan Anda, memeriksa ketersediaan kapal, membuat invoice, mencatat pembayaran DP dan pelunasan, mengirim pengingat perjalanan, serta menghubungi Anda bila ada perubahan jadwal.",
+     "Data inquiry digunakan hanya untuk menjawab pertanyaan Anda. Kami tidak menjual, menyewakan, atau membagikan data pribadi Anda kepada pihak lain untuk tujuan pemasaran."
+    ]
+   },
+   {
+    "h": "Layanan Pihak Ketiga",
+    "p": [
+     "Data pemesanan disimpan pada Google Sheets di akun Google milik usaha ini (komodoseasontriplabuanbajo@gmail.com) dan diproses melalui Google Apps Script. Notifikasi email dikirim menggunakan layanan email Google. Dengan mengirim formulir, Anda memahami bahwa data Anda diproses melalui layanan tersebut.",
+     "Situs ini menggunakan tombol WhatsApp click-to-chat. Saat Anda menekan tombol tersebut, pesan Anda dibawa ke aplikasi WhatsApp sesuai pengaturan perangkat Anda."
+    ]
+   },
+   {
+    "h": "Masa Penyimpanan Data",
+    "p": [
+     "Data pemesanan disimpan selama diperlukan untuk keperluan operasional dan pembukuan usaha, yaitu selama pemesanan berlangsung ditambah jangka waktu arsip keuangan yang wajar untuk usaha kecil (maksimal 5 tahun).",
+     "Data inquiry yang tidak berlanjut menjadi pemesanan disimpan maksimal 12 bulan, lalu dihapus."
+    ]
+   },
+   {
+    "h": "Keamanan Data",
+    "p": [
+     "Akses ke data hanya dimiliki pemilik usaha melalui akun Google yang dilindungi kata sandi. Dashboard admin dilindungi autentikasi. Kami tidak menampilkan nomor rekening atau data pembayaran di halaman publik; rincian rekening hanya dikirim pada invoice pribadi Anda."
+    ]
+   },
+   {
+    "h": "Hak Anda",
+    "p": [
+     "Anda berhak menanyakan data apa yang kami simpan tentang Anda, meminta koreksi data yang salah, dan meminta penghapusan data. Permintaan penghapusan dapat disampaikan melalui WhatsApp admin: +62 853-3759-1753 dengan menyebutkan kode booking Anda.",
+     "Data yang terkait kewajiban pembukuan mungkin tetap disimpan dalam bentuk ringkas (nomor booking dan nilai transaksi) setelah permintaan penghapusan, sesuai kewajiban pencatatan usaha."
+    ]
+   },
+   {
+    "h": "Persetujuan yang Terpisah",
+    "p": [
+     "Pada formulir pemesanan, persetujuan terhadap Syarat & Ketentuan dan persetujuan terhadap Kebijakan Privasi diminta sebagai dua tindakan yang terpisah. Keduanya dapat Anda centang atau tolak secara mandiri; formulir hanya dapat dikirim bila keduanya Anda setujui."
+    ]
+   },
+   {
+    "h": "Perubahan Kebijakan",
+    "p": [
+     "Bila kebijakan ini berubah, tanggal pembaruan di atas akan kami sesuaikan dan perubahan berlaku untuk data yang dikumpulkan setelah tanggal tersebut."
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "title": "Syarat & Ketentuan",
+  "lead": "Mohon baca ketentuan berikut sebelum mengirim pemesanan. Dengan mengirim formulir pemesanan dan menyetujui kotak persetujuan, Anda dianggap menyetujui ketentuan ini.",
+  "updated": "Terakhir diperbarui: Desember 2026",
+  "sections": [
+   {
+    "h": "1. Proses Pemesanan",
+    "p": [
+     "Pemesanan dimulai saat Anda mengirim formulir di halaman pemesanan. Sistem menghasilkan kode booking dan mencatat data Anda, namun pemesanan Anda masih berstatus “Menunggu Konfirmasi”.",
+     "Tim kami memeriksa ketersediaan kapal secara manual sebelum mengonfirmasi. Konfirmasi dikirim lewat email atau WhatsApp beserta invoice. Kami tidak mengklaim kapal tersedia sebelum benar-benar diperiksa."
+    ]
+   },
+   {
+    "h": "2. Harga dan Isi Paket",
+    "p": [
+     "Harga paket reguler: Half Day Trip Rp600.000, One Day Trip Komodo Rp1.200.000, dan City Tour Labuan Bajo Rp700.000 (per orang). Private Charter tidak memiliki harga tetap; penawaran diberikan admin berdasarkan permintaan dan kebutuhan tamu.",
+     "Fasilitas yang termasuk dan tidak termasuk tercantum di halaman setiap paket dan pada invoice. Tiket masuk Taman Nasional Komodo dan biaya resmi lainnya tidak termasuk dalam harga paket; tarif resmi ditetapkan oleh Balai Taman Nasional Komodo dan dapat berubah sewaktu-waktu."
+    ]
+   },
+   {
+    "h": "3. DP dan Pembayaran",
+    "p": [
+     "DP paket reguler adalah 30% dari total harga dan harus dibayar maksimal 24 jam setelah invoice diterbitkan. Pengingat dikirim 6 jam sebelum batas waktu. Jika DP belum dibayar, status pemesanan tetap “Menunggu Konfirmasi” — kami tidak membatalkan pemesanan secara otomatis.",
+     "Untuk Private Charter, besaran DP ditentukan berdasarkan kesepakatan tertulis antara admin dan tamu. Pelunasan dapat dilakukan sebelum atau saat hari perjalanan sesuai kesepakatan. Metode pembayaran: Bank Transfer, Cash, atau QRIS. Rincian rekening hanya ditampilkan pada invoice atau informasi pembayaran pribadi setelah pesanan dikonfirmasi, bukan di halaman publik."
+    ]
+   },
+   {
+    "h": "4. Penjemputan",
+    "p": [
+     "Penjemputan gratis untuk semua paket di dalam wilayah Labuan Bajo. Di luar wilayah Labuan Bajo dapat dikenakan biaya tambahan berdasarkan jarak; biaya dihitung manual oleh admin dan disepakati sebelum keberangkatan.",
+     "Waktu tunggu maksimal 15 menit di lokasi penjemputan. Jika tamu tidak hadir, admin akan menghubungi terlebih dahulu sebelum mengambil keputusan. Lokasi penjemputan dapat diubah setelah booking melalui WhatsApp admin."
+    ]
+   },
+   {
+    "h": "5. Cuaca dan Kondisi Laut",
+    "p": [
+     "Jika cuaca atau kondisi laut tidak aman, operator dapat menawarkan penjadwalan ulang tanpa biaya tambahan. Jika tanggal pengganti tidak tersedia atau tidak sesuai, kami menawarkan alternatif lain (misalnya paket atau destinasi berbeda). Jika Anda tidak menerima alternatif yang ditawarkan, Anda berhak atas pengembalian dana penuh."
+    ]
+   },
+   {
+    "h": "6. Pembatalan dan Perubahan Tanggal",
+    "p": [
+     "Pembatalan oleh tamu setelah DP dibayar: DP tidak dapat dikembalikan.",
+     "Perubahan tanggal setelah DP dibayar diperbolehkan selama jadwal kapal tersedia, tanpa biaya tambahan. Silakan hubungi admin melalui WhatsApp sedini mungkin."
+    ]
+   },
+   {
+    "h": "7. Kewajiban Tamu",
+    "p": [
+     "Tamu wajib memberikan data yang benar, hadir tepat waktu di titik penjemputan, mengikuti arahan pemandu dan ranger, serta mematuhi aturan Taman Nasional Komodo. Tiket masuk taman nasional dan biaya resmi lainnya dibayar sendiri oleh tamu kecuali dinyatakan lain di halaman paket."
+    ]
+   },
+   {
+    "h": "8. Batasan Tanggung Jawab",
+    "p": [
+     "Komodo Season Trip bekerja sama dengan operator dan mitra lokal. Kami berupaya memilih mitra yang tepat dan memverifikasi detail setiap perjalanan, namun kejadian di luar kendali (cuaca ekstrem, perubahan aturan taman nasional, atau keadaan darurat) dapat memengaruhi jalannya perjalanan. Bila hal ini terjadi, kami akan menghubungi Anda sesegera mungkin dan menawarkan solusi sesuai ketentuan cuaca di atas."
+    ]
+   }
+  ]
+ },
+ "safety": {
+  "title": "Keselamatan & Wisata Bertanggung Jawab",
+  "lead": "Perjalanan yang menyenangkan adalah perjalanan yang aman dan menghormati alam serta masyarakat setempat. Berikut panduan yang kami pegang dan kami harap Anda ikuti.",
+  "sections": [
+   {
+    "h": "Keselamatan di Kapal",
+    "p": [
+     "Seluruh perjalanan laut dilayani oleh operator kapal lokal. Detail kapal, kontak pemilik, dan nama kapten dicatat untuk setiap perjalanan. Kami menyarankan tamu selalu memakai jaket pelampung saat berada di perahu kecil atau saat snorkeling, dan mengikuti arahan kru.",
+     "Bawa obat pribadi bila Anda mudah mabuk laut, gunakan sunscreen sebelum berangkat, dan simpan barang berharga dalam wadah kering."
+    ]
+   },
+   {
+    "h": "Kondisi Laut dan Cuaca",
+    "p": [
+     "Jadwal dan urutan destinasi dapat berubah mengikuti cuaca, arus, dan pasang surut demi kenyamanan dan keselamatan. Keputusan berangkat atau menunda berada pada operator dan kami informasikan sejak dini.",
+     "Jika cuaca tidak aman, penjadwalan ulang tidak dikenakan biaya tambahan. Detailnya mengikuti ketentuan pada halaman Syarat & Ketentuan."
+    ]
+   },
+   {
+    "h": "Bertemu Komodo di Habitatnya",
+    "p": [
+     "Komodo adalah predator liar. Di Pulau Komodo dan Rinca, tamu wajib berjalan bersama ranger resmi Taman Nasional Komodo, mengikuti jalur yang ditentukan, menjaga jarak, tidak memberi makan, tidak mendekat untuk memotret berlebihan, dan tidak berjalan sendirian. Peraturan resmi kunjungan ditetapkan oleh Balai Taman Nasional Komodo dan dapat berubah — ikuti arahan ranger di lokasi.",
+     "Gunakan sepatu tertutup yang nyaman, bawa air minum, dan lindungi diri dari panas. Ibu hamil dan tamu dengan kondisi kesehatan khusus disarankan berkonsultasi dengan kami sebelum memesan trekking."
+    ]
+   },
+   {
+    "h": "Menjaga Laut dan Terumbu Karang",
+    "p": [
+     "Saat snorkeling atau menyelam: jangan menyentuh, menginjak, atau berpegangan pada terumbu karang; jangan menyentuh atau mengejar manta dan biota laut; jangan membuang sampah ke laut. Gunakan tabir surya ramah terumbu karang (reef-safe) bila tersedia.",
+     "Taka Makassar dan gisik pasir adalah area yang sangat sensitif — ikuti arahan pemandu saat berada di sana."
+    ]
+   },
+   {
+    "h": "Menghormati Masyarakat Lokal",
+    "p": [
+     "Labuan Bajo adalah rumah bagi masyarakat Manggarai dan Bajo. Minta izin sebelum memotret orang, berpakaian sopan saat berkunjung ke desa, beli oleh-oleh dari usaha lokal, dan perlakukan pemandu serta kru dengan hormat. Wisata yang baik meninggalkan manfaat, bukan bekas."
+    ]
+   }
+  ],
+  "updated": "Terakhir diperbarui: Desember 2026"
+ },
+ "faq_page": {
+  "lead": "Tidak menemukan jawaban? Tanyakan langsung lewat WhatsApp — kami dengan senang hati membantu.",
+  "general_h": "Pertanyaan Umum",
+  "items": [
+   [
+    "Bagaimana cara memesan trip?",
+    "Pilih paket di halaman Paket Wisata, tekan tombol pemesanan, lalu isi formulir: tanggal trip, jumlah peserta, nama, email, nomor WhatsApp, dan lokasi penjemputan. Setelah dikirim, Anda menerima kode booking dan diarahkan ke WhatsApp untuk konfirmasi. Tim kami memeriksa ketersediaan kapal sebelum pemesanan dikonfirmasi."
+   ],
+   [
+    "Apakah pemesanan otomatis dikonfirmasi?",
+    "Tidak. Semua konfirmasi dilakukan manual oleh tim kami setelah ketersediaan kapal diperiksa. Status pemesanan Anda adalah “Menunggu Konfirmasi” sampai kami mengirim konfirmasi dan invoice."
+   ],
+   [
+    "Berapa DP yang harus dibayar?",
+    "DP paket reguler adalah 30% dari total harga dan dibayar maksimal 24 jam setelah invoice diterbitkan. Pengingat otomatis dikirim 6 jam sebelum batas waktu. Untuk Private Charter, besaran DP disepakati bersama admin sesuai permintaan Anda."
+   ],
+   [
+    "Apa saja metode pembayarannya?",
+    "Bank Transfer, Cash, atau QRIS. Rincian rekening hanya dikirim pada invoice pribadi setelah pemesanan dikonfirmasi — kami tidak menampilkannya di halaman publik."
+   ],
+   [
+    "Apakah tiket Taman Nasional Komodo termasuk?",
+    "Tidak. Tiket masuk Taman Nasional Komodo dan biaya resmi lainnya belum termasuk dalam harga paket. Tarif resmi ditetapkan oleh Balai Taman Nasional Komodo dan dapat berubah; informasi terkini dapat dilihat di situs resmi Balai Taman Nasional Komodo (tnkomodo.ksdae.kehutanan.go.id) atau ditanyakan ke tim kami saat pemesanan."
+   ],
+   [
+    "Apakah penjemputan gratis?",
+    "Ya, penjemputan gratis untuk semua paket di dalam wilayah Labuan Bajo. Di luar wilayah Labuan Bajo dapat dikenakan biaya tambahan berdasarkan jarak, dihitung manual oleh admin dan disepakati sebelum keberangkatan."
+   ],
+   [
+    "Bagaimana jika hujan atau laut tidak aman?",
+    "Keselamatan adalah prioritas kami. Jika cuaca atau kondisi laut tidak aman, operator menawarkan penjadwalan ulang tanpa biaya tambahan, atau alternatif lain. Jika alternatif tidak sesuai untuk Anda, Anda berhak atas pengembalian dana penuh."
+   ],
+   [
+    "Apakah DP bisa dikembalikan jika saya membatalkan?",
+    "Sayangnya tidak. Pembatalan oleh tamu setelah DP dibayar tidak dapat direfund. Namun, perubahan tanggal diperbolehhi selama jadwal kapal tersedia — hubungi kami sedini mungkin lewat WhatsApp."
+   ],
+   [
+    "Apakah anak-anak boleh ikut?",
+    "Ya. Mohon tuliskan usia anak pada catatan pemesanan agar kami dapat menyiapkan jaket pelampung yang sesuai dan rekomendasi itinerary. Untuk trekking di Pulau Padar atau Komodo, pertimbangkan kondisi anak dan konsultasikan dengan kami."
+   ],
+   [
+    "Berapa jumlah peserta dalam satu trip?",
+    "One Day Trip berjalan sebagai open trip (sharing) dengan peserta lain dalam satu speedboat. Half Day, City Tour, dan Private Charter bersifat privat untuk grup Anda. Kapasitas mengikuti jenis kapal yang tersedia pada tanggal perjalanan."
+   ],
+   [
+    "Apa yang perlu saya bawa?",
+    "Pakaian ringan dan ganti pakaian, sepatu tertutup atau sandal gunung untuk trekking, sunscreen, topi, kacamata hitam, obat pribadi, uang tunai untuk tiket taman nasional dan pengeluaran pribadi, serta tas kedap air untuk alat elektronik."
+   ],
+   [
+    "Kapan waktu terbaik mengunjungi Labuan Bajo?",
+    "Musim kemarau sekitar April hingga Desember umumnya membawa laut yang lebih tenang dan langit yang lebih cerah. Namun kondisi dapat berbeda tiap tahun — cek kondisi terkini sebelum memesan kapal."
+   ],
+   [
+    "Apakah bisa meminta itinerary khusus?",
+    "Ya, melalui Private Charter. Rute mengikuti paket utama dan dapat disesuaikan; tempo dan lama singgah di tiap destinasi menyesuaikan keinginan Anda. Penawaran diberikan tertulis sebelum Anda membayar."
+   ]
+  ]
+ },
+ "gallery_page": {
+  "lead": "Foto-foto ini diambil dari perjalanan dan destinasi sekitar Labuan Bajo yang kami layani. Klik untuk memperbesar.",
+  "cats": {
+   "all": "Semua",
+   "dest": "Destinasi",
+   "boat": "Kapal & Perjalanan",
+   "city": "Labuan Bajo"
+  }
+ },
+ "booking": {
+  "title": "Pesan Trip Anda",
+  "lead": "Isi formulir berikut — sistem akan membuat kode booking, menyimpan pesanan Anda, lalu mengarahkan Anda ke WhatsApp untuk konfirmasi.",
+  "steps": [
+   "Paket & tanggal",
+   "Data tamu",
+   "Persetujuan",
+   "Selesai"
+  ],
+  "labels": {
+   "package": "Paket wisata",
+   "date": "Tanggal trip",
+   "guests": "Jumlah peserta",
+   "name": "Nama lengkap",
+   "email": "Email",
+   "wa": "Nomor WhatsApp",
+   "pickup": "Nama hotel / lokasi penjemputan",
+   "pickup_ph": "Contoh: Hotel Bintang Flores, Labuan Bajo",
+   "notes": "Catatan khusus (opsional)",
+   "notes_ph": "Usia anak, kebutuhan khusus, makanan, dll.",
+   "terms": "Saya telah membaca dan menyetujui Syarat & Ketentuan.",
+   "privacy": "Saya menyetujui Kebijakan Privasi dan pemrosesan data saya untuk memproses pemesanan ini.",
+   "charter": "Private Charter tidak memiliki harga tetap. Tim kami akan mengirim penawaran sesuai kebutuhan Anda setelah pesanan diterima."
+  },
+  "price": "Harga",
+  "total": "Total",
+  "dp": "DP 30%",
+  "submit": "Kirim Pemesanan",
+  "sending": "Mengirim…",
+  "err_name": "Mohon isi nama lengkap Anda.",
+  "err_email": "Format email belum benar.",
+  "err_wa": "Nomor WhatsApp belum benar (contoh: 08123456789 atau 628123456789).",
+  "err_date": "Pilih tanggal trip (minimal besok).",
+  "err_pickup": "Mohon isi nama hotel atau lokasi penjemputan.",
+  "err_terms": "Mohon setujui Syarat & Ketentuan untuk melanjutkan.",
+  "err_privacy": "Mohon setujui Kebijakan Privasi untuk melanjutkan.",
+  "err_send": "Maaf, pesanan gagal tersimpan. Silakan coba lagi atau lanjutkan lewat WhatsApp.",
+  "success_title": "Pesanan diterima!",
+  "success_body": "Kode booking Anda:",
+  "success_note": "Simpan kode ini. Satu langkah lagi: konfirmasikan pesanan Anda lewat WhatsApp agar tim kami dapat memeriksa ketersediaan kapal dan mengirim invoice.",
+  "wa_confirm": "Konfirmasi lewat WhatsApp",
+  "wa_summary_title": "Ringkasan pesanan Anda",
+  "note_public": "Pemesanan belum dikonfirmasi sampai tim kami memeriksa ketersediaan kapal. Tidak ada pembayaran sebelum invoice diterbitkan."
+ },
+ "blog_page": {
+  "lead": "Panduan singkat dan jujur untuk merencanakan perjalanan Anda di Labuan Bajo dan Taman Nasional Komodo."
+ },
+ "posts": [
+  {
+   "slug": "memilih-paket-wisata-komodo",
+   "title": "Memilih Paket Wisata Komodo yang Tepat untuk Anda",
+   "date": "2026-11-28",
+   "read": "4 mnt",
+   "excerpt": "Half Day, One Day Trip, City Tour, atau Private Charter? Ini cara memilih paket yang paling sesuai dengan waktu, budget, dan gaya perjalanan Anda.",
+   "body": [
+    [
+     "p",
+     "Labuan Bajo menawarkan banyak cara menikmati Taman Nasional Komodo, dan paket yang tepat sangat bergantung pada tiga hal: waktu yang Anda miliki, budget, dan gaya perjalanan. Berikut ringkasan praktisnya."
+    ],
+    [
+     "h",
+     "Half Day Trip: senja yang tenang"
+    ],
+    [
+     "p",
+     "Jika Anda baru tiba siang hari atau ingin jadwal yang santai, Half Day Trip sore hari adalah pilihan pas. Anda akan menyusuri Pulau Kelor, snorkeling di Manjarite, dan menutup hari menyaksikan ribuan kalong terbang melintasi langit senja Pulau Kalong. Cocok untuk keluarga dengan anak maupun tamu yang tidak ingin bangun subuh."
+    ],
+    [
+     "h",
+     "One Day Trip: enam destinasi dalam sehari"
+    ],
+    [
+     "p",
+     "Paket paling lengkap untuk tamu yang waktunya terbatas: Padar, Pink Beach, Pulau Komodo, Manta Point, Taka Makassar, dan satu titik snorkeling lagi dalam satu hari penuh dengan speedboat. Siapkan tenaga — pemandangannya sepadan."
+    ],
+    [
+     "h",
+     "City Tour: sisi daratan Flores"
+    ],
+    [
+     "p",
+     "Tidak semua pesona ada di laut. City Tour Labuan Bajo membawa Anda ke Gua Batu Cermin, kolam jernih Gua Rangko, dan senja di Bukit Sylvia — perjalanan privat yang nyaman untuk 2–6 tamu."
+    ],
+    [
+     "h",
+     "Private Charter: bebas menentukan ritme"
+    ],
+    [
+     "p",
+     "Ingin tempo sendiri, rombongan lebih besar, atau kombinasi rute khusus? Private Charter menyewakan satu kapal khusus untuk Anda. Karena setiap permintaan berbeda, penawaran kami buat tertulis sesuai kebutuhan Anda."
+    ],
+    [
+     "p",
+     "Masih ragu? Ceritakan rencana Anda ke tim kami lewat WhatsApp — kami bantu memilihkan yang paling pas, tanpa kewajiban memesan."
+    ]
+   ]
+  },
+  {
+   "slug": "tiket-taman-nasional-komodo",
+   "title": "Tiket Taman Nasional Komodo: Apa yang Perlu Anda Tahu",
+   "date": "2026-12-05",
+   "read": "3 mnt",
+   "excerpt": "Tiket masuk taman nasional tidak termasuk dalam harga paket wisata. Ini alasan dan cara menyiapkannya.",
+   "body": [
+    [
+     "p",
+     "Satu pertanyaan yang paling sering kami terima: “Apakah tiket masuk Taman Nasional Komodo sudah termasuk dalam harga paket?” Jawabannya: belum. Harga paket kami mencakup transportasi kapal, pemandu, dan fasilitas yang tercantum di halaman paket — sedangkan tiket masuk kawasan dan biaya resmi lainnya ditetapukan oleh Balai Taman Nasional Komodo dan dibayarkan sendiri oleh tamu."
+    ],
+    [
+     "h",
+     "Mengapa tidak sekalian dimasukkan ke harga?"
+    ],
+    [
+     "p",
+     "Tarif resmi dapat berubah dan berbeda untuk beberapa kategori (antara lain wisatawan domestik dan mancanegara, serta kegiatan seperti trekking atau menyelam). Dengan memisahkan tiket dari harga paket, kami dapat menampilkan harga paket yang konsisten dan tidak menaruh perkiraan yang bisa meleset."
+    ],
+    [
+     "h",
+     "Bagaimana menyiapkannya?"
+    ],
+    [
+     "p",
+     "Cek tarif terkini di situs resmi Balai Taman Nasional Komodo (tnkomodo.ksdae.kehutanan.go.id) atau tanyakan ke tim kami saat pemesanan. Bawa uang tunai yang cukup untuk tiket, siapkan identitas (paspor/KTP), dan datang lebih awal jika membeli tiket langsung di loket."
+    ],
+    [
+     "p",
+     "Catatan: sebagian destinasi seperti Taka Makassar dapat ditutup sementara untuk pemulihan lingkungan sesuai keputusan pengelola. Ikuti arahan pemandu dan ranger di lokasi — mereka tahu aturan yang berlaku hari itu."
+    ]
+   ]
+  },
+  {
+   "slug": "persiapan-perjalanan-labuan-bajo",
+   "title": "Persiapan Perjalanan ke Labuan Bajo: Daftar Bawaan & Tips",
+   "date": "2026-12-10",
+   "read": "4 mnt",
+   "excerpt": "Dari sepatu trekking hingga uang tunai untuk tiket — ini daftar yang kami sarankan berdasarkan pengalaman menemani tamu di lapangan.",
+   "body": [
+    [
+     "p",
+     "Perjalanan ke Taman Nasional Komodo umumnya menghabiskan seharian di bawah matahari tropis dan air laut. Persiapan yang tepat membuat perbedaan antara perjalanan biasa dan perjalanan yang benar-benar menyenangkan."
+    ],
+    [
+     "h",
+     "Pakaian & alas kaki"
+    ],
+    [
+     "ul",
+     [
+      "Pakaian ringan, cepat kering, dan satu set ganti",
+      "Sepatu tertutup atau sandal gunung untuk trekking Padar dan Pulau Komodo",
+      "Sandal jepit untuk di kapal dan pantai",
+      "Jaket tipis untuk perjalanan pagi yang berangin"
+     ]
+    ],
+    [
+     "h",
+     "Perlengkapan personal"
+    ],
+    [
+     "ul",
+     [
+      "Sunscreen (idealnya ramah terumbu karang) dan lip balm",
+      "Topi dan kacamata hitam",
+      "Obat pribadi, termasuk obat mabuk laut bila perlu",
+      "Tas kedap air untuk ponsel dan kamera",
+      "Botol air minum yang dapat diisi ulang"
+     ]
+    ],
+    [
+     "h",
+     "Dokumen & uang"
+    ],
+    [
+     "ul",
+     [
+      "Identitas (paspor/KTP) untuk pembelian tiket taman nasional",
+      "Uang tunai yang cukup untuk tiket dan pengeluaran pribadi di pulau",
+      "Bukti pemesanan dan kode booking Anda"
+     ]
+    ],
+    [
+     "h",
+     "Tips kesehatan & keselamatan"
+    ],
+    [
+     "p",
+     "Tidur cukup sebelum hari perjalanan, sarapan sebelum berangkat, dan minum air secara teratur. Saat snorkeling, tetap dekat pemandu, gunakan jaket pelampung bila tidak yakin berenang, dan jangan menyentuh terumbu karang. Jika Anda punya kondisi kesehatan khusus, ceritakan kepada kami saat memesan agar kami dapat menyesuaikan rekomendasi."
+    ],
+    [
+     "p",
+     "Sisanya, biarkan kami yang mengurus. Sampai jumpa di Labuan Bajo!"
+    ]
+   ]
+  }
+ ]
+}
