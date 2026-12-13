@@ -343,7 +343,7 @@ def shell(c: dict, lang: str, *, title: str, desc: str, active: str, kind: str, 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{rel}assets/css/site.css?v=3">
+<link rel="stylesheet" href="{rel}assets/css/site.css?v=4">
 {extra_head}
 {jsonld}
 </head>
@@ -359,7 +359,7 @@ def shell(c: dict, lang: str, *, title: str, desc: str, active: str, kind: str, 
 <script>
 window.KST={{lang:"{lang}",wa:"{WA}",api:(typeof KST_API_URL!=="undefined"?KST_API_URL:""),rates:KST_RATES_FALLBACK,ratesDate:KST_RATES_DATE,t:{{no_result:{json.dumps(cm['no_result'], ensure_ascii=False)},est:{json.dumps(cm['estimate'], ensure_ascii=False)}}},search:{json.dumps(search_index(c, lang, rel), ensure_ascii=False)}}};
 </script>
-<script src="{rel}assets/js/site.js?v=5" defer></script>
+<script src="{rel}assets/js/site.js?v=6" defer></script>
 {scripts}
 </body>
 </html>'''
@@ -658,7 +658,9 @@ def render_home(lang: str) -> str:
         title=HOME_TITLES[lang],
         desc=HOME_DESCRIPTIONS[lang],
         active="", kind="home", ident="", rel="",
-        body=body, jsonld=home_jsonld(c, lang))
+        body=body, jsonld=home_jsonld(c, lang),
+        # booking.js juga di beranda: handler form cepat "Mulai pesanan Anda" ada di file ini
+        scripts='<script src="assets/js/booking.js?v=2" defer></script>')
 
 # ---------------------------------------------------------------- PAKET
 def render_package_page(idx: int, lang: str) -> str:
@@ -700,9 +702,9 @@ def render_package_page(idx: int, lang: str) -> str:
     else:
         price_block = f'<p class="summary-dp">{e(bk["labels"]["charter"])}</p>'
     body = f'''
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../{HOMEFILE[lang]}">{e(cm["home"])}</a> › <span>{e(name)}</span></nav>
 <article class="package">
-  <div class="pkg-hero" style="display:grid;gap:26px;padding-top:96px">
+  <div class="wrap pkg-crumbs"><nav class="crumbs" aria-label="Breadcrumb"><a href="../{HOMEFILE[lang]}">{e(cm["home"])}</a> › <span>{e(name)}</span></nav></div>
+  <div class="pkg-hero" style="display:grid;gap:26px;padding-top:20px">
     <div class="pkg-media" style="border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg)">
       <img src="../assets/img/{e(p["img"])}" alt="{e(p["cover_alt"])}" width="1200" height="750" fetchpriority="high" style="width:100%;aspect-ratio:16/10;object-fit:cover">
     </div>
