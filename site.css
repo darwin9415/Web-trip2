@@ -412,6 +412,11 @@ p{color:#33475A}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.83rem;color:#9FB8C8;margin-bottom:18px}
 .crumbs a{color:#C8DBE6;font-weight:600}
 .crumbs a:hover{color:var(--teal-light)}
+/* Breadcrumb di halaman paket: latar terang, jadi teksnya digelapkan agar terbaca */
+.pkg-crumbs{padding-block-start:92px}
+.pkg-crumbs .crumbs{margin-bottom:0;color:#64798C}
+.pkg-crumbs .crumbs a{color:#34526B}
+.pkg-crumbs .crumbs a:hover{color:var(--teal)}
 .doc{max-width:800px;margin-inline:auto}
 .doc-updated{display:inline-flex;align-items:center;gap:8px;background:var(--teal-bg);color:#0F5B52;font-size:.8rem;font-weight:700;border-radius:99px;padding:7px 14px;margin-bottom:26px}
 .doc h2{font-size:1.32rem;margin:38px 0 12px}
@@ -480,6 +485,15 @@ p{color:#33475A}
   .card-actions{flex-direction:column}
   .card-actions .btn{width:100%}
   .fab{inset-block-end:16px;inset-inline-end:16px}
+  /* Nav mobile: ikon SVG jangan sampai kolaps (tombol Cari & hamburger hilang) */
+  .nav-inner{gap:10px}
+  .brand img{height:32px}
+  .nav-cta{gap:6px}
+  .nav-cta .icon-btn,.nav-cta .icon-btn svg,.nav-toggle,.nav-toggle svg{flex:none}
+  .nav-cta .icon-btn{padding:8px 10px}
+  .nav-cta .icon-btn svg{width:17px;height:17px}
+  .nav-toggle svg{width:20px;height:20px}
+  .drop .icon-btn svg{display:none}
 }
 
 /* ---------- Cetak ---------- */

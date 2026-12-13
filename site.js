@@ -23,8 +23,10 @@
   /* ---------- Navbar: state scroll ---------- */
   var nav = $(".nav");
   if (nav) {
+    /* Halaman tanpa hero gelap (mis. halaman paket) langsung pakai nav putih solid */
+    var solidAlways = !document.querySelector(".hero, .page-hero");
     var onScroll = function () {
-      nav.classList.toggle("scrolled", window.scrollY > 24);
+      nav.classList.toggle("scrolled", solidAlways || window.scrollY > 24);
       var top = $(".fab-top");
       if (top) top.classList.toggle("show", window.scrollY > 640);
     };
