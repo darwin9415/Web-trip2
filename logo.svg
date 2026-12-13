@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-label="Komodo Season Trip Labuan Bajo">
+  <!-- Logo utama Komodo Season Trip: matahari terbit di atas ombak Taman Nasional Komodo -->
+  <g transform="translate(14,8)">
+    <!-- mark: lingkaran navy dengan matahari & ombak -->
+    <circle cx="40" cy="40" r="38" fill="#0A2540"/>
+    <circle cx="40" cy="34" r="10.5" fill="#F97316"/>
+    <rect x="16" y="40" width="48" height="1.5" fill="#0A2540" opacity="0"/>
+    <!-- garis horizon -->
+    <path d="M8 42 H72" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    <!-- ombak turquoise -->
+    <path d="M10 50 q7.5 -6 15 0 t15 0 t15 0 t15 0" fill="none" stroke="#2DD4BF" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M18 59 q7.5 -6 15 0 t15 0 t15 0" fill="none" stroke="#2DD4BF" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+    <!-- kilau putih -->
+    <path d="M31 27 q4 -4.5 9 -2" stroke="#FDBA74" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  </g>
+  <g font-family="Sora,'Plus Jakarta Sans',Arial,sans-serif">
+    <text x="106" y="47" font-size="27" font-weight="800" letter-spacing="1.5" fill="#0A2540">KOMODO<tspan fill="#F97316">.</tspan></text>
+    <text x="107" y="70" font-size="15.5" font-weight="600" letter-spacing="6.1" fill="#0E9F8F">SEASON TRIP</text>
+  </g>
+</svg>

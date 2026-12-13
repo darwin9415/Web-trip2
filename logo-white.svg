@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-label="Komodo Season Trip Labuan Bajo">
+  <!-- Varian putih: dipakai di atas latar gelap (navbar transparan, footer) -->
+  <g transform="translate(14,8)">
+    <circle cx="40" cy="40" r="38" fill="#F8FAFC"/>
+    <circle cx="40" cy="34" r="10.5" fill="#F97316"/>
+    <path d="M8 42 H72" stroke="#0A2540" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+    <path d="M10 50 q7.5 -6 15 0 t15 0 t15 0 t15 0" fill="none" stroke="#14B8A6" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M18 59 q7.5 -6 15 0 t15 0 t15 0" fill="none" stroke="#14B8A6" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M31 27 q4 -4.5 9 -2" stroke="#FDBA74" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  </g>
+  <g font-family="Sora,'Plus Jakarta Sans',Arial,sans-serif">
+    <text x="106" y="47" font-size="27" font-weight="800" letter-spacing="1.5" fill="#F8FAFC">KOMODO<tspan fill="#F97316">.</tspan></text>
+    <text x="107" y="70" font-size="15.5" font-weight="600" letter-spacing="6.1" fill="#5EEAD4">SEASON TRIP</text>
+  </g>
+</svg>

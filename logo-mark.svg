@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Komodo Season Trip">
+  <!-- Logo mark: digunakan untuk favicon dan ikon -->
+  <circle cx="48" cy="48" r="44" fill="#0A2540"/>
+  <circle cx="48" cy="41" r="12.5" fill="#F97316"/>
+  <path d="M13 50 H83" stroke="#F8FAFC" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+  <path d="M16 60 q9 -7 18 0 t18 0 t18 0 t18 0" fill="none" stroke="#2DD4BF" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M25 70 q9 -7 18 0 t18 0" fill="none" stroke="#2DD4BF" stroke-width="3.6" stroke-linecap="round" opacity="0.6"/>
+  <path d="M37 33 q4.5 -5 10.5 -2.3" stroke="#FDBA74" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>
