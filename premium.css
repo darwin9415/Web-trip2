@@ -1378,3 +1378,5 @@ h1 .hl{color:var(--c-gold-2) !important}
   .skel,.skel-line,.skel-block,.card.skel .thumb,
   .thumb.img-loading::after{animation:none !important}
 }
+
+.od .o-legal{display:grid;gap:10px;margin:14px 0;font-size:.88rem;line-height:1.5}.od .o-legal label{display:flex;align-items:flex-start;gap:9px}.od .o-legal input{width:auto;min-width:18px;margin-top:3px}.od .o-legal a{color:var(--accent,#0b8793);text-decoration:underline}
