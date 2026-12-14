@@ -23,7 +23,7 @@ BOOKINGS = [{
     "Nama Tamu": "Budi Santoso", "Email": "budi@example.com", "WhatsApp": "6281234567890",
     "Lokasi Penjemputan": "Hotel Bintang Flores", "Catatan": "1 anak usia 7 tahun",
     "Bahasa Tamu": "id", "Invoice Number": "", "Invoice URL": "", "Tanggal Invoice": "",
-    "Reminder DP Terkirim": "", "Reminder Trip Terkirim": "", "UCapan Terkirim": "", "Customer ID": "KST-0001",
+    "Reminder DP Terkirim": "", "Reminder Trip Terkirim": "", "Ucapan Terkirim": "", "Customer ID": "KST-0001",
 }, {
     "Booking ID": "KST-20261212-002", "Tanggal Pesan": "2026-12-12 10:02", "Tanggal Trip": "2026-12-22",
     "Paket": "City Tour Labuan Bajo · Hidden Cave & Sunset", "Paket Slug": "city-tour-labuan-bajo",
@@ -33,7 +33,7 @@ BOOKINGS = [{
     "Nama Tamu": "Maria Lopez", "Email": "maria@example.com", "WhatsApp": "6281399988877",
     "Lokasi Penjemputan": "Hotel Luwansa", "Catatan": "",
     "Bahasa Tamu": "es", "Invoice Number": "", "Invoice URL": "", "Tanggal Invoice": "",
-    "Reminder DP Terkirim": "", "Reminder Trip Terkirim": "", "UCapan Terkirim": "", "Customer ID": "KST-0002",
+    "Reminder DP Terkirim": "", "Reminder Trip Terkirim": "", "Ucapan Terkirim": "", "Customer ID": "KST-0002",
 }]
 
 CUSTOMERS = [{

@@ -48,7 +48,7 @@ function setup() {
     'Harga per Orang', 'Total Harga', 'DP', 'Pembayaran Diterima', 'Sisa Pembayaran',
     'Status Booking', 'Status Pembayaran', 'Nama Tamu', 'Email', 'WhatsApp',
     'Lokasi Penjemputan', 'Catatan', 'Bahasa Tamu', 'Invoice Number', 'Invoice URL',
-    'Tanggal Invoice', 'Reminder DP Terkirim', 'Reminder Trip Terkirim', 'UCapan Terkirim', 'Customer ID'
+    'Tanggal Invoice', 'Reminder DP Terkirim', 'Reminder Trip Terkirim', 'Ucapan Terkirim', 'Customer ID'
   ];
   headers[SHEETS.CUSTOMERS] = [
     'Customer ID', 'Nama', 'Email', 'WhatsApp', 'Total Transaksi', 'Jumlah Booking',
@@ -1162,14 +1162,14 @@ function runReminders() {
     }
 
     // 3) ucapan terima kasih + permintaan ulasan, sehari setelah trip
-    if (statusB !== 'Dibatalkan' && !o['UCapan Terkirim'] && o['Tanggal Trip']) {
+    if (statusB !== 'Dibatalkan' && !o['Ucapan Terkirim'] && o['Tanggal Trip']) {
       var afterTrip = new Date(o['Tanggal Trip']);
       var donePlus = new Date(afterTrip.getFullYear(), afterTrip.getMonth(), afterTrip.getDate() + 2);
       if (now >= donePlus) {
         var m3 = { id: o['Booking ID'], name: o['Nama Tamu'], pkg: o['Paket'] };
         try {
           MailApp.sendEmail(o['Email'], fillTemplate(t.thankyou_subject, m3), fillTemplate(t.thankyou_body, m3));
-          sh.getRange(row, idx['UCapan Terkirim'] + 1).setValue(new Date());
+          sh.getRange(row, idx['Ucapan Terkirim'] + 1).setValue(new Date());
           // draf ulasan otomatis (pending) untuk diisi admin
           var rsh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEETS.REVIEWS);
           rsh.appendRow(['REV-' + nextCounter('review', 4, true), o['Booking ID'], o['Nama Tamu'],
