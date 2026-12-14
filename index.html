@@ -2,130 +2,166 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Admin | Komodo Season Trip</title>
-<link rel="icon" type="image/png" href="../assets/img/favicon-32.png">
-<style>
-:root{--navy:#0A2540;--teal:#0E6F7A;--sun:#E8590C;--bg:#F2F6F7;--line:#D5E2E3;--mute:#5B6B76}
-*{box-sizing:border-box;margin:0}
-body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:#14212B}
-button,input,select,textarea{font:inherit}
-input,select,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:#fff}
-textarea{min-height:90px}
-label{display:block;font-size:13px;color:var(--mute);margin-bottom:3px}
-.field{margin-bottom:10px}
-.btn{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:600}
-.btn-teal{background:var(--teal)}.btn-sun{background:var(--sun)}.btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7FD6E0}
-#login{max-width:380px;margin:12vh auto;padding:0 16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
-#login h1{font:700 24px Georgia,serif;color:var(--navy);margin-bottom:4px}
-#app{display:none;min-height:100vh}
-#top{background:var(--navy);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;position:sticky;top:0;z-index:5}
-#top b{font:700 17px Georgia,serif;flex:1}
-#menu{display:flex;gap:6px;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);padding:8px 10px;position:sticky;top:50px;z-index:4}
-#menu button{white-space:nowrap;background:none;border:0;padding:8px 12px;border-radius:8px;cursor:pointer;color:var(--navy)}
-#menu button.on{background:var(--navy);color:#fff}
-#content{padding:14px;max-width:1100px;margin:0 auto;overflow-x:auto}
-.grid4{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
-.grid2{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
-.stat b{display:block;font-size:20px;color:var(--navy)}.stat span{font-size:13px;color:var(--mute)}
-.stat.warn{border-color:var(--sun)}.stat.hl{background:var(--navy)}.stat.hl b,.stat.hl span{color:#fff}
-.filt{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));align-items:end}
-table{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
-th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-size:12px;color:var(--mute)}
-.money{white-space:nowrap}.help{font-size:13px;color:var(--mute)}
-.loading,.empty{padding:18px;color:var(--mute);text-align:center}
-.msg{padding:10px 12px;border-radius:8px;margin:10px 0;background:#E6F4EA}.msg.err{background:#FDE8E7;color:#B42318}
-.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;background:#E3EEF0;color:var(--navy)}
-.badge.warn{background:#FFE9D6;color:#B24100}.badge.ok{background:#DDF3E4;color:#14683A}.badge.bad{background:#FDE8E7;color:#B42318}
-dl.kv{display:grid;grid-template-columns:110px 1fr;gap:6px 10px;margin-bottom:12px}dl.kv dt{color:var(--mute)}dl.kv dd{margin:0}
-.modal{position:fixed;inset:0;background:rgba(10,37,64,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:16px;z-index:20}
-.modal-box{background:#fff;border-radius:12px;padding:16px;width:100%;max-width:640px;margin:auto}
-.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.modal-head h2{font:700 19px Georgia,serif;color:var(--navy)}
-.x{background:none;border:0;font-size:26px;cursor:pointer;line-height:1}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artikel Wisata | Komodo Season Trip</title>
+<meta name="description" content="Artikel dan panduan wisata Labuan Bajo serta Taman Nasional Komodo: memilih paket, biaya tiket, dan persiapan perjalanan.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0A2540">
+<link rel="canonical" href="https://darwin9415.github.io/Web-trip2/blog/">
+<link rel="alternate" hreflang="id" href="https://darwin9415.github.io/Web-trip2/blog/">
+  <link rel="alternate" hreflang="en" href="https://darwin9415.github.io/Web-trip2/blog/en.html">
+  <link rel="alternate" hreflang="zh" href="https://darwin9415.github.io/Web-trip2/blog/zh.html">
+  <link rel="alternate" hreflang="ms" href="https://darwin9415.github.io/Web-trip2/blog/ms.html">
+  <link rel="alternate" hreflang="ru" href="https://darwin9415.github.io/Web-trip2/blog/ru.html">
+  <link rel="alternate" hreflang="es" href="https://darwin9415.github.io/Web-trip2/blog/es.html">
+  <link rel="alternate" hreflang="pt" href="https://darwin9415.github.io/Web-trip2/blog/pt.html">
+  <link rel="alternate" hreflang="it" href="https://darwin9415.github.io/Web-trip2/blog/it.html">
+  <link rel="alternate" hreflang="de" href="https://darwin9415.github.io/Web-trip2/blog/de.html">
+  <link rel="alternate" hreflang="fr" href="https://darwin9415.github.io/Web-trip2/blog/fr.html">
+  <link rel="alternate" hreflang="ar" href="https://darwin9415.github.io/Web-trip2/blog/ar.html">
+  <link rel="alternate" hreflang="x-default" href="https://darwin9415.github.io/Web-trip2/blog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Komodo Season Trip">
+<meta property="og:title" content="Artikel Wisata | Komodo Season Trip">
+<meta property="og:description" content="Artikel dan panduan wisata Labuan Bajo serta Taman Nasional Komodo: memilih paket, biaya tiket, dan persiapan perjalanan.">
+<meta property="og:url" content="https://darwin9415.github.io/Web-trip2/blog/">
+<meta property="og:image" content="https://darwin9415.github.io/Web-trip2/assets/img/og-komodo.jpg">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Artikel Wisata | Komodo Season Trip">
+<meta name="twitter:description" content="Artikel dan panduan wisata Labuan Bajo serta Taman Nasional Komodo: memilih paket, biaya tiket, dan persiapan perjalanan.">
+<meta name="twitter:image" content="https://darwin9415.github.io/Web-trip2/assets/img/og-komodo.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=4">
+
+
 </head>
 <body>
-<div id="login">
- <div class="card">
-  <h1>Admin Komodo Season Trip</h1>
-  <p class="help" style="margin-bottom:14px">Hanya untuk pemilik usaha.</p>
-  <div id="l-form">
-   <div class="field"><label for="l-email">Email</label><input id="l-email" type="email" autocomplete="username" value="komodoseasontriplabuanbajo@gmail.com"></div>
-   <div class="field"><label for="l-pw">Password</label><input id="l-pw" type="password" autocomplete="current-password"></div>
-   <button class="btn" id="l-go" style="width:100%">Masuk</button>
-   <p style="margin-top:12px"><a href="#" id="l-forgot">Lupa password?</a></p>
+<a class="skip-link" href="#main">Beranda</a>
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="../index.html" aria-label="Komodo Season Trip">
+      <img class="logo-light" src="../assets/img/logo-white.svg" alt="" width="220" height="59">
+      <img class="logo-dark" src="../assets/img/logo.svg" alt="" width="220" height="59">
+    </a>
+    <nav aria-label="Buka menu"><ul class="nav-links"><li><a href="../index.html#packages">Paket Wisata</a></li><li><a href="../index.html#destinations">Destinasi</a></li><li><a href="../gallery/">Galeri</a></li><li><a href="../blog/" aria-current="page">Artikel</a></li><li><a href="../about-us/">Tentang</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Kontak</a></li></ul></nav>
+    <div class="nav-cta">
+      <button type="button" class="icon-btn" data-search-open aria-label="Cari"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <div class="drop">
+        <button type="button" class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-label="Bahasa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg><span>ID</span></button>
+        <ul class="drop-menu hide" role="menu"><li><a href="../blog/" hreflang="id" lang="id" aria-current="true">Bahasa Indonesia<span class="code">ID</span></a></li><li><a href="../blog/en.html" hreflang="en" lang="en">English<span class="code">EN</span></a></li><li><a href="../blog/zh.html" hreflang="zh" lang="zh">中文（简体）<span class="code">ZH</span></a></li><li><a href="../blog/ms.html" hreflang="ms" lang="ms">Bahasa Melayu<span class="code">MS</span></a></li><li><a href="../blog/ru.html" hreflang="ru" lang="ru">Русский<span class="code">RU</span></a></li><li><a href="../blog/es.html" hreflang="es" lang="es">Español<span class="code">ES</span></a></li><li><a href="../blog/pt.html" hreflang="pt" lang="pt">Português<span class="code">PT</span></a></li><li><a href="../blog/it.html" hreflang="it" lang="it">Italiano<span class="code">IT</span></a></li><li><a href="../blog/de.html" hreflang="de" lang="de">Deutsch<span class="code">DE</span></a></li><li><a href="../blog/fr.html" hreflang="fr" lang="fr">Français<span class="code">FR</span></a></li><li><a href="../blog/ar.html" hreflang="ar" lang="ar">العربية<span class="code">AR</span></a></li></ul>
+      </div>
+      <div class="drop">
+        <button type="button" class="icon-btn" id="cur-btn" aria-haspopup="true" aria-expanded="false" aria-label="Mata uang"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg><span>IDR</span></button>
+        <ul class="drop-menu hide" role="menu"><button type="button" data-setcur="IDR">IDR</button><button type="button" data-setcur="USD">USD</button><button type="button" data-setcur="EUR">EUR</button><button type="button" data-setcur="AUD">AUD</button><button type="button" data-setcur="SGD">SGD</button><button type="button" data-setcur="CNY">CNY</button><button type="button" data-setcur="MYR">MYR</button><button type="button" data-setcur="GBP">GBP</button></ul>
+      </div>
+      <a class="btn btn-primary btn-sm btn-book-desktop" href="../booking/">Pesan Trip</a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
-  <div id="r-form" style="display:none">
-   <p class="help" style="margin-bottom:10px">Kode 6 digit akan dikirim ke email admin.</p>
-   <button class="btn btn-ghost" id="r-send" style="width:100%;margin-bottom:12px">Kirim kode reset</button>
-   <div class="field"><label for="r-code">Kode dari email</label><input id="r-code" inputmode="numeric"></div>
-   <div class="field"><label for="r-new">Password baru (min. 8 karakter)</label><input id="r-new" type="password" autocomplete="new-password"></div>
-   <button class="btn btn-teal" id="r-go" style="width:100%">Ganti password</button>
-   <p style="margin-top:12px"><a href="#" id="r-back">Kembali ke login</a></p>
+</header>
+<div class="mnav" id="mnav">
+  <div class="mnav-back"></div>
+  <div class="mnav-panel">
+    <div class="mnav-head">
+      <img src="../assets/img/logo.svg" alt="Komodo Season Trip" width="170" height="45">
+      <button type="button" class="mnav-close" id="mnav-close" aria-label="Tutup menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <ul class="mnav-links"><li><a href="../index.html#packages"><span class="n">01</span>Paket Wisata</a></li><li><a href="../index.html#destinations"><span class="n">02</span>Destinasi</a></li><li><a href="../gallery/"><span class="n">03</span>Galeri</a></li><li><a href="../blog/"><span class="n">04</span>Artikel</a></li><li><a href="../about-us/"><span class="n">05</span>Tentang</a></li><li><a href="../faq/"><span class="n">06</span>FAQ</a></li><li><a href="../contact/"><span class="n">07</span>Kontak</a></li></ul>
+    <div class="mnav-foot">
+      <a class="btn btn-primary btn-block" href="../booking/">Pesan Trip</a>
+      <div class="mnav-langs"><a href="../blog/" hreflang="id" aria-current="true">Bahasa Indonesia</a><a href="../blog/en.html" hreflang="en">English</a><a href="../blog/zh.html" hreflang="zh">中文（简体）</a><a href="../blog/ms.html" hreflang="ms">Bahasa Melayu</a><a href="../blog/ru.html" hreflang="ru">Русский</a><a href="../blog/es.html" hreflang="es">Español</a><a href="../blog/pt.html" hreflang="pt">Português</a><a href="../blog/it.html" hreflang="it">Italiano</a><a href="../blog/de.html" hreflang="de">Deutsch</a><a href="../blog/fr.html" hreflang="fr">Français</a><a href="../blog/ar.html" hreflang="ar">العربية</a></div>
+    </div>
   </div>
-  <div id="l-msg"></div>
- </div>
 </div>
-
-<div id="app">
- <div id="top"><b>Komodo Season Trip · Admin</b><button class="btn btn-ghost" id="out">Keluar</button></div>
- <div id="menu"></div>
- <main id="content"></main>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Beranda</a> › <span>Artikel</span></nav>
+    <h1>Artikel Wisata</h1>
+    <p class="lead">Panduan singkat dan jujur untuk merencanakan perjalanan Anda di Labuan Bajo dan Taman Nasional Komodo.</p>
+  </div>
+</section>
+<section class="sec"><div class="wrap"><div class="grid-blog"><article class="post-card rv">
+  <div class="post-media"><img src="../assets/img/hero.webp" alt="Memilih Paket Wisata Komodo yang Tepat untuk Anda" loading="lazy" width="600" height="338"></div>
+  <div class="post-body">
+    <div class="post-meta"><span>2026-11-28</span><span>4 mnt</span></div>
+    <h3><a href="../blog/memilih-paket-wisata-komodo/">Memilih Paket Wisata Komodo yang Tepat untuk Anda</a></h3>
+    <p>Half Day, One Day Trip, City Tour, atau Private Charter? Ini cara memilih paket yang paling sesuai dengan waktu, budget, dan gaya perjalanan Anda.</p>
+    <a class="post-link" href="../blog/memilih-paket-wisata-komodo/">Baca selengkapnya <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="post-card rv">
+  <div class="post-media"><img src="../assets/img/komodo.jpg" alt="Tiket Taman Nasional Komodo: Apa yang Perlu Anda Tahu" loading="lazy" width="600" height="338"></div>
+  <div class="post-body">
+    <div class="post-meta"><span>2026-12-05</span><span>3 mnt</span></div>
+    <h3><a href="../blog/tiket-taman-nasional-komodo/">Tiket Taman Nasional Komodo: Apa yang Perlu Anda Tahu</a></h3>
+    <p>Tiket masuk taman nasional tidak termasuk dalam harga paket wisata. Ini alasan dan cara menyiapkannya.</p>
+    <a class="post-link" href="../blog/tiket-taman-nasional-komodo/">Baca selengkapnya <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="post-card rv">
+  <div class="post-media"><img src="../assets/img/padar.jpg" alt="Persiapan Perjalanan ke Labuan Bajo: Daftar Bawaan &amp; Tips" loading="lazy" width="600" height="338"></div>
+  <div class="post-body">
+    <div class="post-meta"><span>2026-12-10</span><span>4 mnt</span></div>
+    <h3><a href="../blog/persiapan-perjalanan-labuan-bajo/">Persiapan Perjalanan ke Labuan Bajo: Daftar Bawaan &amp; Tips</a></h3>
+    <p>Dari sepatu trekking hingga uang tunai untuk tiket — ini daftar yang kami sarankan berdasarkan pengalaman menemani tamu di lapangan.</p>
+    <a class="post-link" href="../blog/persiapan-perjalanan-labuan-bajo/">Baca selengkapnya <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article></div></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="../assets/img/logo-white.svg" alt="Komodo Season Trip" width="220" height="59">
+        <p>Komodo Season Trip adalah penyedia layanan perjalanan wisata di Labuan Bajo yang bekerja sama dengan operator dan mitra lokal. Kami membantu Anda menjelajah Taman Nasional Komodo dengan aman dan nyaman.</p>
+        <div class="foot-pay">Pembayaran: Bank Transfer, Cash, QRIS. Rincian rekening dikirim pada invoice setelah pemesanan dikonfirmasi.</div>
+      </div>
+      <div><h4>Jelajahi</h4><ul><li><a href="../about-us/">Tentang</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../gallery/">Galeri</a></li><li><a href="../blog/">Artikel</a></li><li><a href="../contact/">Kontak</a></li><li><a href="../terms/">Syarat &amp; Ketentuan</a></li><li><a href="../privacy-policy/">Kebijakan Privasi</a></li></ul></div>
+      <div><h4>Paket Kami</h4><ul><li><a href="../packages/one-day-trip-komodo-id.html">One Day Trip Komodo · Speedboat Luxury</a></li><li><a href="../packages/half-day-kelor-manjarite-kalong-id.html">Half Day Trip · Kelor, Manjarite &amp; Kalong</a></li><li><a href="../packages/private-charter-speedboat-id.html">Private Charter Speedboat</a></li><li><a href="../packages/city-tour-labuan-bajo-id.html">City Tour Labuan Bajo · Hidden Cave &amp; Sunset</a></li></ul></div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li class="foot-c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Timur, Indonesia</span></li>
+          <li class="foot-c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><a href="https://wa.me/6285337591753" target="_blank" rel="noopener">+62 853-3759-1753</a></li>
+          <li class="foot-c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:komodoseasontriplabuanbajo@gmail.com">komodoseasontriplabuanbajo@gmail.com</a></li>
+        </ul>
+        <p class="foot-pay" style="margin-top:14px">Bekerja sama dengan operator kapal dan mitra lokal Labuan Bajo.</p>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© 2026 Komodo Season Trip Labuan Bajo. Semua hak dilindungi.</span>
+      <nav class="lang-links" aria-label="Language"><a href="../index.html" hreflang="id">ID</a><a href="../en.html" hreflang="en">EN</a><a href="../zh.html" hreflang="zh">ZH</a><a href="../ms.html" hreflang="ms">MS</a><a href="../ru.html" hreflang="ru">RU</a><a href="../es.html" hreflang="es">ES</a><a href="../pt.html" hreflang="pt">PT</a><a href="../it.html" hreflang="it">IT</a><a href="../de.html" hreflang="de">DE</a><a href="../fr.html" hreflang="fr">FR</a><a href="../ar.html" hreflang="ar">AR</a></nav>
+    </div>
+  </div>
+</footer>
+<div class="fab">
+  <button type="button" class="fab-top" aria-label="Top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <a class="fab-wa" href="https://wa.me/6285337591753?text=Hello%20Komodo%20Season%20Trip%21%20I%20would%20like%20to%20ask%20about%20a%20trip%20in%20Labuan%20Bajo." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></a>
 </div>
-
-<script src="../assets/js/config.js"></script>
+<div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Cari">
+  <div class="search-back" style="position:absolute;inset:0"></div>
+  <div class="search-box">
+    <div class="search-input"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="search-input" type="search" placeholder="Cari paket, destinasi, atau pertanyaan…" autocomplete="off"><kbd>Esc</kbd></div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gallery">
+  <button type="button" class="lb-close" data-lb-close aria-label="Tutup"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button type="button" class="lb-nav lb-prev" data-lb-prev aria-label="Sebelumnya"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button type="button" class="lb-nav lb-next" data-lb-next aria-label="Berikutnya"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+  <img id="lb-img" alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+  <p class="lb-cnt" id="lb-cnt"></p>
+</div>
+<script src="../assets/js/config.js?v=1"></script>
 <script>
-var $=function(s,r){return (r||document).querySelector(s)};
-var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var TK='kst_admin_token',VIEW='dashboard';
-var MENU=[['dashboard','Dashboard'],['bookings','Booking'],['customers','Pelanggan'],['boats','Kapal & Trip'],['finance','Keuangan'],['expenses','Biaya'],['reviews','Ulasan'],['inquiries','Inquiry'],['blog','Blog'],['settings','Pengaturan'],['password','Password']];
-function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-function fmtIDR(n){return 'Rp '+Number(n||0).toLocaleString('id-ID')}
-function fmtDate(d){if(!d)return '—';var x=new Date(d);return isNaN(x)?esc(d):x.toLocaleDateString('id-ID',{day:'2-digit',month:'short',year:'numeric'})}
-function badge(t){var c='';if(/Menunggu|Belum/.test(t))c='warn';else if(/Lunas|Selesai|Dikonfirmasi|DP Dibayar/.test(t))c='ok';else if(/Batal/.test(t))c='bad';return '<span class="badge '+c+'">'+esc(t)+'</span>'}
-function say(html,err){$('#l-msg').innerHTML='<div class="msg'+(err?' err':'')+'">'+esc(html)+'</div>'}
-function call(action,body,useToken){
- if(!window.KST_API_URL)return Promise.reject(new Error('Alamat API belum diisi di assets/js/config.js (KST_API_URL).'));
- var b=Object.assign({action:action},body||{});if(useToken!==false)b.token=sessionStorage.getItem(TK)||'';
- return fetch(KST_API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(b)})
-  .then(function(r){return r.json()});
-}
-function api(action,body){return call(action,body).then(function(r){
- if(r&&r.error==='unauthorized'){logout(true);throw new Error('Sesi habis. Silakan masuk lagi.')}
- return r})}
-function openModal(title,html){
- var w=document.createElement('div');w.className='modal';
- w.innerHTML='<div class="modal-box"><div class="modal-head"><h2>'+esc(title)+'</h2><button class="x" aria-label="Tutup">&times;</button></div>'+html+'</div>';
- w.addEventListener('click',function(e){if(e.target===w)w.remove()});
- w.querySelector('.x').addEventListener('click',function(){w.remove()});
- document.body.appendChild(w);return w}
-function go(v){VIEW=v;$$('#menu button').forEach(function(b){b.className=b.dataset.v===v?'on':''});
- $('#content').innerHTML='<div class="loading">Memuat…</div>';VIEWS[v]()}
-function show(){$('#login').style.display='none';$('#app').style.display='block';
- $('#menu').innerHTML=MENU.map(function(m){return '<button data-v="'+m[0]+'">'+m[1]+'</button>'}).join('');
- $$('#menu button').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.v)})});go('dashboard')}
-function logout(silent){sessionStorage.removeItem(TK);$('#app').style.display='none';$('#login').style.display='block';
- $$('.modal').forEach(function(m){m.remove()});if(silent)say('Sesi habis. Silakan masuk lagi.',true)}
-$('#out').onclick=function(){logout()};
-$('#l-go').onclick=function(){
- call('adminLogin',{email:$('#l-email').value,password:$('#l-pw').value},false).then(function(r){
-  if(r.ok){sessionStorage.setItem(TK,r.token);$('#l-pw').value='';$('#l-msg').innerHTML='';show()}else say(r.error||'Gagal masuk.',true)
- }).catch(function(e){say(e.message,true)})};
-$('#l-pw').addEventListener('keydown',function(e){if(e.key==='Enter')$('#l-go').click()});
-$('#l-forgot').onclick=function(e){e.preventDefault();$('#l-form').style.display='none';$('#r-form').style.display='block';$('#l-msg').innerHTML=''};
-$('#r-back').onclick=function(e){e.preventDefault();$('#r-form').style.display='none';$('#l-form').style.display='block';$('#l-msg').innerHTML=''};
-$('#r-send').onclick=function(){call('requestReset',{email:$('#l-email').value},false).then(function(r){say(r.ok?r.message:r.error,!r.ok)}).catch(function(e){say(e.message,true)})};
-$('#r-go').onclick=function(){call('doReset',{email:$('#l-email').value,code:$('#r-code').value,newPassword:$('#r-new').value},false).then(function(r){
- say(r.ok?r.message:r.error,!r.ok);if(r.ok){$('#r-form').style.display='none';$('#l-form').style.display='block'}}).catch(function(e){say(e.message,true)})};
-function isLogged(){return !!sessionStorage.getItem(TK)}
-function startApp(){show()} /* dipanggil views.js setelah dimuat */
+window.KST={lang:"id",wa:"6285337591753",api:(typeof KST_API_URL!=="undefined"?KST_API_URL:""),rates:KST_RATES_FALLBACK,ratesDate:KST_RATES_DATE,t:{no_result:"Tidak ada hasil yang cocok.",est:"estimasi"},search:[{"t": "One Day Trip Komodo · Speedboat Luxury", "k": "trip package tour paket one-day-trip-komodo Rp 1.200.000", "u": "../packages/one-day-trip-komodo-id.html", "c": "Paket Wisata", "i": "&#9878;"}, {"t": "Half Day Trip · Kelor, Manjarite & Kalong", "k": "trip package tour paket half-day-kelor-manjarite-kalong Rp 600.000", "u": "../packages/half-day-kelor-manjarite-kalong-id.html", "c": "Paket Wisata", "i": "&#9878;"}, {"t": "Private Charter Speedboat", "k": "trip package tour paket private-charter-speedboat charter", "u": "../packages/private-charter-speedboat-id.html", "c": "Paket Wisata", "i": "&#9878;"}, {"t": "City Tour Labuan Bajo · Hidden Cave & Sunset", "k": "trip package tour paket city-tour-labuan-bajo Rp 700.000", "u": "../packages/city-tour-labuan-bajo-id.html", "c": "Paket Wisata", "i": "&#9878;"}, {"t": "Pulau Padar", "k": "destination pulau island beach bukit gua padar Taman Nasional Komodo", "u": "../index.html#destinations", "c": "Destinasi Populer", "i": "&#128506;"}, {"t": "Pulau Komodo", "k": "destination pulau island beach bukit gua komodo Taman Nasional Komodo", "u": "../index.html#destinations", "c": "Destinasi Populer", "i": "&#128506;"}, {"t": "Pink Beach", "k": "destination pulau island beach bukit gua pink Taman Nasional Komodo", "u": "../index.html#destinations", "c": "Destinasi Populer", "i": "&#128506;"}, {"t": "Pulau Kelor", "k": "destination pulau island beach bukit gua kelor Dekat Labuan Bajo", "u": "../index.html#destinations", "c": "Destinasi Populer", "i": "&#128506;"}, {"t": "Gua Rangko & Batu Cermin", "k": "destination pulau island beach bukit gua rangko Labuan Bajo", "u": "../index.html#destinations", "c": "Destinasi Populer", "i": "&#128506;"}, {"t": "Bukit Sylvia", "k": "destination pulau island beach bukit gua sylvia Labuan Bajo", "u": "../index.html#destinations", "c": "Destinasi Populer", "i": "&#128506;"}, {"t": "Bagaimana cara memesan trip?", "k": "bagaimana cara memesan trip?", "u": "../faq/", "c": "FAQ", "i": "&#10067;"}, {"t": "Apakah pemesanan otomatis dikonfirmasi?", "k": "apakah pemesanan otomatis dikonfirmasi?", "u": "../faq/", "c": "FAQ", "i": "&#10067;"}, {"t": "Berapa DP yang harus dibayar?", "k": "berapa dp yang harus dibayar?", "u": "../faq/", "c": "FAQ", "i": "&#10067;"}, {"t": "Apa saja metode pembayarannya?", "k": "apa saja metode pembayarannya?", "u": "../faq/", "c": "FAQ", "i": "&#10067;"}, {"t": "Apakah tiket Taman Nasional Komodo termasuk?", "k": "apakah tiket taman nasional komodo termasuk?", "u": "../faq/", "c": "FAQ", "i": "&#10067;"}, {"t": "Apakah penjemputan gratis?", "k": "apakah penjemputan gratis?", "u": "../faq/", "c": "FAQ", "i": "&#10067;"}, {"t": "Tentang Kami", "k": "about-us page halaman", "u": "../about-us/", "c": "Beranda", "i": "&#128218;"}, {"t": "Kontak Kami", "k": "contact page halaman", "u": "../contact/", "c": "Beranda", "i": "&#128218;"}, {"t": "Kebijakan Privasi", "k": "privacy-policy page halaman", "u": "../privacy-policy/", "c": "Beranda", "i": "&#128218;"}, {"t": "Syarat & Ketentuan", "k": "terms page halaman", "u": "../terms/", "c": "Beranda", "i": "&#128218;"}, {"t": "Keselamatan & Wisata Bertanggung Jawab", "k": "safety page halaman", "u": "../safety/", "c": "Beranda", "i": "&#128218;"}, {"t": "Galeri Foto & Video", "k": "gallery page halaman", "u": "../gallery/", "c": "Beranda", "i": "&#128218;"}, {"t": "Artikel Wisata", "k": "blog artikel article", "u": "../blog/", "c": "Artikel", "i": "&#128218;"}, {"t": "Memilih Paket Wisata Komodo yang Tepat untuk Anda", "k": "half day, one day trip, city tour, atau private charter? ini cara memi", "u": "../blog/memilih-paket-wisata-komodo/", "c": "Artikel Wisata", "i": "&#128221;"}, {"t": "Tiket Taman Nasional Komodo: Apa yang Perlu Anda Tahu", "k": "tiket masuk taman nasional tidak termasuk dalam harga paket wisata. in", "u": "../blog/tiket-taman-nasional-komodo/", "c": "Artikel Wisata", "i": "&#128221;"}, {"t": "Persiapan Perjalanan ke Labuan Bajo: Daftar Bawaan & Tips", "k": "dari sepatu trekking hingga uang tunai untuk tiket — ini daftar yang k", "u": "../blog/persiapan-perjalanan-labuan-bajo/", "c": "Artikel Wisata", "i": "&#128221;"}]};
 </script>
-<script src="views.js"></script>
+<script src="../assets/js/site.js?v=6" defer></script>
+
 </body>
 </html>
