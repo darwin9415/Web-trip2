@@ -1,5 +1,5 @@
-# Bangun situs statis multibahasa dan terbitkan ke GitHub Pages.
-name: Deploy Komodo Season Trip to Pages
+# Build and deploy the multilingual static website to GitHub Pages.
+name: Deploy static content to Pages
 
 on:
   push:
@@ -28,10 +28,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate all multilingual pages
-        run: python3 scripts/build_site.py
-      - name: Validate generated output
-        run: python3 scripts/validate_site.py
+      - name: Generate localized SEO package pages
+        run: python scripts/build_seo_pages.py
+      - name: Validate generated SEO output
+        run: python scripts/validate_seo_output.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
