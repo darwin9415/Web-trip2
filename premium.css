@@ -1433,3 +1433,34 @@ footer.foot{background:#031330!important;border-top:3px solid transparent;
   border-image:linear-gradient(90deg,var(--brand-orange),var(--brand-amber) 46%,var(--brand-ocean)) 1}
 footer.foot .logo{background:#fff;border-radius:20px;padding:8px 14px;box-shadow:0 12px 32px rgba(0,0,0,.3)}
 footer.foot .logo img{height:104px}
+
+/* ============================================================
+   Latar halaman: putih gading (menggantikan navy #041b3b).
+   Kartu, panel rute, CTA, dan footer tetap navy sebagai pulau kontras.
+   ============================================================ */
+:root{--ivory-bg:#fbf8ec;--ivory-line:rgba(0,36,78,.16);--ink-soft:#33496b;--brand-orange-dark:#c25400}
+html,body{background:var(--ivory-bg)!important}
+body{color:var(--brand-navy)}
+body::before{background:
+  radial-gradient(ellipse 60% 40% at 92% 0%,rgba(254,179,2,.16),transparent 62%),
+  radial-gradient(ellipse 50% 35% at 4% 55%,rgba(0,110,192,.07),transparent 60%),
+  var(--ivory-bg)!important}
+
+/* Teks yang berada langsung di atas latar gading */
+.ab-text h2,#paket .sec-head h2,#cara .sec-head h2,#faq .sec-head h2,
+.steps .step h3,.faq summary{color:var(--brand-navy)!important}
+.ab-text,.ab-text p,#paket .sec-head p,#cara .sec-head p,#paket .note,.faq details p,
+.ab-facts span{color:var(--ink-soft)!important}
+.ab-text .eyebrow,#paket .eyebrow,#cara .eyebrow,#faq .eyebrow{color:var(--brand-ocean)!important}
+.ab-facts{border-top-color:var(--ivory-line)!important}
+.ab-facts b{color:var(--brand-orange-dark)!important}
+.step{border-top-color:var(--brand-orange)!important}
+.step::before{color:var(--brand-orange-dark)!important}
+.steps .step p{color:var(--ink-soft)!important}
+.faq details,details{border-bottom-color:var(--ivory-line)!important}
+.faq summary::after,summary::after{color:var(--brand-orange-dark)}
+:focus-visible{outline-color:var(--brand-orange)!important}
+
+/* Bayangan kartu di atas gading: lembut, bukan hitam pekat */
+.card{box-shadow:0 14px 34px rgba(0,36,78,.22)!important}
+.card:hover{box-shadow:0 22px 46px rgba(0,36,78,.30),0 0 0 1px rgba(251,112,0,.35)!important}
