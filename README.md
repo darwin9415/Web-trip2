@@ -1,58 +1,36 @@
-# Komodo Season Trip — Labuan Bajo
+# Komodo Season Trip — situs statis multibahasa
 
-Situs web multibahasa (11 bahasa) + sistem booking berbasis Google Apps Script untuk
-**Komodo Season Trip**, penyedia layanan perjalanan wisata di Labuan Bajo.
+Situs publik GitHub Pages ini memiliki 11 beranda bahasa dan 44 halaman detail paket statis yang dihasilkan dari `kapal.json`.
 
-Alamat publik: <https://darwin9415.github.io/Web-trip2/>
+Alamat publik saat ini: <https://darwin9415.github.io/Web-trip2/>
 
 ## Struktur penting
 
-| Lokasi | Isi |
-| --- | --- |
-| `index.html`, `en.html`, … (11 berkas) | Beranda per bahasa — **URL lama dipertahankan** |
-| `packages/` (44 berkas) | Halaman detail paket per bahasa — **URL lama dipertahankan** |
-| `about-us/`, `contact/`, `faq/`, `gallery/`, `privacy-policy/`, `terms/`, `safety/` | Halaman informasi baru (11 bahasa) |
-| `booking/` | Formulir pemesanan online (11 bahasa, noindex) |
-| `blog/` | Indeks + artikel wisata (11 bahasa) |
-| `admin/` | Dashboard admin (noindex, butuh login) |
-| `assets/` | CSS, JavaScript, gambar, logo, favicon |
-| `kapal.json` | Sumber data paket: nama, itinerary, FAQ, terjemahan 10 bahasa |
-| `content/*.json` | Konten UI & halaman informasi per bahasa |
-| `google-apps-script/Code.gs` | Backend booking (Google Apps Script) |
-| `docs/` | Panduan pemasangan & manual admin (Bahasa Indonesia) |
-| `scripts/build_site.py` | Generator seluruh situs dari data |
-| `scripts/validate_site.py` | Validasi tautan, hreflang, harga, sitemap |
-| `scripts/mock_api.py` | API tiruan untuk menguji dashboard admin secara lokal |
+- `index.html`, `en.html`, `zh.html`, `ms.html`, `ru.html`, `es.html`, `pt.html`, `it.html`, `de.html`, `fr.html`, `ar.html`: beranda per bahasa.
+- `kapal.json`: sumber data paket, harga, nomor WhatsApp, fasilitas, itinerary, kebijakan, dan terjemahan.
+- `packages/`: halaman statis detail paket, satu halaman per paket dan bahasa.
+- `scripts/build_seo_pages.py`: menyelaraskan fallback paket pada beranda, metadata, robots/sitemap, dan membangun halaman detail.
+- `scripts/validate_seo_output.py`: memeriksa canonical, hreflang, sitemap, structured data, tautan pemesanan, dan harga tampilan.
+- `.github/workflows/static.yml`: menjalankan generator dan validasi sebelum menerbitkan ke GitHub Pages.
+- `package-pages.css`: tampilan responsif halaman detail, termasuk dukungan tata letak Arab.
+- `kontak.json`: informasi kontak yang digunakan footer; kosong berarti tidak ditampilkan.
+- `og-komodo.jpg`, `hero.webp`, `bg.webp`, serta berkas gambar lain: aset situs.
 
-## Mengubah isi website
+## Membuat dan menguji halaman
 
-1. Edit `content/{bahasa}.json` (teks halaman) atau `kapal.json` (data paket).
-2. Jalankan dari root repositori:
-   ```sh
-   python3 scripts/build_site.py
-   python3 scripts/validate_site.py
-   ```
-3. Commit ke `main` — GitHub Actions otomatis membangun dan menerbitkan ke Pages.
+Dengan Python 3.12 atau yang lebih baru, jalankan dari root repositori:
 
-Jangan menyunting file HTML hasil generate secara manual; file tersebut ditimpa
-setiap kali generator dijalankan.
+```sh
+python3 scripts/build_seo_pages.py
+python3 scripts/validate_seo_output.py
+```
 
-## Mengubah alamat website
+Workflow GitHub Actions menjalankan kedua langkah tersebut saat perubahan didorong ke branch `main`, lalu menerbitkan isi repositori ke GitHub Pages. Halaman di `packages/` juga disertakan dalam salinan proyek.
 
-Ganti nilai `BASE` di `scripts/build_site.py`, jalankan ulang generator dan validator.
+Jika alamat situs berubah, jalankan `sh set-base-url.sh https://alamat-baru.example/`, kemudian jalankan ulang generator dan validator. Periksa hasil `git diff` sebelum menerbitkan.
 
-## Menghubungkan sistem booking
+## Catatan pemilik situs
 
-Ikuti `docs/PANDUAN-PASANG.md` (bisa dikerjakan dari HP). Ringkasnya:
-deploy `google-apps-script/Code.gs` sebagai Web App, lalu tempel URL `/exec`
-ke `assets/js/config.js` pada variabel `KST_API_URL`.
+Sitemap setelah koreksi berada di <https://darwin9415.github.io/Web-trip2/sitemap.xml>. Setelah deploy, pemilik dapat memverifikasi properti di Google Search Console dan mengirim sitemap tersebut; pengindeksan tetap diputuskan oleh Google. Bila bisnis memenuhi syarat, lengkapi Google Business Profile dengan data, area layanan, jam, foto, dan ulasan yang benar-benar milik usaha. Jangan menambahkan alamat atau klaim yang belum terverifikasi. Pantau performa melalui Search Console dan ukur halaman dengan PageSpeed Insights sebelum memilih optimasi performa.
 
-## Harga paket (dari pemilik usaha)
-
-- Half Day Trip — Rp600.000 /orang
-- One Day Trip Komodo — Rp1.200.000 /orang
-- City Tour Labuan Bajo — Rp700.000 /orang
-- Private Charter — penawaran admin sesuai permintaan (tanpa harga tetap)
-
-DP paket reguler 30%, jatuh tempo 24 jam setelah invoice. Pembatalan oleh tamu
-setelah DP: DP tidak dikembalikan. Rincian lengkap ada di halaman Terms per bahasa.
+Informasi komersial—harga yang ditetapkan, nomor WhatsApp, biaya resmi, fasilitas, dan kebijakan pembatalan—harus ditinjau sebelum perubahan konten. Perubahan SEO dalam paket ini tidak dimaksudkan untuk mengubah ketentuan tersebut.
