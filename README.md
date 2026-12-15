@@ -12,7 +12,9 @@ Alamat publik saat ini: <https://darwin9415.github.io/Web-trip2/>
 - `scripts/build_seo_pages.py`: menyelaraskan fallback paket pada beranda, metadata, robots/sitemap, dan membangun halaman detail.
 - `scripts/validate_seo_output.py`: memeriksa canonical, hreflang, sitemap, structured data, tautan pemesanan, dan harga tampilan.
 - `.github/workflows/static.yml`: menjalankan generator dan validasi sebelum menerbitkan ke GitHub Pages.
-- `package-pages.css`: tampilan responsif halaman detail, termasuk dukungan tata letak Arab.
+- `assets/theme.css`: sistem desain beranda ("Tropical Light", 2026 — lihat `REDESIGN-2026.md`).
+- `assets/package.css`: sistem desain halaman detail paket.
+- `img/`: thumbnail galeri beranda.
 - `kontak.json`: informasi kontak yang digunakan footer; kosong berarti tidak ditampilkan.
 - `og-komodo.jpg`, `hero.webp`, `bg.webp`, serta berkas gambar lain: aset situs.
 
