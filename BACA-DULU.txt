@@ -1,0 +1,26 @@
+KOMODO SEASON TRIP — PERBAIKAN WARNA
+=====================================
+
+Isi paket
+- theme-fix.css : seluruh struktur warna baru (ubah di blok :root bila perlu)
+- apply.py      : memasang theme-fix.css ke semua halaman bahasa sekaligus
+
+Cara pasang (repo Web-trip2)
+1. Salin theme-fix.css ke folder utama repo, sejajar dengan index.html.
+2. Jalankan:  python3 apply.py   (di folder repo)
+   Atau manual: tambahkan baris ini sebelum </head> di tiap file html
+   (index, en, zh, ms, ru, es, pt, it, de, fr, ar, terms, privacy):
+   <link rel="stylesheet" href="theme-fix.css">
+3. Commit dan push, tunggu GitHub Pages memperbarui (1-2 menit), lalu refresh.
+
+Peran warna
+- Coral  #C4521E : hanya tombol utama (Cek ketersediaan, Kirim pesanan)
+- Teal   #0B5C6B : link, nomor langkah, ikon centang, tombol sekunder
+- Hijau  #128C4A : hanya tombol WhatsApp
+- Navy   #0F2A38 : teks utama dan footer
+- Pasir  #FAF7F0 / #F1EBDD : latar halaman dan section selang-seling
+
+Catatan
+File ini menimpa warna lewat selektor umum, karena CSS asli belum terlihat.
+Jika ada bagian yang masih tidak sesuai (misalnya header di atas foto hero),
+kirim CSS aslinya agar bisa dirapikan langsung di sumbernya.

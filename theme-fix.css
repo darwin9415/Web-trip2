@@ -1,0 +1,116 @@
+/* ==========================================================
+   Komodo Season Trip — Perbaikan Struktur Warna
+   Pasang SETELAH stylesheet utama agar menimpa warna lama.
+   Ubah warna cukup di blok :root di bawah.
+   ========================================================== */
+:root{
+  --bg:#FAF7F0;
+  --surface:#FFFFFF;
+  --surface-alt:#F1EBDD;
+  --line:#DCD3C0;
+
+  --ink:#0F2A38;
+  --ink-soft:#4A5E6A;
+
+  --primary:#0B5C6B;
+  --primary-hover:#084753;
+
+  --accent:#C4521E;
+  --accent-hover:#A84317;
+  --on-accent:#FFFFFF;
+
+  --wa:#128C4A;
+  --wa-hover:#0E7239;
+
+  --footer-bg:#0F2A38;
+  --footer-text:#E8F0F2;
+}
+
+/* ---------- Dasar ---------- */
+html,body{background:var(--bg)!important;color:var(--ink)!important}
+h1,h2,h3,h4{color:var(--ink)!important}
+p,li,label,small,dd,dt{color:var(--ink-soft)}
+a{color:var(--primary)}
+a:hover{color:var(--primary-hover)}
+hr{border-color:var(--line)}
+
+/* ---------- Section selang-seling ---------- */
+main>section:nth-of-type(even){background:var(--surface-alt)!important}
+main>section:nth-of-type(odd){background:var(--bg)!important}
+
+/* ---------- Kartu, FAQ, panel ---------- */
+[class*="card"],[class*="package"],[class*="paket"],[class*="faq"] details,details,
+[class*="panel"],[class*="step"]{
+  background:var(--surface)!important;
+  border-color:var(--line)!important;
+  color:var(--ink);
+}
+details summary{color:var(--ink)!important}
+
+/* Nomor langkah / angka rute / ikon centang */
+[class*="num"],[class*="index"],[class*="check"],[class*="tick"]{color:var(--primary)!important}
+
+/* ---------- Tombol utama (coral) ---------- */
+button[type="submit"],
+.btn-primary,[class*="btn-primary"],[class*="cta"],
+button[class*="primary"],a[class*="primary"]{
+  background:var(--accent)!important;
+  color:var(--on-accent)!important;
+  border:1px solid var(--accent)!important;
+}
+button[type="submit"]:hover,
+.btn-primary:hover,[class*="btn-primary"]:hover,[class*="cta"]:hover,
+button[class*="primary"]:hover,a[class*="primary"]:hover{
+  background:var(--accent-hover)!important;
+  border-color:var(--accent-hover)!important;
+}
+
+/* ---------- Tombol sekunder (Batal, Tutup) ---------- */
+button[type="button"],.btn-secondary,[class*="btn-secondary"],[class*="ghost"],[class*="outline"]{
+  background:transparent;
+  color:var(--primary);
+  border:1px solid var(--primary);
+}
+button[type="button"]:hover,.btn-secondary:hover,[class*="ghost"]:hover,[class*="outline"]:hover{
+  background:var(--primary);
+  color:#fff;
+}
+
+/* ---------- WhatsApp (hijau hanya di sini) ---------- */
+a[href*="wa.me"][class*="btn"],a[href*="wa.me"][class*="button"],
+a[href*="wa.me"][class*="whatsapp"],a[class*="wa-"],a[class*="whatsapp"],
+.wa-float,[class*="wa-float"]{
+  background:var(--wa)!important;
+  color:#fff!important;
+  border-color:var(--wa)!important;
+}
+a[href*="wa.me"][class*="btn"]:hover,a[href*="wa.me"][class*="button"]:hover,
+a[class*="whatsapp"]:hover,.wa-float:hover,[class*="wa-float"]:hover{
+  background:var(--wa-hover)!important;
+}
+
+/* ---------- Form & modal ---------- */
+input,select,textarea{
+  background:#fff!important;
+  color:var(--ink)!important;
+  border:1px solid var(--line)!important;
+}
+input::placeholder,textarea::placeholder{color:#7C8B94}
+input:focus,select:focus,textarea:focus{
+  outline:2px solid var(--primary)!important;
+  outline-offset:1px;
+  border-color:var(--primary)!important;
+}
+dialog,[role="dialog"],[class*="modal"]{
+  background:var(--surface)!important;
+  color:var(--ink);
+}
+
+/* ---------- Footer ---------- */
+footer{background:var(--footer-bg)!important;color:var(--footer-text)!important}
+footer p,footer li,footer small,footer span{color:var(--footer-text)!important}
+footer a{color:#fff!important;text-decoration-color:rgba(255,255,255,.5)}
+footer a:hover{color:#FFD9C2!important}
+
+/* ---------- Fokus keyboard ---------- */
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
