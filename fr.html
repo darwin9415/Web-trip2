@@ -677,14 +677,11 @@ body.nav-open{overflow:hidden}
     <p class="o-boat" id="o-boat"></p>
     <div><label for="o-name">Nom complet</label><input type="text" id="o-name" required maxlength="80" autocomplete="name"></div>
     <div><label for="o-phone">Numéro WhatsApp</label><input type="tel" id="o-phone" required placeholder="+62 … / +44 …" autocomplete="tel"></div>
-    <div><label for="o-email">Email</label><input type="email" id="o-email" required maxlength="160" autocomplete="email"></div>
-    <div><label for="o-hotel">Nama hotel / lokasi penjemputan</label><input type="text" id="o-hotel" required maxlength="160" placeholder="Nama hotel atau titik jemput"></div>
     <div class="o-two">
       <div><label for="o-guests">Voyageurs</label><input type="number" id="o-guests" min="1" max="50" value="2" required></div>
       <div><label for="o-date">Date du voyage</label><input type="date" id="o-date" required></div>
     </div>
     <div><label for="o-note">Remarques (facultatif)</label><textarea id="o-note" maxlength="500" placeholder="Âge des enfants, besoins particuliers, etc."></textarea></div>
-    <div class="o-legal"><label><input type="checkbox" id="o-terms" required> Saya menyetujui <a href="terms.html" target="_blank" rel="noopener">Syarat &amp; Ketentuan</a>.</label><label><input type="checkbox" id="o-privacy" required> Saya menyetujui pemrosesan data sesuai <a href="privacy.html" target="_blank" rel="noopener">Kebijakan Privasi</a>.</label></div>
     <input type="text" id="o-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
     <p class="o-err hide" id="o-err"></p>
     <div class="o-act"><button type="button" class="btn ghost" id="o-cancel">Annuler</button><button class="btn" id="o-send">Envoyer la réservation</button></div>
@@ -841,7 +838,7 @@ ofm.addEventListener('submit',function(e){
   e.preventDefault();
   var err=$('o-err'),phone=normPhone($('o-phone').value);
   if(!phone){err.textContent=T.err_phone;err.classList.remove('hide');return}
-  var data={boat:current.n0||current.n,month:$('o-date').value,guests:$('o-guests').value,name:$('o-name').value.trim(),email:$('o-email')?$('o-email').value.trim():'',phone:phone,hotel:$('o-hotel')?$('o-hotel').value.trim():'',note:$('o-note').value.trim(),terms:$('o-terms')?$('o-terms').checked:false,privacy:$('o-privacy')?$('o-privacy').checked:false,hp:$('o-hp').value};
+  var data={boat:current.n0||current.n,month:$('o-date').value,guests:$('o-guests').value,name:$('o-name').value.trim(),phone:phone,note:$('o-note').value.trim(),hp:$('o-hp').value};
   var btn=$('o-send');btn.disabled=true;btn.textContent=T.sending;err.classList.add('hide');
   fetch(ORDER_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})
   .then(function(){
