@@ -177,7 +177,7 @@
   btn.title = text;
   btn.addEventListener('click', () => startOrder(0, {}));
   document.body.append(btn);
-  btn.classList.add('on');
+  setTimeout(() => btn.classList.add('on'), 700);
 })();
 
 /* kst-reveal: elemen muncul halus saat digulir (hilang otomatis bila gerak dikurangi) */
@@ -201,7 +201,7 @@
     el.classList.add('kst-reveal');
     io.observe(el);
   });
-  setTimeout(() => items.forEach(clean), 3000);
+  setTimeout(() => items.forEach(clean), 6000);
 })();
 
 /* v8 — press ripple + card press + image skeleton shimmer */

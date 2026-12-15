@@ -17,13 +17,6 @@ WA_NUMBER = "6285337591753"  # Preserve the site's existing booking number.
 
 LANGS = ["id", "en", "zh", "ms", "ru", "es", "pt", "it", "de", "fr", "ar"]
 HOME = {"id": "index.html", **{lang: f"{lang}.html" for lang in LANGS if lang != "id"}}
-PACKAGE_CSS_V = "1"
-IMG_DIMS = {
-    "oneday-hero.webp": (1000, 750),
-    "charter-hero.webp": (1000, 750),
-    "citytour-hero.webp": (1000, 1000),
-    "halfday-user-cover-sunset.webp": (1600, 1066),
-}
 SLUGS = [
     "one-day-trip-komodo",
     "half-day-kelor-manjarite-kalong",
@@ -265,20 +258,10 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
     ld1 = json.dumps(structured_data, ensure_ascii=False).replace("</", "<\\/")
     ld2 = json.dumps(breadcrumb, ensure_ascii=False).replace("</", "<\\/")
     old_markup = f'<del>{e(old_price)}</del>' if old_price else ""
-    fonts_url = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
-    if lang == "ar":
-        fonts_url = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Arabic:wght@400;600;800&amp;display=swap"
-    dims = IMG_DIMS.get(str(image_value).lstrip("./"), (1600, 903))
-    dims_attr = f' width="{dims[0]}" height="{dims[1]}"'
     page = f'''<!doctype html>
 <html lang="{e(lang)}"{dir_attr}>
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <meta name="theme-color" content="#073C43">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}</title>
   <meta name="description" content="{e(meta_description)}">
@@ -296,51 +279,38 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(meta_description)}">
   <meta name="twitter:image" content="{e(image)}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="{fonts_url}" rel="stylesheet">
-  <link rel="preload" as="image" href="{e(image_src)}"{dims_attr} fetchpriority="high">
-  <link rel="stylesheet" href="../assets/package.css?v={PACKAGE_CSS_V}">
+  <link rel="stylesheet" href="../package-pages.css">
   <script type="application/ld+json">{ld1}</script>
   <script type="application/ld+json">{ld2}</script>
 </head>
 <body>
-  <header class="pt-top">
-    <a class="brand" href="../{e(home_file)}" aria-label="Komodo Season Trip — Labuan Bajo"><img src="../logo-sm.webp" width="360" height="238" alt="Komodo Season Trip — Labuan Bajo"></a>
-    <a class="back-link" href="../{e(home_file)}">← {e(labels['back'])}</a>
+  <header class="site-header">
+    <a class="brand" href="../{e(home_file)}">Komodo Season Trip</a>
+    <a class="back-link" href="../{e(home_file)}">{e(labels['back'])}</a>
   </header>
-  <main>
-    <div class="pt-hero">
-      <img class="pt-hero-img" src="{e(image_src)}" alt="{e(image_alt)}"{dims_attr} fetchpriority="high" decoding="async">
-      <div class="pt-hero-shade"></div>
-      <div class="pt-hero-copy">
-        <nav class="breadcrumbs" aria-label="{e(labels['breadcrumbs'])}"><a href="../{e(home_file)}">{e(labels['home'])}</a><span aria-hidden="true">›</span><span>{e(name)}</span></nav>
-        <p class="eyebrow">{e(p.get('tag',''))}</p>
-        <h1>{e(name)}</h1>
-        <p class="description">{e(description)}</p>
-        <div class="hero-row">
+  <main class="page-wrap">
+    <nav class="breadcrumbs" aria-label="{e(labels['breadcrumbs'])}"><a href="../{e(home_file)}">{e(labels['home'])}</a><span aria-hidden="true">›</span><span>{e(name)}</span></nav>
+    <article class="package">
+      <div class="hero">
+        <img src="{e(image_src)}" alt="{e(image_alt)}" fetchpriority="high">
+        <div class="hero-copy">
+          <p class="eyebrow">{e(p.get('tag',''))}</p>
+          <h1>{e(name)}</h1>
+          <p class="description">{e(description)}</p>
           <div class="price-box"><span>{e(labels['from'])}</span><p>{old_markup}<strong>{e(price)}</strong><small>{e(unit)}</small></p></div>
+          {tiers_html}
           <a class="book-button" href="{e(wa_url)}" target="_blank" rel="noopener noreferrer">{e(labels['book'])}</a>
         </div>
       </div>
-    </div>
-    <div class="page-wrap">
-      <article class="package">
-        <section class="content-block"><h2>{e(labels['overview'])}</h2><dl class="specs">{specs_html}</dl></section>
-        {warning}
-        {tiers_html}
-        <section class="content-block"><h2>{e(p.get('rt') or labels['itinerary'])}</h2><ol class="itinerary">{itinerary_html}</ol>{itinerary_note}</section>
-        <section class="content-block"><h2>{e(labels['details'])}</h2>{details}</section>
-        <section class="content-block faq"><h2>{e(faq_title)}</h2>{faq_html}</section>
-        <div class="bottom-band">
-          <div class="price-box"><span>{e(labels['from'])}</span><p>{old_markup}<strong>{e(price)}</strong><small>{e(unit)}</small></p></div>
-          <a class="book-button bottom-cta" href="{e(wa_url)}" target="_blank" rel="noopener noreferrer">{e(labels['book'])}</a>
-        </div>
-      </article>
-    </div>
+      <section class="content-block"><h2>{e(labels['overview'])}</h2><dl class="specs">{specs_html}</dl></section>
+      {warning}
+      <section class="content-block"><h2>{e(p.get('rt') or labels['itinerary'])}</h2><ol class="itinerary">{itinerary_html}</ol>{itinerary_note}</section>
+      <section class="content-block"><h2>{e(labels['details'])}</h2>{details}</section>
+      <section class="content-block faq"><h2>{e(faq_title)}</h2>{faq_html}</section>
+      <a class="book-button bottom-cta" href="{e(wa_url)}" target="_blank" rel="noopener noreferrer">{e(labels['book'])}</a>
+    </article>
   </main>
-  <footer class="site-footer"><a href="../{e(home_file)}" aria-label="Komodo Season Trip — Labuan Bajo"><img src="../logo.webp" width="720" height="475" alt="Komodo Season Trip — Labuan Bajo" loading="lazy"></a></footer>
-  <a class="wa-float" href="{e(wa_url)}" target="_blank" rel="noopener noreferrer" aria-label="{e(labels['book'])}" title="{e(labels['book'])}"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/></svg></a>
+  <footer class="site-footer"><a href="../{e(home_file)}">Komodo Season Trip</a></footer>
 </body>
 </html>
 '''
@@ -428,14 +398,13 @@ def sync_homepage(lang: str) -> None:
 
     new_mount = r'''function mount(){
   $('cards').innerHTML=BOATS.map(function(b0,i){
-    var b=loc(b0);
-    var pin='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.2-7-11.2a7 7 0 1 1 14 0C19 15.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></svg>';
+    var b=loc(b0);var th=b.img?' has-photo'+(b.fit==='contain'?' fit-contain':'')+'" style="background-image:url('+b.img+')':'';
+    var sc=String(b.s||'').split(' · ');
     return '<article class="card" data-i="'+i+'">'+
-      '<figure class="card-media">'+(b.img?'<img src="'+esc(b.img)+'" alt="'+esc(b.n)+'" loading="lazy" decoding="async" width="800" height="600"'+(b.fit==='contain'?' class="fit-contain"':'')+'>':'')+(b.tag?'<span class="card-tag">'+esc(b.tag)+'</span>':'')+'</figure>'+
-      '<div class="card-body"><h3 class="card-title">'+esc(b.n)+'</h3><p class="card-where">'+pin+esc(b.w)+'</p>'+
-      (b.d?'<p class="card-desc">'+esc(b.d)+'</p>':'')+
-      '<div class="card-meta"><div class="card-price">'+(b.pu?'<small>'+esc(T.from)+'</small>':'')+(b.oldp?'<del class="price-old">'+esc(b.oldp)+'</del>':'')+'<strong>'+esc(b.p)+'</strong>'+(b.pu?' <em>/ '+esc(b.pu)+'</em>':'')+'</div>'+
-      '<div class="card-actions"><button type="button" class="quick-view" data-open="'+i+'" aria-label="'+esc(T.view+' '+b.n)+'">'+esc(T.view)+'</button>'+(b0.slug?'<a class="full-detail" href="packages/'+b0.slug+'-'+LANG+'.html" aria-label="'+esc(FULL_LABEL+' '+b.n)+'">'+esc(FULL_LABEL)+'</a>':'')+'</div></div></div></article>';
+      '<div class="thumb '+b.t+th+'">'+(b.tag?'<span class="tag">'+esc(b.tag)+'</span>':'')+b.i+'</div>'+
+      '<div class="body"><h3>'+esc(b.n)+'</h3><p class="where">'+esc(b.w)+'</p>'+
+      (b.s?'<div class="score"><b>'+esc(sc[0])+'</b> '+esc(sc[1]||'')+(b.r?' · '+esc(b.r)+' ulasan':'')+'</div>':'')+
+      '<div class="meta"><div class="price">'+(b.pu?'<small>'+esc(T.from)+'</small>':'')+(b.oldp?'<del class="price-old">'+esc(b.oldp)+'</del>':'')+'<strong>'+esc(b.p)+'</strong>'+(b.pu?'<em> / '+esc(b.pu)+'</em>':'')+'</div><div class="card-actions"><button type="button" class="quick-view" data-open="'+i+'" aria-label="'+esc(T.view+' '+b.n)+'">'+esc(T.view)+'</button>'+(b0.slug?'<a class="full-detail" href="packages/'+b0.slug+'-'+LANG+'.html" aria-label="'+esc(FULL_LABEL+' '+b.n)+'">'+esc(FULL_LABEL)+'</a>':'')+'</div></div></div></article>';
   }).join('');
   $('h-pkg').innerHTML=BOATS.map(function(b,i){return '<option value="'+i+'">'+esc(loc(b).n)+'</option>'}).join('');
 }

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&family=Manrope:wght@700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700;1,800;1,900&display=swap");
 *{box-sizing:border-box}
 :root{color-scheme:light;--ink:#142d2a;--muted:#5c706d;--line:#dce8e4;--paper:#f5f8f6;--white:#fff;--green:#176b57;--green-dark:#105443;--sand:#f4ead8;--shadow:0 18px 50px rgba(16,58,48,.09)}
 html{scroll-behavior:smooth}
@@ -23,155 +23,50 @@ h1{margin:.1rem 0 1rem;font-size:clamp(2rem,4.3vw,3.5rem);line-height:1.12;lette
 @media(max-width:480px){.site-header{padding:.9rem 1rem}.page-wrap{padding:0 1rem 2rem}.back-link{max-width:48%;text-align:end}.package{border-radius:18px}.hero>img{min-height:220px}.specs,.price-tiers dl{grid-template-columns:1fr}.itinerary li{grid-template-columns:1fr;gap:.1rem}.price-box strong{font-size:1.55rem}}
 
 /* ===== v3 Tema Fitness Gear (biru) ===== */
-:root{color-scheme:dark;--ink:#eef4ff;--muted:#aac3e6;--line:rgba(157,184,226,.2);--paper:#051b3b;--white:#0a2d5c;--green:#6cc3f0;--green-dark:#006ec0;--sand:#0a2d5c;--shadow:0 18px 50px rgba(0,0,0,.5)}
-body{background:radial-gradient(ellipse 80% 40% at 70% 0%,rgba(0,110,192,.25),transparent 60%),#051b3b;color:var(--ink);font-family:"Montserrat","Segoe UI",system-ui,sans-serif}
+:root{color-scheme:dark;--ink:#eef4ff;--muted:#a3c4d5;--line:rgba(145,183,202,.2);--paper:#082432;--white:#11374a;--green:#4aa8ff;--green-dark:#1a7bff;--sand:#11374a;--shadow:0 18px 50px rgba(0,0,0,.5)}
+body{background:radial-gradient(ellipse 80% 40% at 70% 0%,rgba(26,123,255,.25),transparent 60%),#082432;color:var(--ink);font-family:"Montserrat","Segoe UI",system-ui,sans-serif}
 h1,h2,h3,.brand{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-style:italic;font-weight:800}
 h1{text-transform:uppercase}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
 .brand,.site-footer a{color:#fff}
-a{color:#6cc3f0}
-.package{background:#0a2d5c;border-color:var(--line)}
-.hero{background:#0a2d5c}
-.hero>img{background:#0a2d5c}
-.eyebrow{color:#6cc3f0}
-.price-box{background:#123a73;border-color:var(--line)}
-.price-box del{color:#89a6d3}.price-box strong{color:#fff}
-.book-button{background:linear-gradient(135deg,#1580d0,#00589c);color:#fff;box-shadow:0 10px 28px rgba(0,110,192,.4)}
-.book-button:hover{background:linear-gradient(135deg,#6cc3f0,#006ec0)}
-.specs>div,.price-tiers dl>div{background:#123a73;border-color:var(--line)}
-.warning{background:#123a73}.warning h2{color:#8fd0f4}
-.note{background:#123a73;color:#d6e4ef;border-inline-start-color:#006ec0}
-.itinerary li{background:#123a73}.itinerary time{color:#6cc3f0}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#6cc3f0}
+a{color:#4aa8ff}
+.package{background:#11374a;border-color:var(--line)}
+.hero{background:#11374a}
+.hero>img{background:#11374a}
+.eyebrow{color:#4aa8ff}
+.price-box{background:#1f4558;border-color:var(--line)}
+.price-box del{color:#7fa3b6}.price-box strong{color:#fff}
+.book-button{background:linear-gradient(135deg,#2f8cff,#0d5fe0);color:#fff;box-shadow:0 10px 28px rgba(26,123,255,.4)}
+.book-button:hover{background:linear-gradient(135deg,#4aa8ff,#1a7bff)}
+.specs>div,.price-tiers dl>div{background:#1f4558;border-color:var(--line)}
+.warning{background:#1f4558}.warning h2{color:#6bb8ff}
+.note{background:#1f4558;color:#d6e4ef;border-inline-start-color:#1a7bff}
+.itinerary li{background:#1f4558}.itinerary time{color:#4aa8ff}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#4aa8ff}
 .content-block h2,.detail-section h3,.faq summary,.hero-copy h1{color:#fff}
 .content-block,.detail-section,.faq details p{color:#e8f1f8}
-.faq details p,.description,.breadcrumbs{color:#aac3e6}
+.faq details p,.description,.breadcrumbs{color:#a3c4d5}
 .bottom-cta{color:#fff}
 
 /* v4 gaya aplikasi */
-:root{--paper:#051b3b;--white:#0a2d5c;--line:#123a73;--muted:#9db8de}
-body{background:#051b3b;font-family:"Montserrat","Segoe UI",system-ui,sans-serif}
+:root{--paper:#082432;--white:#11374a;--line:#1f4558;--muted:#91b7ca}
+body{background:#082432;font-family:"Montserrat","Segoe UI",system-ui,sans-serif}
 h1,h2,h3,.brand{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-style:normal;text-transform:none;font-weight:700}
-.package{background:#0a2d5c;border:0;border-radius:24px}
-.hero{background:#0a2d5c}
-.price-box,.specs>div,.price-tiers dl>div,.warning,.note,.itinerary li{background:#123a73;border:0;border-radius:14px}
-.book-button{background:#006ec0;border-radius:14px;box-shadow:none}
-.book-button:hover{background:#1e86d6}
+.package{background:#11374a;border:0;border-radius:24px}
+.hero{background:#11374a}
+.price-box,.specs>div,.price-tiers dl>div,.warning,.note,.itinerary li{background:#1f4558;border:0;border-radius:14px}
+.book-button{background:#1a7bff;border-radius:14px;box-shadow:none}
+.book-button:hover{background:#3b8fff}
 
 /* v5 font & warna font */
 body{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;color:#fff}
 h1,h2{font-style:italic;font-weight:800;text-transform:uppercase;color:#fff}
 h1{font-weight:900}
 h3,.brand,.faq summary,.price-box strong{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-style:italic;font-weight:800;text-transform:none;color:#fff}
-.eyebrow,.itinerary time{color:#6cc3f0;font-style:italic}
-.description,.faq details p,.breadcrumbs,.site-footer,.price-box small,.specs dt{color:#bdd0ee}
+.eyebrow,.itinerary time{color:#1e90ff;font-style:italic}
+.description,.faq details p,.breadcrumbs,.site-footer,.price-box small,.specs dt{color:#b4cddf}
 .book-button{font-family:"Montserrat","Segoe UI",system-ui,sans-serif;font-weight:600;font-style:normal;color:#fff}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
 .itinerary li{grid-template-columns:minmax(10.5rem,.36fr) minmax(0,1fr);column-gap:1.1rem;align-items:start}
 .itinerary time{line-height:1.4}
 @media(max-width:640px){.itinerary li{grid-template-columns:1fr;gap:.2rem}}
-
-/* ============================================================
-   Tema merek Komodo Season Trip — warna diambil dari logo
-   ============================================================ */
-:root{--brand-navy:#00244e;--brand-orange:#fb7000;--brand-orange-hi:#ff8a26;--brand-amber:#feb302;--brand-ocean:#006ec0;--brand-sky:#6cc3f0}
-body{background:radial-gradient(ellipse 70% 40% at 88% 0%,rgba(0,110,192,.38),transparent 62%),#051b3b}
-.site-header{max-width:none;margin:0 0 1.5rem;background:#fff;position:relative;
-  padding:.4rem max(1.25rem,calc((100% - 1120px)/2 + 1.25rem));box-shadow:0 8px 26px rgba(0,36,78,.22)}
-.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;
-  background:linear-gradient(90deg,var(--brand-orange),var(--brand-amber) 46%,var(--brand-ocean))}
-.brand{display:inline-flex;align-items:center}
-.brand img{display:block;height:72px;width:auto}
-.back-link{color:var(--brand-navy);font-weight:700}
-.book-button{background:var(--brand-orange);color:var(--brand-navy);box-shadow:0 10px 26px rgba(251,112,0,.32)}
-.book-button:hover{background:var(--brand-orange-hi)}
-.eyebrow,.itinerary time{color:var(--brand-amber)}
-a{color:var(--brand-sky)}
-.warning h2{color:var(--brand-amber)}
-.note{border-inline-start-color:var(--brand-orange)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--brand-amber)}
-.site-footer{display:flex;justify-content:center;padding:2rem 1rem}
-.site-footer a{display:inline-flex;background:#fff;border-radius:20px;padding:8px 14px;box-shadow:0 12px 32px rgba(0,0,0,.3)}
-.site-footer img{display:block;height:92px;width:auto}
-@media(max-width:640px){.brand img{height:54px}.site-footer img{height:76px}}
-
-/* Latar halaman: putih gading. Kartu paket tetap navy. */
-:root{--ivory-bg:#fbf8ec;--ink-soft:#33496b}
-html,body{background:var(--ivory-bg)}
-body{background:radial-gradient(ellipse 60% 40% at 92% 0%,rgba(254,179,2,.16),transparent 62%),var(--ivory-bg)}
-.breadcrumbs,.breadcrumbs span{color:var(--ink-soft)}
-.breadcrumbs a{color:var(--brand-ocean);font-weight:600}
-.package{box-shadow:0 18px 44px rgba(0,36,78,.28)}
-.package a{color:var(--brand-sky)}
-.package .book-button{color:var(--brand-navy)}
-
-
-/* ==========================================================================
-   Tema editorial (terang, lapang) — selaras dengan editorial.css di beranda
-   ========================================================================== */
-:root{
-  color-scheme:light;
-  --paper:#F9F9F5;--white:#FFFFFF;--ink:#202F51;--ink-deep:#16213C;--ink-2:#59665F;
-  --mint:#DCEFE7;--mint-deep:#C4E2D5;--yellow:#FFDF73;--line:#E1E5DE;--green:#1F6B4E;--green-deep:#175540;
-  --muted:#59665F;
-  --display:"Manrope","DM Sans","Segoe UI",system-ui,sans-serif;
-  --sans:"DM Sans","Segoe UI",system-ui,-apple-system,sans-serif;
-}
-html,body{background:var(--paper)!important;color:var(--ink)!important}
-body{font-family:var(--sans)!important;font-size:1.0625rem;line-height:1.65}
-h1,h2,h3,.brand{font-family:var(--display)!important;font-style:normal!important;text-transform:none!important;font-weight:800!important;letter-spacing:-.02em!important;color:var(--ink)!important;line-height:1.1}
-p,li,dd,dt,small{color:var(--ink-2)}
-a{color:var(--ink)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink)!important;outline-offset:3px;border-radius:6px}
-
-.site-header{
-  position:sticky!important;top:0;z-index:40;margin:0!important;background:rgba(255,255,255,.94)!important;
-  -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
-  border-bottom:1px solid var(--line);box-shadow:none!important;
-}
-.site-header::after{display:none!important}
-.brand img{height:52px!important}
-.back-link{color:var(--ink)!important;font-weight:700;background:var(--mint);padding:10px 18px;border-radius:999px;text-decoration:none}
-.back-link:hover{background:var(--mint-deep)}
-.page-wrap{padding-top:clamp(20px,3vw,36px)}
-.breadcrumbs,.breadcrumbs span{color:var(--ink-2)!important}
-.breadcrumbs a{color:var(--ink)!important;font-weight:600}
-
-.package{background:var(--white)!important;border:1px solid var(--line)!important;border-radius:32px!important;box-shadow:0 1px 2px rgba(32,47,81,.04),0 16px 40px rgba(32,47,81,.08)!important}
-.hero,.hero>img{background:var(--mint)!important}
-.hero>img{border-radius:0}
-.eyebrow{display:inline-block;background:var(--yellow);color:var(--ink)!important;font-family:var(--sans);font-size:.8125rem!important;font-weight:700!important;letter-spacing:.02em!important;text-transform:none!important;font-style:normal!important;padding:6px 14px;border-radius:999px}
-h1{font-size:clamp(2rem,4.4vw,3.25rem)!important;color:var(--ink)!important;text-transform:none!important}
-.description{color:var(--ink-2)!important}
-.price-box{background:var(--mint)!important;border:0!important;border-radius:20px!important}
-.price-box>span,.price-box small{color:var(--ink-2)!important}
-.price-box del{color:var(--ink-2)!important;text-decoration-color:var(--ink-2)}
-.price-box strong{font-family:var(--display)!important;font-style:normal!important;font-weight:800!important;color:var(--ink)!important;letter-spacing:-.02em}
-.book-button{
-  background:var(--green)!important;color:#fff!important;border-radius:999px!important;box-shadow:none!important;
-  font-family:var(--sans)!important;font-weight:700!important;min-height:52px;padding:.8rem 1.6rem!important;
-}
-.book-button:hover{background:var(--green-deep)!important}
-.package .book-button{color:#fff!important}
-.package a{color:var(--ink)}
-.content-block,.warning,.price-tiers{border-top:1px solid var(--line)!important}
-.content-block h2,.warning h2,.price-tiers h2,.detail-section h3,.faq summary,.hero-copy h1{color:var(--ink)!important;font-style:normal!important}
-.content-block,.detail-section,.faq details p{color:var(--ink-2)!important}
-.specs>div,.price-tiers dl>div{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:16px!important}
-.specs dt,.price-tiers dt{color:var(--ink-2)!important}
-.specs dd,.price-tiers dd{color:var(--ink)!important;font-weight:600}
-.warning{background:#FFF6D6!important}
-.warning h2{color:var(--ink)!important}
-.warning p{color:var(--ink)!important}
-.note{background:var(--mint)!important;color:var(--ink)!important;border:0!important;border-inline-start:4px solid var(--ink)!important;border-radius:14px!important}
-.itinerary li{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:16px!important}
-.itinerary time{color:var(--ink)!important;font-style:normal!important;font-weight:700}
-.faq details{background:var(--white);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;padding:0 18px}
-.faq summary{font-family:var(--display)!important;font-weight:700!important;padding:16px 0;min-height:48px}
-.bottom-cta{background:var(--mint)!important;color:var(--ink)!important;border-radius:var(--r-lg,28px)}
-.site-footer{background:var(--white)!important;border-top:1px solid var(--line)}
-.site-footer a{background:transparent!important;box-shadow:none!important;padding:0!important;border-radius:0!important;color:var(--ink)!important}
-.site-footer img{height:72px!important}
-@media(max-width:640px){.brand img{height:44px!important}.back-link{max-width:none;padding:8px 14px;font-size:.875rem}.package{border-radius:24px!important}}
-.hero{background:var(--white)!important}
-.hero>img{max-height:none!important;min-height:420px;height:100%!important;object-fit:cover}
