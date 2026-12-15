@@ -20,3 +20,10 @@ Isi ini tidak mengubah harga yang ditetapkan, nomor WhatsApp `6285337591753`, bi
 - Ukur halaman beranda dan paket lewat PageSpeed Insights, lalu pantau impresi, klik, kueri, dan halaman di Search Console sebelum memilih optimasi lanjutan.
 
 Jangan mengedit file di `packages/` sebagai sumber utama; file tersebut dihasilkan dari `kapal.json` saat build. Ubah `kapal.json`, jalankan generator, dan validasi ulang.
+
+## Keamanan dasar
+
+- Workflow hanya mempublikasikan folder `dist/` (dibuat oleh `build-static.sh`), jadi `scripts/`, `README*.md`, dan file non-situs lain tidak ikut terbit.
+- Jangan pernah commit `.env`, kunci API, atau token. `.gitignore` sudah memblokir pola umumnya.
+- Setiap halaman memakai Content-Security-Policy via `<meta>` dan `referrer`. Jika `orderUrl` (Google Apps Script) diaktifkan, domainnya sudah diizinkan di `connect-src`. Jika menambah sumber eksternal baru, perbarui CSP di semua HTML dan di `scripts/build_seo_pages.py`.
+- Aktifkan *Settings → Pages → Enforce HTTPS* di GitHub.

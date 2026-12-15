@@ -1,1 +1,8 @@
 dist/
+.env
+.env.*
+*.pem
+*.key
+*.sql
+*.bak
+.DS_Store
