@@ -264,6 +264,9 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#00244e">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}</title>
   <meta name="description" content="{e(meta_description)}">
@@ -281,13 +284,13 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
   <meta name="twitter:title" content="{e(title)}">
   <meta name="twitter:description" content="{e(meta_description)}">
   <meta name="twitter:image" content="{e(image)}">
-  <link rel="stylesheet" href="../package-pages.css">
+  <link rel="stylesheet" href="../package-pages.css?v=2">
   <script type="application/ld+json">{ld1}</script>
   <script type="application/ld+json">{ld2}</script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="../{e(home_file)}">Komodo Season Trip</a>
+    <a class="brand" href="../{e(home_file)}" aria-label="Komodo Season Trip — Labuan Bajo"><img src="../logo-sm.webp" width="360" height="238" alt="Komodo Season Trip — Labuan Bajo"></a>
     <a class="back-link" href="../{e(home_file)}">{e(labels['back'])}</a>
   </header>
   <main class="page-wrap">
@@ -312,7 +315,7 @@ def render_package_page(pkg: dict, pkg_index: int, lang: str) -> tuple[str, str]
       <a class="book-button bottom-cta" href="{e(wa_url)}" target="_blank" rel="noopener noreferrer">{e(labels['book'])}</a>
     </article>
   </main>
-  <footer class="site-footer"><a href="../{e(home_file)}">Komodo Season Trip</a></footer>
+  <footer class="site-footer"><a href="../{e(home_file)}" aria-label="Komodo Season Trip — Labuan Bajo"><img src="../logo.webp" width="720" height="475" alt="Komodo Season Trip — Labuan Bajo" loading="lazy"></a></footer>
 </body>
 </html>
 '''
