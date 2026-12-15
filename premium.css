@@ -2,18 +2,18 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
 :root {
-  --navy: #071923;
-  --navy2: #102d3b;
-  --gold: #b8955a;
-  --gold2: #e2c78f;
+  --navy: #041636;
+  --navy2: #08234a;
+  --gold: #feb302;
+  --gold2: #ffcf4d;
   --ivory: #f7f3ea;
   --stone: #ebe5d9;
   --ink: #10232d;
   --muted: #5e6d73;
   --line: #e4ded2;
-  --sea: #1b8067;
-  --sea-deep: #176c58;
-  --shadow-soft: 0 18px 50px rgba(4, 18, 26, .16);
+  --sea: #006ec0;
+  --sea-deep: #00589c;
+  --shadow-soft: 0 18px 50px rgba(3,15,38, .16);
 }
 
 html {
@@ -28,7 +28,7 @@ body {
 }
 
 body::before {
-  background: linear-gradient(180deg, rgba(7, 25, 35, .78), rgba(7, 25, 35, .84)), url("bg.webp") center / cover no-repeat;
+  background: linear-gradient(180deg, rgba(4,22,53, .78), rgba(4,22,53, .84)), url("bg.webp") center / cover no-repeat;
 }
 
 .wrap { width: min(1200px, calc(100% - 48px)); }
@@ -58,14 +58,14 @@ nav.menu a { text-shadow: 0 1px 12px rgba(0, 0, 0, .38); }
 .lang summary {
   min-height: 44px;
   padding: 8px 12px;
-  background: rgba(7, 25, 35, .46);
+  background: rgba(4,22,53, .46);
   backdrop-filter: blur(10px);
 }
 .nav-toggle {
   width: 44px;
   height: 44px;
   border-radius: 13px;
-  background: rgba(7, 25, 35, .52);
+  background: rgba(4,22,53, .52);
 }
 
 /* Image-led hero with enough contrast and a compact search card. */
@@ -73,8 +73,8 @@ nav.menu a { text-shadow: 0 1px 12px rgba(0, 0, 0, .38); }
   min-height: clamp(680px, 86svh, 850px);
   padding: 168px 0 58px;
   background-image:
-    linear-gradient(90deg, rgba(4, 18, 26, .82) 0%, rgba(4, 18, 26, .52) 55%, rgba(4, 18, 26, .18) 100%),
-    linear-gradient(180deg, rgba(4, 18, 26, .56) 0%, rgba(4, 18, 26, .04) 38%, rgba(4, 18, 26, .8) 100%),
+    linear-gradient(90deg, rgba(3,15,38, .82) 0%, rgba(3,15,38, .52) 55%, rgba(3,15,38, .18) 100%),
+    linear-gradient(180deg, rgba(3,15,38, .56) 0%, rgba(3,15,38, .04) 38%, rgba(3,15,38, .8) 100%),
     url("hero.webp");
   background-position: center 55%;
 }
@@ -120,14 +120,14 @@ section { padding-block: clamp(64px, 7.5vw, 96px); }
 .ab-text h2 { max-width: 17ch; }
 .ab-text p { color: rgba(247, 243, 234, .9); }
 .ab-card {
-  background: rgba(7, 25, 35, .78);
-  border-color: rgba(226, 199, 143, .38);
+  background: rgba(4,22,53, .78);
+  border-color: rgba(255,207,77, .38);
   box-shadow: 0 20px 54px rgba(0, 0, 0, .18);
 }
 .ab-card .ck { background: var(--sea); }
 .rute {
   background: linear-gradient(145deg, #fbf8f1, #f1f4ef);
-  border-color: rgba(184, 149, 90, .25);
+  border-color: rgba(254,179,2, .25);
   box-shadow: var(--shadow-soft);
 }
 .route-slides {
@@ -136,7 +136,7 @@ section { padding-block: clamp(64px, 7.5vw, 96px); }
   overflow: visible !important;
   overscroll-behavior: auto;
   border-radius: 22px;
-  box-shadow: 0 12px 30px rgba(8, 21, 31, .08);
+  box-shadow: 0 12px 30px rgba(3,15,38, .08);
 }
 .route-swipe-hint { display: none !important; }
 .route-slide + .route-slide { margin-top: 26px; padding-top: 26px; }
@@ -149,20 +149,20 @@ section { padding-block: clamp(64px, 7.5vw, 96px); }
   gap: 22px;
 }
 .card {
-  border: 1px solid rgba(16, 35, 45, .08);
+  border: 1px solid rgba(0,36,78, .08);
   border-radius: 22px;
   padding: 9px;
-  box-shadow: 0 10px 30px rgba(4, 18, 26, .1);
+  box-shadow: 0 10px 30px rgba(3,15,38, .1);
 }
 .card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 22px 44px rgba(4, 18, 26, .16);
+  box-shadow: 0 22px 44px rgba(3,15,38, .16);
 }
 .thumb { border-radius: 15px; }
 .card .body { padding: 18px 14px 14px; gap: 7px; }
 .card h3 { line-height: 1.28; }
 .tag {
-  background: rgba(7, 25, 35, .78);
+  background: rgba(4,22,53, .78);
   backdrop-filter: blur(8px);
 }
 .meta {
@@ -186,7 +186,7 @@ section { padding-block: clamp(64px, 7.5vw, 96px); }
 }
 
 /* Booking steps and FAQs retain the calm dark backdrop with stronger hierarchy. */
-.step { border-top-color: rgba(226, 199, 143, .78); }
+.step { border-top-color: rgba(255,207,77, .78); }
 .step::before { color: var(--gold2); }
 .step h3 { color: #fff; }
 .booking-next {
@@ -199,11 +199,11 @@ section { padding-block: clamp(64px, 7.5vw, 96px); }
 .faq details { padding-block: 22px; }
 .faq summary { line-height: 1.42; }
 .cta {
-  background: radial-gradient(circle at 50% 0%, rgba(27, 128, 103, .28), transparent 50%), linear-gradient(140deg, #071923, #102d3b);
+  background: radial-gradient(circle at 50% 0%, rgba(0,110,192, .28), transparent 50%), linear-gradient(140deg, #041636, #08234a);
   box-shadow: var(--shadow-soft);
 }
 .cta .btn { min-height: 50px; }
-footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
+footer.foot { border-top: 1px solid rgba(255,207,77, .2); }
 
 /* Tablet and mobile: real estate goes to navigation, form and readable cards. */
 @media (max-width: 1120px) {
@@ -309,10 +309,10 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
   min-width: 0;
   margin: 0;
   padding: 22px 22px 14px;
-  border: 1px solid rgba(16, 35, 45, .08);
+  border: 1px solid rgba(0,36,78, .08);
   border-radius: 20px;
   background: #fff;
-  box-shadow: 0 10px 28px rgba(4, 18, 26, .08);
+  box-shadow: 0 10px 28px rgba(3,15,38, .08);
 }
 .route-slide[hidden] { display: none !important; }
 .route-slide .sec-head { margin-bottom: 18px; }
@@ -337,7 +337,7 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
   .route-tabs button {
     min-height: 44px;
     padding: 10px 12px;
-    border: 1px solid rgba(184, 149, 90, .38);
+    border: 1px solid rgba(254,179,2, .38);
     border-radius: 14px;
     background: rgba(255, 255, 255, .82);
     color: var(--ink);
@@ -373,10 +373,10 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
 }
 .route-slide,
 .route-slide + .route-slide {
-  background: #15394a;
+  background: #0b2c5a;
   border-color: rgba(239, 246, 247, .2);
   color: #f7f5ef;
-  box-shadow: 0 12px 28px rgba(4, 18, 26, .24), inset 0 1px 0 rgba(255, 255, 255, .08);
+  box-shadow: 0 12px 28px rgba(3,15,38, .24), inset 0 1px 0 rgba(255, 255, 255, .08);
 }
 .route-slide .sec-head h2,
 .route-slide .route-stops h3,
@@ -386,19 +386,19 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
 .route-slide .stops p { color: #dce6e8; }
 .route-slide .eyebrow,
 .route-slide .route-stops b,
-.route-slide .stops b { color: #e2c78f; }
+.route-slide .stops b { color: #ffcf4d; }
 .route-slide .route-stops li,
 .route-slide .stops li { border-bottom-color: rgba(239, 246, 247, .2); }
 @media (max-width: 760px) {
   .route-tabs button {
     border-color: rgba(21, 57, 74, .24);
-    background: #15394a;
+    background: #0b2c5a;
     color: #f7f5ef;
   }
-  .route-tabs button:hover { background: #204d61; }
+  .route-tabs button:hover { background: #164179; }
   .route-tabs button[aria-selected="true"] {
-    border-color: #1b8067;
-    background: #1b8067;
+    border-color: #006ec0;
+    background: #006ec0;
     color: #fff;
   }
 }
@@ -412,15 +412,15 @@ footer.foot { border-top: 1px solid rgba(226, 199, 143, .2); }
    formulir, dan SEO tetap sama di semua 11 halaman bahasa.
    ===================================================================== */
 :root{
-  --deep:#04151d; --bay:#0a2f3b; --bay2:#12414f;
-  --sand:#f4ead9; --mist:#a9bdc1; --pink:#f1b9a3; --pink2:#f7cdbb;
-  --gold:#c9a45c; --gold2:#e8cf9a;
+  --deep:#031330; --bay:#07254e; --bay2:#0f3b78;
+  --sand:#f4ead9; --mist:#aec4e6; --pink:#f1b9a3; --pink2:#f7cdbb;
+  --gold:#feb302; --gold2:#ffcf4d;
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --sans:"Jost","Segoe UI",system-ui,-apple-system,sans-serif;
 }
 body{font-family:var(--sans);font-size:1.0625rem;background:var(--deep)}
-body::before{background:linear-gradient(rgba(4,21,29,.74),rgba(4,21,29,.92)),url("bg.webp") center/cover no-repeat}
+body::before{background:linear-gradient(rgba(3,17,43,.74),rgba(3,17,43,.92)),url("bg.webp") center/cover no-repeat}
 h1,h2{font-weight:400;letter-spacing:-.025em}
 h3{font-weight:600;letter-spacing:-.01em}
 .eyebrow{color:var(--gold2);letter-spacing:.2em;font-weight:600}
@@ -439,7 +439,7 @@ a.btn[data-wa]:hover,#p-wa:hover,#o-wa:hover{background:#177350!important}
 
 /* Header: transparan di atas hero, kaca gelap saat digulir */
 header.top{position:fixed;left:0;right:0;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
-.scrolled header.top{background:rgba(4,21,29,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:rgba(244,234,217,.14)}
+.scrolled header.top{background:rgba(3,17,43,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:rgba(244,234,217,.14)}
 .logo{text-transform:none;letter-spacing:.01em;font-size:1.25rem;font-weight:600}
 .logo i{background:var(--pink)}
 nav.menu{text-transform:none;letter-spacing:.01em;font-size:.95rem}
@@ -458,7 +458,7 @@ nav.menu a:hover{color:var(--pink);border-color:var(--pink)}
 .facts div b{font-family:var(--serif);color:var(--gold2);font-weight:400}
 
 /* Kotak cek ketersediaan: kaca gelap */
-.cari{--line:rgba(244,234,217,.16);background:rgba(4,21,29,.74);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(244,234,217,.28);color:var(--sand);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.cari{--line:rgba(244,234,217,.16);background:rgba(3,17,43,.74);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(244,234,217,.28);color:var(--sand);box-shadow:0 30px 70px rgba(0,0,0,.4)}
 .cari label{color:var(--mist);letter-spacing:.08em}
 .cari input,.cari select{color:var(--sand);color-scheme:dark}
 .cari select option{color:#111}
@@ -473,16 +473,16 @@ nav.menu a:hover{color:var(--pink);border-color:var(--pink)}
 .card{background:var(--sand);border:0;border-radius:22px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.3);transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-5px);box-shadow:0 28px 54px rgba(0,0,0,.4)}
 .thumb{border-radius:14px}
-.tag{background:rgba(4,21,29,.82);border:0;color:var(--gold2);letter-spacing:.14em;font-weight:700}
+.tag{background:rgba(3,17,43,.82);border:0;color:var(--gold2);letter-spacing:.14em;font-weight:700}
 .card h3{font-family:var(--serif);font-weight:600;color:#10232d}
 .where{color:#5e6d73}
-.card .body .meta{margin-top:auto;border-top:1px solid rgba(16,35,45,.14);padding-top:12px}
+.card .body .meta{margin-top:auto;border-top:1px solid rgba(0,36,78,.14);padding-top:12px}
 .price .price-old{color:#a4361f}
 .price strong{font-family:var(--serif);font-weight:600;color:#10232d}
 .more{color:#8a4a36;border-bottom:2px solid var(--pink2)}
 
 /* Rute perjalanan */
-.route-slide,.route-slide+.route-slide{background:linear-gradient(165deg,#10404d,var(--bay));border-radius:22px;border-color:rgba(244,234,217,.16)}
+.route-slide,.route-slide+.route-slide{background:linear-gradient(165deg,#0c3468,var(--bay));border-radius:22px;border-color:rgba(244,234,217,.16)}
 .route-slide .route-stops b,.route-slide .stops b{font-family:var(--serif);font-weight:400;color:var(--pink)}
 .route-slide .eyebrow{color:var(--gold2)}
 @media (max-width:760px){
@@ -506,9 +506,9 @@ summary::after{color:var(--pink)}
 /* CTA, footer, dialog */
 .cta{background:radial-gradient(ellipse 60% 90% at 50% 100%,rgba(241,185,163,.32),transparent 70%),var(--bay)}
 .cta h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:400}
-footer.foot{background:#030f16;border-top:1px solid rgba(244,234,217,.14)}
+footer.foot{background:#031330;border-top:1px solid rgba(244,234,217,.14)}
 dialog.od{background:var(--sand)}
-dialog.od::backdrop{background:rgba(4,21,29,.74);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+dialog.od::backdrop{background:rgba(3,17,43,.74);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .od h2{font-family:var(--serif);font-weight:400}
 .panel .p-body h2{font-weight:400}
 
@@ -656,7 +656,7 @@ dialog.od[open]::backdrop{animation:kst-fade .3s ease}
   min-width: 0;
   min-height: 40px;
   padding: 9px 10px;
-  border: 1px solid rgba(16, 35, 45, .16);
+  border: 1px solid rgba(0,36,78, .16);
   border-radius: 999px;
   background: var(--bay2);
   color: var(--sand);
@@ -756,19 +756,19 @@ html[lang="zh"] .logo,html[lang="zh"] .eyebrow,html[lang="zh"] .btn{letter-spaci
    Hanya mengubah tampilan. Struktur, data, terjemahan, SEO tetap.
    ===================================================================== */
 :root{
-  --deep:#082432; --bay:#11374a; --bay2:#11374a;
-  --blue:#1a7bff; --blue2:#4aa8ff; --blue-dark:#0d5fe0;
-  --sand:#11374a; --mist:#a3c4d5; --pink:#1a7bff; --pink2:#4aa8ff;
-  --gold:#2f8cff; --gold2:#6bb8ff;
-  --navy:#082432; --navy2:#11374a; --ivory:#eef4ff; --stone:#12233d;
-  --ink:#eef4ff; --muted:#a3c4d5; --line:rgba(145,183,202,.18);
-  --sea:#1a7bff; --sea-deep:#0d5fe0;
+  --deep:#051b3b; --bay:#0a2d5c; --bay2:#0a2d5c;
+  --blue:#006ec0; --blue2:#6cc3f0; --blue-dark:#00589c;
+  --sand:#0a2d5c; --mist:#aac3e6; --pink:#006ec0; --pink2:#6cc3f0;
+  --gold:#1580d0; --gold2:#8fd0f4;
+  --navy:#051b3b; --navy2:#0a2d5c; --ivory:#eef4ff; --stone:#12233d;
+  --ink:#eef4ff; --muted:#aac3e6; --line:rgba(157,184,226,.18);
+  --sea:#006ec0; --sea-deep:#00589c;
   --serif:"Montserrat","Segoe UI",system-ui,sans-serif;
   --display:"Montserrat","Segoe UI",system-ui,sans-serif;
   --sans:"Montserrat","Segoe UI",system-ui,sans-serif;
 }
 body{background:var(--deep);color:#eef4ff;font-family:var(--sans)}
-body::before{background:radial-gradient(ellipse 80% 50% at 70% 0%,rgba(26,123,255,.28),transparent 60%),linear-gradient(rgba(8,36,50,.62),rgba(8,36,50,.86)),url("bg.webp") center/cover no-repeat}
+body::before{background:radial-gradient(ellipse 80% 50% at 70% 0%,rgba(0,110,192,.28),transparent 60%),linear-gradient(rgba(5,27,59,.62),rgba(5,27,59,.86)),url("bg.webp") center/cover no-repeat}
 h1,h2,h3,.logo{font-family:var(--display);font-style:italic;font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
 h1,h2{line-height:1.05}
 h3,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.od h2{font-family:var(--display);font-style:italic;font-weight:800;text-transform:none;letter-spacing:-.01em}
@@ -780,151 +780,151 @@ body,.ab-text p,.ab-card li p{font-weight:400;letter-spacing:0}
 
 /* Tombol: gradasi biru */
 .btn,.cari .btn,.kst-sticky,.route-tabs button[aria-selected="true"]{
-  background:linear-gradient(135deg,#2f8cff,#0d5fe0);color:#fff;border:0;
+  background:linear-gradient(135deg,#1580d0,#00589c);color:#fff;border:0;
   font-family:var(--sans);font-weight:700;letter-spacing:.06em;text-transform:none;font-size:.95rem;
-  box-shadow:0 10px 28px rgba(26,123,255,.4)}
-.btn:hover,.cari .btn:hover{background:linear-gradient(135deg,#4aa8ff,#1a7bff);transform:translateY(-2px)}
+  box-shadow:0 10px 28px rgba(0,110,192,.4)}
+.btn:hover,.cari .btn:hover{background:linear-gradient(135deg,#6cc3f0,#006ec0);transform:translateY(-2px)}
 .btn.ghost{background:transparent;border:1.5px solid var(--blue2);color:#fff;box-shadow:none}
-.btn.ghost:hover{background:rgba(26,123,255,.16)}
+.btn.ghost:hover{background:rgba(0,110,192,.16)}
 .ab-card .ck{background:var(--blue);color:#fff}
-@keyframes kst-pulse{0%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 0 rgba(26,123,255,.65)}70%,100%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 20px rgba(26,123,255,0)}}
+@keyframes kst-pulse{0%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 0 rgba(0,110,192,.65)}70%,100%{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 20px rgba(0,110,192,0)}}
 /* WhatsApp tetap hijau agar dikenali */
 a.btn[data-wa],#p-wa,#o-wa{background:#1f9266!important;color:#fff!important;box-shadow:none}
 
 /* Header & menu */
-.scrolled header.top{background:rgba(6,28,39,.88);border-bottom-color:rgba(145,183,202,.2)}
-.lang[open] ul{background:var(--bay);border-color:rgba(145,183,202,.25)}
+.scrolled header.top{background:rgba(3,19,48,.88);border-bottom-color:rgba(157,184,226,.2)}
+.lang[open] ul{background:var(--bay);border-color:rgba(157,184,226,.25)}
 .lang[open] ul a{color:#eef4ff}
 .lang[open] ul a:hover,.lang[open] ul a:focus-visible,.lang[open] ul a[aria-current]{color:#fff;background:var(--blue)}
-.mnav{background:rgba(6,28,39,.98)}
+.mnav{background:rgba(3,19,48,.98)}
 
 /* Hero */
 .hero{background-color:var(--deep)}
-.glow{background:radial-gradient(circle,rgba(26,123,255,.55),rgba(26,123,255,0) 66%)}
+.glow{background:radial-gradient(circle,rgba(0,110,192,.55),rgba(0,110,192,0) 66%)}
 .hero .lead,.hero-cta-note{color:#e8f1f8}
 
 /* Form pencarian */
-.cari{background:rgba(6,28,39,.78);border-color:rgba(145,183,202,.3);color:#eef4ff;--line:rgba(145,183,202,.2)}
+.cari{background:rgba(3,19,48,.78);border-color:rgba(157,184,226,.3);color:#eef4ff;--line:rgba(157,184,226,.2)}
 .cari label{color:var(--blue2)}
 .cari select option{color:#111}
 
 /* Kartu paket: gelap + aksen biru */
-.card{background:linear-gradient(160deg,#1f4558,#11374a);border:1px solid rgba(145,183,202,.16);color:#eef4ff;box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.card:hover{border-color:rgba(74,168,255,.55);box-shadow:0 24px 54px rgba(26,123,255,.22)}
+.card{background:linear-gradient(160deg,#123a73,#0a2d5c);border:1px solid rgba(157,184,226,.16);color:#eef4ff;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card:hover{border-color:rgba(108,195,240,.55);box-shadow:0 24px 54px rgba(0,110,192,.22)}
 .card h3{color:#fff}
-.where,.card p,.card .body p{color:#a3c4d5}
-.tag{background:rgba(26,123,255,.92);color:#fff;border:0;letter-spacing:.12em}
-.card .body .meta{border-top-color:rgba(145,183,202,.2)}
+.where,.card p,.card .body p{color:#aac3e6}
+.tag{background:rgba(0,110,192,.92);color:#fff;border:0;letter-spacing:.12em}
+.card .body .meta{border-top-color:rgba(157,184,226,.2)}
 .price strong,.price strong b{color:#fff}
-.price .price-old,.meta .price .price-old{color:#7fa3b6;text-decoration-color:#ff6b6b}
+.price .price-old,.meta .price .price-old{color:#89a6d3;text-decoration-color:#ff6b6b}
 .more{color:var(--blue2);border-bottom:2px solid var(--blue)}
 
 /* Rute */
-.rute{background:var(--bay);border-color:rgba(145,183,202,.16)}
-.route-slide,.route-slide+.route-slide{background:linear-gradient(165deg,#1f4558,var(--bay));border-color:rgba(145,183,202,.2)}
+.rute{background:var(--bay);border-color:rgba(157,184,226,.16)}
+.route-slide,.route-slide+.route-slide{background:linear-gradient(165deg,#123a73,var(--bay));border-color:rgba(157,184,226,.2)}
 .route-slide .stops b,.stops b{color:var(--blue2)}
-.route-tabs button{border-color:rgba(145,183,202,.3);color:#eef4ff;background:transparent}
-.route-tabs button:hover{background:rgba(26,123,255,.15)}
-.route-stops::after,.stops::after{background:var(--blue2);box-shadow:0 0 14px 4px rgba(26,123,255,.6)}
-.route-slides{background:linear-gradient(180deg,rgba(8,36,50,.9),rgba(8,36,50,.85))!important;border-color:rgba(145,183,202,.2)!important}
-.route-swipe-hint{background:rgba(8,36,50,.8)!important;color:#a3c4d5!important;border-color:rgba(145,183,202,.3)!important}
+.route-tabs button{border-color:rgba(157,184,226,.3);color:#eef4ff;background:transparent}
+.route-tabs button:hover{background:rgba(0,110,192,.15)}
+.route-stops::after,.stops::after{background:var(--blue2);box-shadow:0 0 14px 4px rgba(0,110,192,.6)}
+.route-slides{background:linear-gradient(180deg,rgba(5,27,59,.9),rgba(5,27,59,.85))!important;border-color:rgba(157,184,226,.2)!important}
+.route-swipe-hint{background:rgba(5,27,59,.8)!important;color:#aac3e6!important;border-color:rgba(157,184,226,.3)!important}
 .route-swipe-hint span{color:var(--blue2)!important}
 
 /* Tentang, langkah, FAQ, CTA, footer */
-.ab-card{background:rgba(8,36,50,.75);border-color:rgba(145,183,202,.28)}
-.ab-facts{border-top-color:rgba(145,183,202,.35)}
+.ab-card{background:rgba(5,27,59,.75);border-color:rgba(157,184,226,.28)}
+.ab-facts{border-top-color:rgba(157,184,226,.35)}
 .step{border-top-color:var(--blue)}
-.faq details,details{border-bottom-color:rgba(145,183,202,.22)}
-.booking-next{background:linear-gradient(160deg,#1f4558,#11374a);color:#eef4ff;border:1px solid rgba(145,183,202,.25);transform:none}
+.faq details,details{border-bottom-color:rgba(157,184,226,.22)}
+.booking-next{background:linear-gradient(160deg,#123a73,#0a2d5c);color:#eef4ff;border:1px solid rgba(157,184,226,.25);transform:none}
 .booking-next p,.booking-next ul{color:#d6e4ef}
-.cta{background:radial-gradient(ellipse 60% 90% at 50% 100%,rgba(26,123,255,.45),transparent 70%),var(--bay)}
-footer.foot{background:#061c27;border-top-color:rgba(145,183,202,.2)}
-.warn,.acc[open]>summary{background:#1f4558}
-.callout{background:#1f4558;color:#eef4ff}
+.cta{background:radial-gradient(ellipse 60% 90% at 50% 100%,rgba(0,110,192,.45),transparent 70%),var(--bay)}
+footer.foot{background:#031330;border-top-color:rgba(157,184,226,.2)}
+.warn,.acc[open]>summary{background:#123a73}
+.callout{background:#123a73;color:#eef4ff}
 .warn{border-left-color:var(--blue)}
 .lang li a:hover,.lang li a[aria-current]{background:var(--blue)}
 
 /* Dialog pemesanan */
-dialog.od{background:#11374a;color:#eef4ff}
-dialog.od::backdrop{background:rgba(6,28,39,.8)}
-.od input,.od select,.od textarea{background:#1f4558;border-color:rgba(145,183,202,.3);color:#fff}
+dialog.od{background:#0a2d5c;color:#eef4ff}
+dialog.od::backdrop{background:rgba(3,19,48,.8)}
+.od input,.od select,.od textarea{background:#123a73;border-color:rgba(157,184,226,.3);color:#fff}
 .od label,.od h2{color:#fff}
 .od h2{text-transform:none}
 :focus-visible{outline-color:var(--blue2)}
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3{font-style:normal;text-transform:none}
 
 /* ===== v3.1 Perbaikan kontras: panel detail, bar pemesanan, FAQ, dialog ===== */
-.panel{background:linear-gradient(180deg,#11374a,#0b2b3c)!important;color:#eef4ff;border:1px solid rgba(145,183,202,.22);box-shadow:0 28px 80px rgba(0,0,0,.65),0 0 0 1px rgba(26,123,255,.12)}
-.overlay{background:rgba(6,28,39,.72)}
+.panel{background:linear-gradient(180deg,#0a2d5c,#07224a)!important;color:#eef4ff;border:1px solid rgba(157,184,226,.22);box-shadow:0 28px 80px rgba(0,0,0,.65),0 0 0 1px rgba(0,110,192,.12)}
+.overlay{background:rgba(3,19,48,.72)}
 .panel .scroll{background:transparent}
 .p-body,.p-body p,.p-body li,.p-body dd,.p-body dt,.p-body span{color:#e8f1f8}
 .p-body h2,.p-body h3,.p-body h4,.p-body b,.p-body strong{color:#fff}
 .p-body h3::before{background:var(--blue)}
-.p-sub,.p-score,.p-body .desc{color:#a3c4d5!important}
+.p-sub,.p-score,.p-body .desc{color:#aac3e6!important}
 .p-score b{color:var(--blue2)}
 .p-body .eyebrow,.p-body .tag-line{color:var(--blue2)}
-.p-hero{background-color:#11374a}
-.p-hero.has-photo.fit-contain,.thumb.has-photo.fit-contain{background-color:#11374a}
-.gal figure.ct{background:#11374a}
-.gal .nav,.gal .cnt,.gal .swipe-hint,.p-close{background:rgba(6,28,39,.7);border-color:rgba(145,183,202,.5)}
+.p-hero{background-color:#0a2d5c}
+.p-hero.has-photo.fit-contain,.thumb.has-photo.fit-contain{background-color:#0a2d5c}
+.gal figure.ct{background:#0a2d5c}
+.gal .nav,.gal .cnt,.gal .swipe-hint,.p-close{background:rgba(3,19,48,.7);border-color:rgba(157,184,226,.5)}
 .gal .dots i{background:rgba(255,255,255,.45)}
 .gal .dots i.on,.gal .dots i.active,.gal .dots i[aria-current="true"]{background:var(--blue2)}
 .p-close:hover{background:var(--blue);border-color:var(--blue2)}
 
 /* Spesifikasi, tier harga, chips, jadwal */
-.spec{background:rgba(145,183,202,.2);border-color:rgba(145,183,202,.2)}
-.spec div{background:#1f4558!important}
-.spec div span,.spec div small{color:#a3c4d5}
+.spec{background:rgba(157,184,226,.2);border-color:rgba(157,184,226,.2)}
+.spec div{background:#123a73!important}
+.spec div span,.spec div small{color:#aac3e6}
 .spec div b,.tiers b{color:#fff}
-.tiers>*{background:#1f4558;border:1px solid rgba(145,183,202,.2);color:#e8f1f8}
-.chips li{background:rgba(26,123,255,.14);border-color:rgba(145,183,202,.35);color:#e8f1f8}
+.tiers>*{background:#123a73;border:1px solid rgba(157,184,226,.2);color:#e8f1f8}
+.chips li{background:rgba(0,110,192,.14);border-color:rgba(157,184,226,.35);color:#e8f1f8}
 .itin{border-left-color:var(--blue)}
 .itin li,.itin li *{color:#e8f1f8}
 .itin li b,.itin li strong,.itin time{color:var(--blue2)}
-.itin li::before{background:var(--blue)!important;border-color:var(--blue2)!important;box-shadow:0 0 0 4px rgba(26,123,255,.2)}
+.itin li::before{background:var(--blue)!important;border-color:var(--blue2)!important;box-shadow:0 0 0 4px rgba(0,110,192,.2)}
 
 /* Akordeon & FAQ */
-.acc{background:#1f4558!important;border-color:rgba(145,183,202,.22)!important}
+.acc{background:#123a73!important;border-color:rgba(157,184,226,.22)!important}
 .acc>summary,.qa>summary{color:#fff!important}
-.acc[open]>summary{background:#1f4558!important;border-bottom-color:rgba(145,183,202,.22)}
+.acc[open]>summary{background:#123a73!important;border-bottom-color:rgba(157,184,226,.22)}
 .acc>summary::after,.qa>summary::after{color:var(--blue2)}
 .accb,.accb p,.ilist li,.qa p{color:#e8f1f8!important}
-.accb p.inote{color:#a3c4d5!important}
+.accb p.inote{color:#aac3e6!important}
 .ilist li::before{background:var(--blue)}
 ol.ilist li::before{background:var(--blue);color:#fff}
 .acc.yes .ilist li::before{color:#3ddc97}
 .acc.no .ilist li::before{color:#ff7a7a}
-.qa{border-top-color:rgba(145,183,202,.2)}
-.warn{background:#1f4558!important;color:#e8f1f8;border-left-color:var(--blue)}
-.callout{background:#1f4558!important;color:#e8f1f8!important}
+.qa{border-top-color:rgba(157,184,226,.2)}
+.warn{background:#123a73!important;color:#e8f1f8;border-left-color:var(--blue)}
+.callout{background:#123a73!important;color:#e8f1f8!important}
 
 /* Bar bawah: harga + pilih tanggal + WhatsApp */
-.book{background:#0b2b3c!important;border-top:1px solid rgba(145,183,202,.25)!important;color:#eef4ff}
+.book{background:#07224a!important;border-top:1px solid rgba(157,184,226,.25)!important;color:#eef4ff}
 .book .price,.book .price *{color:#e8f1f8}
 .book .price strong,.book .price b{color:#fff}
-.book .price small,.book .price span,.book label,.book .unit,#p-from,#p-unit{color:#a3c4d5!important}
-.book .price-old,#p-old-price{color:#7fa3b6!important;text-decoration-color:#ff6b6b}
-.book input[type=date],#p-date{background:#1f4558!important;color:#fff!important;border:1px solid rgba(145,183,202,.4)!important;color-scheme:dark}
+.book .price small,.book .price span,.book label,.book .unit,#p-from,#p-unit{color:#aac3e6!important}
+.book .price-old,#p-old-price{color:#89a6d3!important;text-decoration-color:#ff6b6b}
+.book input[type=date],#p-date{background:#123a73!important;color:#fff!important;border:1px solid rgba(157,184,226,.4)!important;color-scheme:dark}
 .book .btn.ghost,#p-order{background:transparent;color:#fff!important;border:1.5px solid var(--blue2)!important}
-.book .btn.ghost:hover,#p-order:hover{background:rgba(26,123,255,.2)}
+.book .btn.ghost:hover,#p-order:hover{background:rgba(0,110,192,.2)}
 
 /* Dialog pesanan */
-dialog.od{background:linear-gradient(180deg,#11374a,#0b2b3c)!important;color:#eef4ff!important;border:1px solid rgba(145,183,202,.25)}
+dialog.od{background:linear-gradient(180deg,#0a2d5c,#07224a)!important;color:#eef4ff!important;border:1px solid rgba(157,184,226,.25)}
 .od h2,.od p,.od span,.od small{color:#eef4ff}
 .od .o-boat{color:var(--blue2)}
-.od label{color:#a3c4d5!important}
-.od input,.od textarea,.od select{background:#1f4558!important;color:#fff!important;border-color:rgba(145,183,202,.35)!important;color-scheme:dark}
-.od input::placeholder,.od textarea::placeholder{color:#7fa3b6}
+.od label{color:#aac3e6!important}
+.od input,.od textarea,.od select{background:#123a73!important;color:#fff!important;border-color:rgba(157,184,226,.35)!important;color-scheme:dark}
+.od input::placeholder,.od textarea::placeholder{color:#89a6d3}
 .od .btn.ghost{color:#fff;border-color:var(--blue2)}
 .o-err{color:#ff8a8a}
 
 /* Tombol ghost & kartu secara umum */
 .btn.ghost,.card .btn.ghost,.card .btn{color:#fff}
 .card .btn.ghost{border:1.5px solid var(--blue2);background:transparent}
-.card .btn.ghost:hover,.card .btn:hover{background:rgba(26,123,255,.2)}
-.card .btn:not(.ghost){background:linear-gradient(135deg,#2f8cff,#0d5fe0)}
-.card .btn:not(.ghost):hover{background:linear-gradient(135deg,#4aa8ff,#1a7bff)}
-.card *{border-color:rgba(145,183,202,.2)}
+.card .btn.ghost:hover,.card .btn:hover{background:rgba(0,110,192,.2)}
+.card .btn:not(.ghost){background:linear-gradient(135deg,#1580d0,#00589c)}
+.card .btn:not(.ghost):hover{background:linear-gradient(135deg,#6cc3f0,#006ec0)}
+.card *{border-color:rgba(157,184,226,.2)}
 .route-slide .sec-head h2,.route-stops h3,.rute h2,.rute h3,.rute p,.rute li{color:#eef4ff}
 .rute p,.route-stops p{color:#d6e4ef}
 .booking-next h3{color:#fff!important}
@@ -935,76 +935,76 @@ dialog.od{background:linear-gradient(180deg,#11374a,#0b2b3c)!important;color:#ee
 
 
 /* =====================================================================
-   v4 — Gaya aplikasi: latar flat #082432, kartu #11374a, elemen #1f4558,
+   v4 — Gaya aplikasi: latar flat #051b3b, kartu #0a2d5c, elemen #123a73,
    sudut membulat, Inter tebal (huruf normal, tanpa miring/kapital).
    ===================================================================== */
 :root{--serif:"Inter","Segoe UI",system-ui,sans-serif;--display:"Inter","Segoe UI",system-ui,sans-serif;--sans:"Inter","Segoe UI",system-ui,sans-serif;
-  --deep:#082432;--bay:#0b2b3c;--bay2:#11374a;--sand:#11374a;--ink:#ffffff;--muted:#91b7ca;--line:rgba(145,183,202,.18)}
-body{background:#082432!important;font-family:var(--sans)}
-body::before{background:#082432!important}
+  --deep:#051b3b;--bay:#07224a;--bay2:#0a2d5c;--sand:#0a2d5c;--ink:#ffffff;--muted:#9db8de;--line:rgba(157,184,226,.18)}
+body{background:#051b3b!important;font-family:var(--sans)}
+body::before{background:#051b3b!important}
 h1,h2,h3,h4,.logo,.card h3,.stops h3,.route-stops h3,.ab-card h3,.booking-next h3,.od h2{
   font-family:var(--display);font-style:normal!important;text-transform:none!important;font-weight:700;letter-spacing:-.01em}
 h1{font-weight:800;letter-spacing:-.025em}
 .logo{font-weight:800;letter-spacing:-.01em;text-transform:none}
-.eyebrow{color:#91b7ca;font-weight:600;letter-spacing:.08em;text-transform:none;font-size:.85rem}
+.eyebrow{color:#9db8de;font-weight:600;letter-spacing:.08em;text-transform:none;font-size:.85rem}
 .sec-head h2{font-weight:700}
-.sec-head p,.sec-head .eyebrow{color:#91b7ca}
+.sec-head p,.sec-head .eyebrow{color:#9db8de}
 
 /* Kartu & panel: datar, bulat, tanpa garis tebal */
 .card,.ab-card,.booking-next,.rute,.route-slide,.route-slide+.route-slide,.acc,.warn,.callout{
-  background:#11374a!important;border:0!important;border-radius:20px;box-shadow:none!important;color:#fff}
+  background:#0a2d5c!important;border:0!important;border-radius:20px;box-shadow:none!important;color:#fff}
 .card{padding:8px;transition:transform .2s,background .2s}
-.card:hover{transform:translateY(-3px);background:#14405a!important}
-.card .body .meta{border-top:1px solid #1f4558}
-.card h3{color:#fff}.where,.card p{color:#91b7ca}
-.tag{background:#1f4558;color:#fff;border:0;border-radius:10px;letter-spacing:.02em;text-transform:none;font-weight:600;padding:5px 10px}
+.card:hover{transform:translateY(-3px);background:#0e3469!important}
+.card .body .meta{border-top:1px solid #123a73}
+.card h3{color:#fff}.where,.card p{color:#9db8de}
+.tag{background:#123a73;color:#fff;border:0;border-radius:10px;letter-spacing:.02em;text-transform:none;font-weight:600;padding:5px 10px}
 .price strong{color:#fff;font-weight:700}
 .more{color:#fff;border-bottom:0;font-weight:600}
-.route-slides,.route-slides *{border-color:#1f4558}
-.route-slides{background:#0b2b3c!important;border:0!important;border-radius:20px}
-.route-swipe-hint{background:#1f4558!important;border:0!important;color:#91b7ca!important}
-.stops li,.route-stops li{border-bottom-color:#1f4558}
+.route-slides,.route-slides *{border-color:#123a73}
+.route-slides{background:#07224a!important;border:0!important;border-radius:20px}
+.route-swipe-hint{background:#123a73!important;border:0!important;color:#9db8de!important}
+.stops li,.route-stops li{border-bottom-color:#123a73}
 
 /* Tombol: bulat persegi ala aplikasi */
 .btn,.cari .btn,.route-tabs button,.book .btn{border-radius:14px;text-transform:none;letter-spacing:0;font-weight:600;font-size:1rem;box-shadow:none}
-.btn:not(.ghost):not([data-wa]),.cari .btn,.route-tabs button[aria-selected="true"]{background:#1a7bff!important;color:#fff!important}
-.btn:not(.ghost):not([data-wa]):hover,.cari .btn:hover{background:#3b8fff!important}
-.btn.ghost,.card .btn.ghost,.route-tabs button,.book .btn.ghost,#p-order{background:#1f4558!important;border:0!important;color:#fff!important}
-.btn.ghost:hover,.card .btn.ghost:hover,.route-tabs button:hover,#p-order:hover{background:#285a73!important}
+.btn:not(.ghost):not([data-wa]),.cari .btn,.route-tabs button[aria-selected="true"]{background:#006ec0!important;color:#fff!important}
+.btn:not(.ghost):not([data-wa]):hover,.cari .btn:hover{background:#1e86d6!important}
+.btn.ghost,.card .btn.ghost,.route-tabs button,.book .btn.ghost,#p-order{background:#123a73!important;border:0!important;color:#fff!important}
+.btn.ghost:hover,.card .btn.ghost:hover,.route-tabs button:hover,#p-order:hover{background:#1d4d8f!important}
 a.btn[data-wa],#p-wa,#o-wa{border-radius:14px!important}
-.kst-sticky{border-radius:16px;background:#1a7bff!important;text-transform:none;letter-spacing:0;font-weight:700}
+.kst-sticky{border-radius:16px;background:#006ec0!important;text-transform:none;letter-spacing:0;font-weight:700}
 
 /* Header, menu bahasa, form */
-.scrolled header.top{background:rgba(8,36,50,.92)}
-.lang summary{background:#11374a;border:0;border-radius:14px;color:#fff}
-.lang[open] ul{background:#11374a;border:0;border-radius:16px}
-.lang[open] ul a:hover,.lang[open] ul a[aria-current]{background:#1f4558;color:#fff}
-.mnav{background:#082432}.mnav a{border-bottom-color:#1f4558;text-transform:none;letter-spacing:0}
-.nav-toggle{background:#11374a;border:0;border-radius:14px}
-.cari{background:#11374a!important;border:0!important;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
-.cari label{color:#91b7ca;letter-spacing:.04em;text-transform:none}
-.cari input,.cari select{background:#1f4558;border-radius:12px;padding:10px 12px;color:#fff}
+.scrolled header.top{background:rgba(5,27,59,.92)}
+.lang summary{background:#0a2d5c;border:0;border-radius:14px;color:#fff}
+.lang[open] ul{background:#0a2d5c;border:0;border-radius:16px}
+.lang[open] ul a:hover,.lang[open] ul a[aria-current]{background:#123a73;color:#fff}
+.mnav{background:#051b3b}.mnav a{border-bottom-color:#123a73;text-transform:none;letter-spacing:0}
+.nav-toggle{background:#0a2d5c;border:0;border-radius:14px}
+.cari{background:#0a2d5c!important;border:0!important;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.cari label{color:#9db8de;letter-spacing:.04em;text-transform:none}
+.cari input,.cari select{background:#123a73;border-radius:12px;padding:10px 12px;color:#fff}
 .hero .lead{color:#e6f1f7}
 
 /* Panel detail & dialog */
-.panel{background:#082432!important;border:0;border-radius:24px}
+.panel{background:#051b3b!important;border:0;border-radius:24px}
 .p-body h3::before{display:none}
 .spec{background:transparent;border:0;gap:10px}
-.spec div{background:#11374a!important;border-radius:14px}
-.tiers>*{background:#11374a;border:0;border-radius:14px}
-.chips li{background:#1f4558;border:0;color:#fff}
+.spec div{background:#0a2d5c!important;border-radius:14px}
+.tiers>*{background:#0a2d5c;border:0;border-radius:14px}
+.chips li{background:#123a73;border:0;color:#fff}
 .acc>summary{font-weight:600}
-.acc[open]>summary{background:#1f4558!important;border-bottom:0}
-.qa{border-top-color:#1f4558}
-.book{background:#082432!important;border-top:1px solid #1f4558!important}
-.book input[type=date],#p-date{background:#1f4558!important;border:0!important;border-radius:14px}
-dialog.od{background:#11374a!important;border:0;border-radius:24px}
-.od input,.od textarea,.od select{background:#1f4558!important;border:0!important;border-radius:14px}
-.p-close,.gal .nav,.gal .cnt,.gal .swipe-hint{background:rgba(8,36,50,.75);border:0}
-.cta{background:#11374a}
-footer.foot{background:#061c27;border-top:0}
-.foot .copy{border-top-color:#1f4558}
-.faq details,details{border-bottom-color:#1f4558}
+.acc[open]>summary{background:#123a73!important;border-bottom:0}
+.qa{border-top-color:#123a73}
+.book{background:#051b3b!important;border-top:1px solid #123a73!important}
+.book input[type=date],#p-date{background:#123a73!important;border:0!important;border-radius:14px}
+dialog.od{background:#0a2d5c!important;border:0;border-radius:24px}
+.od input,.od textarea,.od select{background:#123a73!important;border:0!important;border-radius:14px}
+.p-close,.gal .nav,.gal .cnt,.gal .swipe-hint{background:rgba(5,27,59,.75);border:0}
+.cta{background:#0a2d5c}
+footer.foot{background:#031330;border-top:0}
+.foot .copy{border-top-color:#123a73}
+.faq details,details{border-bottom-color:#123a73}
 html[lang="ar"] .btn,html[lang="zh"] .btn{letter-spacing:0}
 
 
@@ -1013,7 +1013,7 @@ html[lang="ar"] .btn,html[lang="zh"] .btn{letter-spacing:0}
    (judul tebal miring kapital, teks biasa putih bersih, aksen biru)
    ===================================================================== */
 :root{--serif:"Montserrat","Segoe UI",system-ui,sans-serif;--display:"Montserrat","Segoe UI",system-ui,sans-serif;--sans:"Montserrat","Segoe UI",system-ui,sans-serif;
-  --txt:#ffffff;--txt-soft:#e3eef7;--txt-mute:#b4cddf;--txt-blue:#1e90ff}
+  --txt:#ffffff;--txt-soft:#e3eef7;--txt-mute:#bdd0ee;--txt-blue:#6cc3f0}
 html,body,button,input,select,textarea,summary,.btn{font-family:var(--sans)}
 body{color:var(--txt);font-weight:400;letter-spacing:0}
 p,li,dd,dt,span,small,label,td,.ab-text p,.ab-card li p,.sec-head p,.hero .lead,.hero-cta-note,.cari-micro,.accb,.accb p,.ilist li,.qa p,.p-body p,.p-body li,.p-body span,.rute p,.route-stops p,.stops p,.where,.card p,.booking-next p,.booking-next li,.od p{color:var(--txt-soft)}
@@ -1042,61 +1042,61 @@ nav a,nav.menu a,.mnav a,.lang a,.lang summary,.foot a,.foot,.foot .copy{font-fa
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .logo,html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3,html[lang="zh"] .logo{font-style:normal!important;text-transform:none!important}
 /* v5.1 Judul utama: kata destinasi biru, sisanya putih */
 h1{color:#fff!important}
-h1 .hl{color:#1e90ff!important}
+h1 .hl{color:#6cc3f0!important}
 
 /* v5.1 Tombol di kartu paket: terlihat jelas */
-.card-actions .quick-view{background:#1f4558!important;border:1.5px solid #1e90ff!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
-.card-actions .quick-view:hover{background:#285a73!important}
-.card-actions .full-detail{background:#1a7bff!important;border:1.5px solid #1a7bff!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
-.card-actions .full-detail:hover{background:#3b8fff!important;border-color:#3b8fff!important}
+.card-actions .quick-view{background:#123a73!important;border:1.5px solid #6cc3f0!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
+.card-actions .quick-view:hover{background:#1d4d8f!important}
+.card-actions .full-detail{background:#006ec0!important;border:1.5px solid #006ec0!important;color:#fff!important;border-radius:14px;font-family:var(--sans);font-style:normal;font-weight:600}
+.card-actions .full-detail:hover{background:#1e86d6!important;border-color:#1e86d6!important}
 
 /* =====================================================================
    v6 — Perapian layout kartu & sistem warna
-   Peran warna: #082432 halaman · #11374a kartu · #1f4558 elemen dalam ·
-   biru #1a7bff hanya untuk aksi (tombol/tautan) · putih/abu-biru untuk teks.
+   Peran warna: #051b3b halaman · #0a2d5c kartu · #123a73 elemen dalam ·
+   biru #006ec0 hanya untuk aksi (tombol/tautan) · putih/abu-biru untuk teks.
    ===================================================================== */
 
 /* Kartu paket: harga di atas, tombol di bawah — tidak lagi bertumpuk */
 .card .body .meta,.meta{
   display:grid!important;grid-template-columns:minmax(0,1fr)!important;
   align-items:start!important;gap:14px!important;
-  margin-top:auto;padding-top:16px;border-top:1px solid #1f4558}
+  margin-top:auto;padding-top:16px;border-top:1px solid #123a73}
 .meta .price{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;max-width:100%}
-.meta .price small{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#91b7ca!important}
-.meta .price .price-old{font-size:.9rem;color:#7fa3b6!important;text-decoration-color:rgba(255,107,107,.85);white-space:normal}
+.meta .price small{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#9db8de!important}
+.meta .price .price-old{font-size:.9rem;color:#89a6d3!important;text-decoration-color:rgba(255,107,107,.85);white-space:normal}
 .meta .price strong{font-size:1.5rem;line-height:1.2;overflow-wrap:anywhere;word-break:normal;max-width:100%;color:#fff!important}
 .meta .price strong.is-text,.meta .price strong:only-child{font-size:1.25rem}
-.meta .price em{font-style:normal;font-weight:500;font-size:.92rem;color:#91b7ca}
+.meta .price em{font-style:normal;font-weight:500;font-size:.92rem;color:#9db8de}
 .card-actions{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))!important;gap:10px!important;width:100%}
 .card-actions .quick-view,.card-actions .full-detail{min-height:46px;padding:10px 14px;font-size:.92rem;white-space:normal;line-height:1.25}
 .card .body{display:flex;flex-direction:column}
 .card .body p,.card .body .where{overflow-wrap:anywhere}
 
 /* Gambar kolase berlatar putih: samakan dengan kartu */
-.thumb.has-photo.fit-contain,.p-hero.has-photo.fit-contain{background-color:#0b2b3c!important}
+.thumb.has-photo.fit-contain,.p-hero.has-photo.fit-contain{background-color:#07224a!important}
 
 /* Tombol chat melayang: bersih, tanpa halo kotak */
 .kst-sticky{animation:none!important;box-shadow:0 10px 26px rgba(0,0,0,.4)!important}
 .kst-sticky::after{display:none}
 
 /* Kontras & konsistensi teks */
-.price .price-old{color:#7fa3b6}
-.where{color:#91b7ca!important}
-.tag{background:rgba(8,36,50,.82);backdrop-filter:blur(6px);color:#fff}
-header.top{background:rgba(8,36,50,.9);border-bottom:1px solid #1f4558}
-.nav-toggle,.lang summary{background:#11374a;border:0}
+.price .price-old{color:#89a6d3}
+.where{color:#9db8de!important}
+.tag{background:rgba(5,27,59,.82);backdrop-filter:blur(6px);color:#fff}
+header.top{background:rgba(5,27,59,.9);border-bottom:1px solid #123a73}
+.nav-toggle,.lang summary{background:#0a2d5c;border:0}
 
 /* v6.1 Judul utama: kata umum biru, nama destinasi putih */
-h1{color:#1e90ff!important}
+h1{color:#6cc3f0!important}
 h1 .hl{color:#fff!important}
 
 /* v6.1 Jadwal perkiraan (itinerary) di panel detail: waktu di atas, keterangan di bawah */
-.itin{margin:0 0 0 6px;padding:0;border-left:2px solid #1a7bff}
+.itin{margin:0 0 0 6px;padding:0;border-left:2px solid #006ec0}
 .itin li{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:auto!important;max-width:100%;
   row-gap:4px;padding:0 0 20px 22px!important;position:relative}
 .itin li:last-child{padding-bottom:4px!important}
-.itin li::before{left:-7px!important;top:5px!important;width:12px!important;height:12px!important;background:#1a7bff!important;border-radius:3px;box-shadow:0 0 0 4px #082432}
-.itin b{display:block;white-space:normal!important;font-family:var(--sans);font-style:normal!important;font-weight:700;font-size:.9rem;line-height:1.35;letter-spacing:.01em;color:#4aa8ff!important}
+.itin li::before{left:-7px!important;top:5px!important;width:12px!important;height:12px!important;background:#006ec0!important;border-radius:3px;box-shadow:0 0 0 4px #051b3b}
+.itin b{display:block;white-space:normal!important;font-family:var(--sans);font-style:normal!important;font-weight:700;font-size:.9rem;line-height:1.35;letter-spacing:.01em;color:#6cc3f0!important}
 .itin span{display:block;font-size:.95rem;line-height:1.6;color:#e3eef7!important;overflow-wrap:break-word;min-width:0}
 @media (min-width:760px){
   .itin li{grid-template-columns:13rem minmax(0,1fr)!important;column-gap:20px;row-gap:0}
@@ -1105,30 +1105,30 @@ h1 .hl{color:#fff!important}
 
 /* v6.1 Ikon "i" di kotak catatan: tidak ikut diterjemahkan otomatis browser */
 .callout{align-items:flex-start;gap:12px}
-.callout b{font-size:0!important;position:relative;flex:none;width:22px;height:22px;border-radius:50%;background:#1a7bff!important;color:#fff;margin-top:2px;display:block!important;overflow:hidden}
+.callout b{font-size:0!important;position:relative;flex:none;width:22px;height:22px;border-radius:50%;background:#006ec0!important;color:#fff;margin-top:2px;display:block!important;overflow:hidden}
 .callout b::before{content:"i";position:absolute;inset:0;display:grid;place-items:center;font:italic 700 .8rem/1 var(--sans);color:#fff}
 .callout span{flex:1;min-width:0;color:#e3eef7}
 
 /* v7 Ringkasan paket: label berupa lencana biru, nilai mudah dibaca */
 .spec{display:grid;grid-template-columns:1fr 1fr;gap:12px!important;background:transparent!important;border:0!important;border-radius:0;overflow:visible}
-.spec div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;background:#11374a!important;border-radius:16px;padding:14px 16px!important;min-width:0}
-.spec small{display:inline-block!important;background:#2196f3;color:#fff!important;font-family:var(--sans);font-style:normal;font-weight:700;font-size:.78rem!important;line-height:1;letter-spacing:.03em!important;text-transform:uppercase;padding:7px 12px;border-radius:10px;max-width:100%}
+.spec div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;background:#0a2d5c!important;border-radius:16px;padding:14px 16px!important;min-width:0}
+.spec small{display:inline-block!important;background:#006ec0;color:#fff!important;font-family:var(--sans);font-style:normal;font-weight:700;font-size:.78rem!important;line-height:1;letter-spacing:.03em!important;text-transform:uppercase;padding:7px 12px;border-radius:10px;max-width:100%}
 .spec b{display:block;font-family:var(--sans)!important;font-style:normal!important;font-weight:600!important;font-size:.95rem!important;line-height:1.55;color:#fff!important;overflow-wrap:anywhere}
 @media(max-width:420px){.spec{grid-template-columns:1fr}}
 
 /* =====================================================================
    v8 — Animasi tekan + hover kartu + skeleton shimmer
    3 warna kolaborasi:
-     --c-deep  #082432  → kedalaman laut / latar
-     --c-blue  #1A7BFF  → aksi (tombol, fokus, energi)
-     --c-gold  #D4A84B  → aksen premium / sorotan
+     --c-deep  #051b3b  → kedalaman laut / latar
+     --c-blue  #006ec0  → aksi (tombol, fokus, energi)
+     --c-gold  #feb302  → aksen premium / sorotan
    ===================================================================== */
 :root{
-  --c-deep:#082432;
-  --c-blue:#1A7BFF;
-  --c-blue-2:#3B8FFF;
-  --c-gold:#D4A84B;
-  --c-gold-2:#E8C97A;
+  --c-deep:#051b3b;
+  --c-blue:#006ec0;
+  --c-blue-2:#1e86d6;
+  --c-gold:#feb302;
+  --c-gold-2:#ffcf4d;
   --ease-out:cubic-bezier(.2,.8,.2,1);
   --ease-spring:cubic-bezier(.34,1.45,.64,1);
 }
@@ -1162,7 +1162,7 @@ h1 .hl{color:#fff!important}
 #o-wa:hover,
 #p-order:hover{
   transform:translateY(-3px);
-  box-shadow:0 10px 24px rgba(26,123,255,.28);
+  box-shadow:0 10px 24px rgba(0,110,192,.28);
 }
 .btn:active,
 .card-actions .quick-view:active,
@@ -1175,7 +1175,7 @@ h1 .hl{color:#fff!important}
 .route-tabs button:active,
 .nav-toggle:active{
   transform:scale(.94) translateY(1px) !important;
-  box-shadow:0 2px 8px rgba(8,36,50,.35) !important;
+  box-shadow:0 2px 8px rgba(5,27,59,.35) !important;
   transition-duration:.08s !important;
 }
 
@@ -1223,12 +1223,12 @@ h1 .hl{color:#fff!important}
   border-color:var(--c-blue-2) !important;
 }
 .card-actions .quick-view{
-  background:#11374a !important;
+  background:#0a2d5c !important;
   border:1.5px solid var(--c-blue) !important;
   color:#fff !important;
 }
 .card-actions .quick-view:hover{
-  background:#1a4a63 !important;
+  background:#164179 !important;
   border-color:var(--c-blue-2) !important;
 }
 a.btn[data-wa],#p-wa,#o-wa{
@@ -1263,16 +1263,16 @@ h1 .hl{color:var(--c-gold-2) !important}
   transform:translateY(-8px) scale(1.012);
   box-shadow:
     0 22px 48px rgba(0,0,0,.38),
-    0 0 0 1px rgba(26,123,255,.28),
-    0 0 28px rgba(26,123,255,.12) !important;
-  border-color:rgba(26,123,255,.35);
+    0 0 0 1px rgba(0,110,192,.28),
+    0 0 28px rgba(0,110,192,.12) !important;
+  border-color:rgba(0,110,192,.35);
 }
 .card:active,
 .card.is-press{
   transform:translateY(-2px) scale(.985) !important;
   box-shadow:
     0 8px 20px rgba(0,0,0,.32),
-    0 0 0 2px rgba(26,123,255,.45) !important;
+    0 0 0 2px rgba(0,110,192,.45) !important;
   transition-duration:.1s !important;
 }
 .card .thumb{
@@ -1299,11 +1299,11 @@ h1 .hl{color:var(--c-gold-2) !important}
 .skel-block{
   background:linear-gradient(
     105deg,
-    #0f3040 0%,
-    #0f3040 38%,
-    #1a4a63 50%,
-    #0f3040 62%,
-    #0f3040 100%
+    #082651 0%,
+    #082651 38%,
+    #164179 50%,
+    #082651 62%,
+    #082651 100%
   ) !important;
   background-size:200% 100% !important;
   animation:kst-shimmer 1.35s ease-in-out infinite !important;
@@ -1345,7 +1345,7 @@ h1 .hl{color:var(--c-gold-2) !important}
 /* Thumb image loading shimmer */
 .thumb.img-loading{
   position:relative;
-  background:#0f3040;
+  background:#082651;
 }
 .thumb.img-loading::after{
   content:"";
@@ -1355,7 +1355,7 @@ h1 .hl{color:var(--c-gold-2) !important}
     105deg,
     transparent 0%,
     transparent 40%,
-    rgba(26,123,255,.18) 50%,
+    rgba(0,110,192,.18) 50%,
     transparent 60%,
     transparent 100%
   );
@@ -1378,3 +1378,58 @@ h1 .hl{color:var(--c-gold-2) !important}
   .skel,.skel-line,.skel-block,.card.skel .thumb,
   .thumb.img-loading::after{animation:none !important}
 }
+
+/* ============================================================
+   Tema merek Komodo Season Trip — warna diambil dari logo
+   navy #00244e · oranye #fb7000 · amber #feb302 · samudra #006ec0
+   ============================================================ */
+:root{
+  --brand-navy:#00244e; --brand-navy-2:#0a2d5c;
+  --brand-orange:#fb7000; --brand-orange-hi:#ff8a26;
+  --brand-amber:#feb302; --brand-ocean:#006ec0; --brand-sky:#6cc3f0; --brand-sand:#f4e3b6;
+  --c-blue:#fb7000; --c-blue-2:#ff8a26;   /* tombol utama, titik & jam itinerary */
+  --c-gold:#feb302; --c-gold-2:#ffc933;
+  --txt-blue:#6cc3f0;
+}
+body::before{background:
+  radial-gradient(ellipse 70% 45% at 88% 0%,rgba(0,110,192,.38),transparent 62%),
+  radial-gradient(ellipse 55% 38% at 8% 100%,rgba(251,112,0,.10),transparent 62%),
+  #051b3b!important}
+
+/* Header terang agar logo (huruf navy) terbaca */
+header.top,.scrolled header.top{
+  background:#fff!important;border-bottom:0!important;
+  -webkit-backdrop-filter:none;backdrop-filter:none;
+  box-shadow:0 8px 26px rgba(0,36,78,.22)}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;
+  background:linear-gradient(90deg,var(--brand-orange),var(--brand-amber) 46%,var(--brand-ocean))}
+.top .wrap{padding-block:8px}
+.logo{display:inline-flex;align-items:center;flex-shrink:0;text-transform:none;letter-spacing:0}
+.logo img{display:block;height:76px;width:auto;max-width:none}
+nav.menu a{color:var(--brand-navy)!important;text-shadow:none;font-weight:600}
+nav.menu a:hover{color:var(--brand-orange)!important;border-color:var(--brand-orange)!important}
+@media (max-width:640px){.logo img{height:56px}.top .wrap{padding-block:6px}}
+
+/* Tombol utama: oranye logo, teks navy (kontras 5,5:1) */
+.btn:not(.ghost):not([data-wa]),.cari .btn,.card-actions .full-detail,.card .btn:not(.ghost),
+.kst-sticky,.route-tabs button[aria-selected="true"],.book .btn:not(.ghost):not([data-wa]){
+  background:var(--brand-orange)!important;border-color:var(--brand-orange)!important;
+  color:var(--brand-navy)!important;box-shadow:0 10px 26px rgba(251,112,0,.32)!important}
+.btn:not(.ghost):not([data-wa]):hover,.cari .btn:hover,.card-actions .full-detail:hover,
+.card .btn:not(.ghost):hover,.kst-sticky:hover,.book .btn:not(.ghost):not([data-wa]):hover{
+  background:var(--brand-orange-hi)!important;border-color:var(--brand-orange-hi)!important}
+.card-actions .quick-view{border-color:var(--brand-sky)!important}
+.kst-sticky{color:var(--brand-navy)!important}
+
+/* Judul hero: putih + amber matahari */
+h1{color:#fff!important}
+h1 .hl,.hero h1 span,.hero h1 em{color:var(--brand-amber)!important}
+.eyebrow,.hero .eyebrow{color:var(--brand-amber)!important}
+.facts div b{color:var(--brand-amber)}
+:focus-visible{outline-color:var(--brand-amber)!important}
+
+/* Footer dengan logo pada plat putih */
+footer.foot{background:#031330!important;border-top:3px solid transparent;
+  border-image:linear-gradient(90deg,var(--brand-orange),var(--brand-amber) 46%,var(--brand-ocean)) 1}
+footer.foot .logo{background:#fff;border-radius:20px;padding:8px 14px;box-shadow:0 12px 32px rgba(0,0,0,.3)}
+footer.foot .logo img{height:104px}
