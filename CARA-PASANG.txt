@@ -1,65 +1,31 @@
-============================================================
-  KOREKSI VISUAL — Komodo Season Trip (siap rilis)
-============================================================
+CARA PASANG – Bubble teks di tombol pesan
+==========================================
 
-Isi paket:
-  • release-polish.css   → CSS final (font, warna, CTA, mobile)
-  • pasang-koreksi.sh    → skrip otomatis (disarankan)
-  • CARA-PASANG.txt      → file ini
+1. Ganti file berikut di root repository GitHub Anda:
+   - premium.js   (sudah diubah)
+   - premium.css  (sudah ditambah style bubble)
 
-------------------------------------------------------------
-CARA CEPAT (disarankan)
-------------------------------------------------------------
-1. Clone / download repo GitHub Anda (Web-trip2).
-2. Ekstrak ZIP ini.
-3. Salin file release-polish.css dan pasang-koreksi.sh
-   ke root repo (satu folder dengan index.html).
-4. Buka terminal di root repo, jalankan:
+2. Commit & push ke branch main (atau branch yang dipakai GitHub Pages).
 
-     bash pasang-koreksi.sh
+3. Tunggu 1–2 menit sampai GitHub Pages update, lalu hard-refresh browser (Ctrl+Shift+R).
 
-5. Commit & push:
+Hasil:
+- Tombol floating muncul seperti biasa
+- Bubble putih muncul di sebelahnya dengan teks sesuai bahasa situs
+  (ID, EN, ZH, MS, RU, ES, PT, IT, DE, FR, AR)
+- Animasi muncul lembut + muncul lagi secara berkala
 
-     git add release-polish.css premium.css *.html
-     git commit -m "Visual polish v2: font, warna, mobile"
-     git push
+Teks yang dipakai:
+  id  → Kami di sini, hubungi kami!
+  en  → We are here, contact us!
+  zh  → 我们在这里，联系我们！
+  ms  → Kami di sini, hubungi kami!
+  ru  → Мы здесь, свяжитесь с нами!
+  es  → ¡Estamos aquí, contáctanos!
+  pt  → Estamos aqui, contacte-nos!
+  it  → Siamo qui, contattaci!
+  de  → Wir sind hier, kontaktieren Sie uns!
+  fr  → Nous sommes là, contactez-nous !
+  ar  → نحن هنا، تواصل معنا!
 
-6. Tunggu GitHub Pages build, lalu hard-refresh situs
-   (Ctrl+Shift+R / Cmd+Shift+R).
-
-------------------------------------------------------------
-CARA MANUAL
-------------------------------------------------------------
-1. Ganti file release-polish.css di root repo dengan
-   file dari ZIP ini.
-2. Di SEMUA file .html, ubah:
-
-     release-polish.css?v=1
-   menjadi
-     release-polish.css?v=2
-
-   (supaya cache browser tidak memuat CSS lama)
-3. (Opsional) Di premium.css, hapus baris yang mengandung:
-     family=Montserrat
-4. Commit, push, hard-refresh.
-
-------------------------------------------------------------
-APA YANG DIPERBAIKI
-------------------------------------------------------------
-• Satu palet warna konsisten (laut malam + coral + pasir)
-• Font: Cormorant Garamond (judul) + Jost (teks/UI)
-• Hapus konflik pink vs coral antar layer CSS
-• Select paket di mobile tidak terpotong aneh
-• Hierarki tombol jelas:
-    - Primary (Cek ketersediaan, sticky): coral
-    - Secondary (Lihat detail): teal gelap
-    - WhatsApp: hijau
-• Kontras teks & focus state lebih aman
-• Tidak mengubah harga, WhatsApp, konten, atau JS
-
-------------------------------------------------------------
-CATATAN
-------------------------------------------------------------
-Struktur HTML, kapal.json, terjemahan 11 bahasa, dan
-logika booking TIDAK diubah. Hanya lapisan visual.
-============================================================
+Kalau ingin mengubah teks, edit objek bubbleTexts di dalam premium.js.

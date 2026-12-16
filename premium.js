@@ -166,18 +166,59 @@
     od.close();
   }, true);
 
-  /* Tombol pesan yang selalu tampil */
+  /* Tombol pesan yang selalu tampil + bubble teks */
   const p = $('p-order');
   const text = ((p && p.textContent) || '').trim() || 'Pesan';
+
+  /* Teks bubble per bahasa */
+  const bubbleTexts = {
+    id: 'Kami di sini,\nhubungi kami!',
+    en: 'We are here,\ncontact us!',
+    zh: '我们在这里，\n联系我们！',
+    ms: 'Kami di sini,\nhubungi kami!',
+    ru: 'Мы здесь,\nсвяжитесь с нами!',
+    es: '¡Estamos aquí,\ncontáctanos!',
+    pt: 'Estamos aqui,\ncontacte-nos!',
+    it: 'Siamo qui,\ncontattaci!',
+    de: 'Wir sind hier,\nkontaktieren Sie uns!',
+    fr: 'Nous sommes là,\ncontactez-nous !',
+    ar: 'نحن هنا،\nتواصل معنا!'
+  };
+  const bubbleText = bubbleTexts[LANG] || bubbleTexts.en;
+
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'kst-sticky';
-  btn.innerHTML = '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/></svg>';
+  btn.innerHTML = `
+    <span class="kst-bubble" aria-hidden="true">${bubbleText.replace(/\n/g, '<br>')}</span>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+      <path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/>
+    </svg>
+  `;
   btn.setAttribute('aria-label', text);
   btn.title = text;
   btn.addEventListener('click', () => startOrder(0, {}));
   document.body.append(btn);
-  setTimeout(() => btn.classList.add('on'), 700);
+
+  // Munculkan tombol + bubble dengan delay
+  setTimeout(() => {
+    btn.classList.add('on');
+    // Bubble muncul sedikit setelah tombol
+    setTimeout(() => btn.classList.add('show-bubble'), 400);
+  }, 700);
+
+  // Sembunyikan bubble setelah beberapa detik, lalu munculkan lagi secara berkala
+  setTimeout(() => {
+    btn.classList.remove('show-bubble');
+  }, 9000);
+
+  setInterval(() => {
+    if (!document.body.classList.contains('lock') && !document.querySelector('.mnav.on')) {
+      btn.classList.add('show-bubble');
+      setTimeout(() => btn.classList.remove('show-bubble'), 7000);
+    }
+  }, 28000);
 })();
 
 /* kst-reveal: elemen muncul halus saat digulir (hilang otomatis bila gerak dikurangi) */
