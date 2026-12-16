@@ -1,26 +1,35 @@
-# Koreksi — Tema ala WishTravelers + Footer
+# Koreksi Profesional + Footer Kontak
 Komodo Season Trip · 16 Desember 2026
 
-## Arah visual baru (terinspirasi wishtravelers.com)
-- Latar soft cream (#f8f9f5)
-- Teks deep navy (#243457)
-- Tombol utama emas/kuning hangat (#e8c44a) — bukan coral
-- Header putih bersih, navigasi navy
-- Font DM Sans + Fraunces (editorial)
-- Kartu putih, bayangan lembut, chip/tag membulat
-- Section rute terang + tab pill navy saat aktif
-- CTA band navy + aksen emas
-- Footer navy gelap + alamat, email, peta
+## Perbaikan di paket ini
 
-## Tetap dipertahankan
-- Harga resmi: One Day 1.200.000 · Half Day 600.000 · City Tour 700.000
-- Alamat: Jalan Alo Tanis, Labuan Bajo, NTT
+### 1. Teks terbaca (kontras)
+- Tombol "Batal" di form pesanan sekarang terlihat (sebelumnya outline kosong).
+- Tab rute (Rute sehari / Half Day / Private) teks gelap di latar terang.
+- Timeline rute, FAQ, kartu info, panel detail: teks ink gelap, bukan putih di putih.
+- Section rute memakai latar cream + kartu putih agar konsisten dengan screenshot mobile.
+
+### 2. Footer: alamat, email, peta
+- Alamat: Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Timur, Indonesia
+  (tautan ke Google Maps)
 - Email: komodoseasontriplabuanbajo@gmail.com
-- WhatsApp hijau resmi
-- Form pesanan + tab rute terbaca
+- Peta: tautan "Buka di Google Maps" + peta embed di footer
+- kontak.json diisi agar skrip applyContact juga mengenal data yang sama
 
-## File
-premium.css (?v=24), kapal.json, kontak.json, 11 beranda HTML
+### 3. Harga (tetap)
+- One Day Rp 1.200.000 · Half Day Rp 600.000 · City Tour Rp 700.000
 
-## Pasang
-Timpa file ke root repo → commit → push main → Ctrl+F5 setelah deploy.
+### 4. Tema coral / navy / cream (tetap)
+- premium.css?v=23
+
+## File yang ditimpa
+- premium.css
+- kapal.json
+- kontak.json
+- index.html + 10 halaman bahasa
+
+## Cara pasang
+1. Cadangkan repo.
+2. Ekstrak ZIP ke root Web-trip2 (timpa).
+3. Commit & push main.
+4. Hard-refresh (Ctrl+F5) setelah GitHub Pages selesai.
