@@ -2541,3 +2541,309 @@ a[href*="wa.me"].float,
   background: rgba(242, 92, 69, 0.22);
   color: var(--kst-ink);
 }
+
+
+/* =========================================================
+   KST CONTRAST + FOOTER CONTACT FIX
+   Teks terbaca di semua section · Footer alamat/email/peta
+   ========================================================= */
+
+/* --- Tombol ghost (Batal) harus terlihat --- */
+.btn.ghost,
+button.btn.ghost,
+#o-cancel,
+#o-close {
+  background: transparent !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+  border: 1.5px solid var(--kst-line, #e8dfd2) !important;
+  box-shadow: none !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.btn.ghost:hover,
+#o-cancel:hover,
+#o-close:hover {
+  background: var(--kst-cream-2, #f3ebe0) !important;
+  border-color: var(--kst-muted, #6b7f86) !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+
+/* Dialog actions row */
+.o-act {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 8px;
+}
+.o-act .btn {
+  min-height: 48px !important;
+  padding: 12px 22px !important;
+  flex: 1 1 auto;
+}
+.o-act .btn.ghost {
+  flex: 0 0 auto;
+  min-width: 96px;
+}
+
+/* Dialog labels & title always dark on white */
+dialog.od,
+dialog.od h2,
+dialog.od label,
+dialog.od .o-boat,
+dialog.od p {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+dialog.od label {
+  color: var(--kst-muted, #6b7f86) !important;
+  -webkit-text-fill-color: var(--kst-muted, #6b7f86) !important;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Primary dialog button */
+#o-send,
+dialog.od .btn:not(.ghost):not([data-wa]) {
+  background: var(--kst-coral-grad, linear-gradient(135deg, #ff7a55, #f25c45)) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  border: 0 !important;
+}
+
+/* --- Rute: tab terlihat di latar terang maupun gelap --- */
+.route-tabs {
+  gap: 8px !important;
+}
+.route-tabs button {
+  background: #fff !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+  border: 1.5px solid var(--kst-line, #e8dfd2) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+  opacity: 1 !important;
+  font-weight: 600 !important;
+}
+.route-tabs button:hover {
+  background: var(--kst-cream-2, #f3ebe0) !important;
+  border-color: var(--kst-coral, #f25c45) !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.route-tabs button[aria-selected="true"] {
+  background: var(--kst-ink, #0c2f3a) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  border-color: var(--kst-ink, #0c2f3a) !important;
+}
+
+/* Jika section rute gelap, tab menyesuaikan */
+.rute {
+  background: var(--kst-cream, #faf6f0) !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.rute .sec-head h2,
+.rute .sec-head p,
+.rute .route-slide .sec-head h2 {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.rute .sec-head .eyebrow {
+  color: var(--kst-coral, #f25c45) !important;
+}
+.rute .route-slide,
+.rute .route-slide-grid {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+/* Timeline di latar terang */
+.route-stops h3,
+.stops h3 {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.route-stops p,
+.stops p {
+  color: var(--kst-ink-soft, #4a6068) !important;
+  -webkit-text-fill-color: var(--kst-ink-soft, #4a6068) !important;
+}
+.route-stops li::before,
+.stops li::before {
+  background: #fff !important;
+  border: 2px solid var(--kst-coral, #f25c45) !important;
+}
+.route-stops::before,
+.stops::before {
+  background: repeating-linear-gradient(
+    180deg,
+    var(--kst-coral, #f25c45) 0 6px,
+    transparent 6px 12px
+  ) !important;
+}
+
+/* Kartu isi rute */
+.route-slide {
+  background: #fff !important;
+  border-radius: 20px !important;
+  border: 1px solid var(--kst-line, #e8dfd2) !important;
+  box-shadow: 0 8px 24px rgba(6, 24, 32, 0.06) !important;
+  padding: 22px !important;
+}
+
+/* --- Section konten umum: teks gelap di latar terang --- */
+section:not(.hero):not(.cta) h2,
+section:not(.hero):not(.cta) h3,
+.about h2,
+.ab-text h2,
+.paket h2,
+.cara h2,
+.faq h2 {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+section:not(.hero):not(.cta) p,
+.about p,
+.ab-text p,
+.step p,
+.faq p,
+.note,
+.inote {
+  color: var(--kst-ink-soft, #4a6068) !important;
+  -webkit-text-fill-color: var(--kst-ink-soft, #4a6068) !important;
+  opacity: 1 !important;
+}
+
+/* Step cards */
+.step,
+.steps .step {
+  background: #fff !important;
+  border: 1px solid var(--kst-line, #e8dfd2) !important;
+  border-radius: 18px !important;
+}
+.step h3,
+.step strong {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+
+/* Safety / info cards */
+.ab-card,
+.about-card,
+.info-card {
+  background: #fff !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.ab-card h3,
+.ab-card strong {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.ab-card p {
+  color: var(--kst-ink-soft, #4a6068) !important;
+}
+
+/* FAQ di latar terang */
+.faq details,
+.faq summary {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.faq details p {
+  color: var(--kst-ink-soft, #4a6068) !important;
+}
+
+/* --- Footer kontak (dari kontak.json) --- */
+footer.foot {
+  background: #040e14 !important;
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+footer.foot .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 40px;
+  align-items: flex-start;
+}
+footer.foot p {
+  color: rgba(255, 255, 255, 0.72) !important;
+  line-height: 1.55;
+  margin: 0 0 6px;
+}
+footer.foot a {
+  color: #fff !important;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  transition: border-color 0.2s, color 0.2s;
+}
+footer.foot a:hover {
+  color: #ff8a6a !important;
+  border-bottom-color: #ff8a6a;
+}
+footer.foot #contact-info {
+  display: grid;
+  gap: 14px;
+  min-width: min(280px, 100%);
+}
+footer.foot #contact-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+footer.foot #contact-info p br + a,
+footer.foot #contact-info a {
+  display: inline;
+  font-weight: 600;
+  color: #fff !important;
+}
+footer.foot .copy {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Peta embed opsional di footer jika ada iframe */
+footer.foot .map-embed {
+  width: min(100%, 360px);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  aspect-ratio: 16 / 10;
+}
+footer.foot .map-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: grayscale(0.15) contrast(1.05);
+}
+
+/* CTA band: teks putih jelas */
+.cta h2,
+.cta p,
+.cta .wrap {
+  color: #fff !important;
+}
+.cta p {
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+/* Panel detail paket (sidebar) */
+.panel,
+.panel .p-body,
+.panel h2,
+.panel h3 {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.panel p,
+.panel li,
+.panel .note {
+  color: var(--kst-ink-soft, #4a6068) !important;
+}
+
+/* Mobile: footer stack */
+@media (max-width: 720px) {
+  footer.foot .row {
+    flex-direction: column;
+    gap: 22px;
+  }
+  footer.foot #contact-info {
+    min-width: 100%;
+  }
+  .o-act {
+    flex-direction: column-reverse;
+  }
+  .o-act .btn {
+    width: 100%;
+  }
+}

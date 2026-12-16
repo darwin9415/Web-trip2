@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org https://*.googleapis.com https://*.gstatic.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https://maps.google.com https://www.google.com https://www.google.com/maps; form-action 'self'; base-uri 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Komodo-Touren ab Labuan Bajo | Komodo Season Trip</title>
@@ -525,7 +525,7 @@ body.nav-open{overflow:hidden}
 .booking-next{padding:20px 18px}
 .booking-next ul{padding-inline-start:1.1rem}
 </style>
-<link rel="stylesheet" href="premium.css?v=22">
+<link rel="stylesheet" href="premium.css?v=23">
 <meta name="twitter:title" content="Komodo-Touren ab Labuan Bajo | Komodo Season Trip">
 <meta name="twitter:description" content="Komodo-Touren ab Labuan Bajo: Tagestour mit Speedboot, Sonnenuntergang in Kalong, privater Charter und Rangko-Höhle. Infos per WhatsApp.">
 <meta name="twitter:image" content="https://darwin9415.github.io/Web-trip2/og-komodo.jpg">
@@ -655,8 +655,16 @@ body.nav-open{overflow:hidden}
 <footer class="foot">
   <div class="wrap">
     <div class="row">
-      <div><a class="logo" href="#"><img class="brand-logo" src="logo-komodo-season-trip.png" width="720" height="480" alt="Komodo Season Trip"></a><p style="margin-top:10px">Touren im Komodo-Nationalpark<br>ab Labuan Bajo, Flores.</p></div>
+      <div><a class="logo" href="#"><img class="brand-logo" src="logo-komodo-season-trip.png" width="720" height="480" alt="Komodo Season Trip"></a><p style="margin-top:10px">Reisen in den Komodo-Nationalpark<br>ab Labuan Bajo, Flores.</p></div>
       <div><p>WhatsApp<br><a data-wa id="wa-text" href="https://wa.me/6285337591753" target="_blank" rel="noopener">0853-3759-1753</a></p></div>
+      <div id="contact-info">
+        <p>Adresse<br><a href="https://www.google.com/maps/search/?api=1&query=Jalan+Alo+Tanis,+Labuan+Bajo,+Nusa+Tenggara+Timur,+Indonesia" target="_blank" rel="noopener">Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Timur, Indonesia</a></p>
+        <p>E-Mail<br><a href="mailto:komodoseasontriplabuanbajo@gmail.com">komodoseasontriplabuanbajo@gmail.com</a></p>
+        <p>Karte<br><a href="https://www.google.com/maps/search/?api=1&query=Jalan+Alo+Tanis,+Labuan+Bajo,+Nusa+Tenggara+Timur,+Indonesia" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
+      </div>
+      <div class="map-embed" aria-label="Karte">
+        <iframe title="Karte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Jalan+Alo+Tanis,+Labuan+Bajo,+Nusa+Tenggara+Timur,+Indonesia&output=embed" allowfullscreen></iframe>
+      </div>
     </div>
     <div class="copy">© 2026 Komodo Season Trip. Alle Rechte vorbehalten.</div>
   </div>

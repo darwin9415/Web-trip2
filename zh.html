@@ -2,7 +2,7 @@
 <html lang="zh">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org https://*.googleapis.com https://*.gstatic.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src https://maps.google.com https://www.google.com https://www.google.com/maps; form-action 'self'; base-uri 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>拉布安巴霍出发科莫多岛旅游｜Komodo Season Trip</title>
@@ -525,7 +525,7 @@ body.nav-open{overflow:hidden}
 .booking-next{padding:20px 18px}
 .booking-next ul{padding-inline-start:1.1rem}
 </style>
-<link rel="stylesheet" href="premium.css?v=22">
+<link rel="stylesheet" href="premium.css?v=23">
 <meta name="twitter:title" content="拉布安巴霍出发科莫多岛旅游｜Komodo Season Trip">
 <meta name="twitter:description" content="科莫多国家公园旅游，拉布安巴焦出发：豪华快艇一日游、卡龙岛日落半日游、私人包船及朗科洞穴城市游。小团出行，可通过 WhatsApp 预订。">
 <meta name="twitter:image" content="https://darwin9415.github.io/Web-trip2/og-komodo.jpg">
@@ -655,8 +655,16 @@ body.nav-open{overflow:hidden}
 <footer class="foot">
   <div class="wrap">
     <div class="row">
-      <div><a class="logo" href="#"><img class="brand-logo" src="logo-komodo-season-trip.png" width="720" height="480" alt="Komodo Season Trip"></a><p style="margin-top:10px">从弗洛勒斯岛拉布安巴霍出发<br>前往科莫多国家公园的旅行。</p></div>
+      <div><a class="logo" href="#"><img class="brand-logo" src="logo-komodo-season-trip.png" width="720" height="480" alt="Komodo Season Trip"></a><p style="margin-top:10px">科莫多国家公园之旅<br>出发地：拉布安巴乔，弗洛勒斯。</p></div>
       <div><p>WhatsApp<br><a data-wa id="wa-text" href="https://wa.me/6285337591753" target="_blank" rel="noopener">0853-3759-1753</a></p></div>
+      <div id="contact-info">
+        <p>地址<br><a href="https://www.google.com/maps/search/?api=1&query=Jalan+Alo+Tanis,+Labuan+Bajo,+Nusa+Tenggara+Timur,+Indonesia" target="_blank" rel="noopener">Jalan Alo Tanis, Labuan Bajo, Nusa Tenggara Timur, Indonesia</a></p>
+        <p>电子邮件<br><a href="mailto:komodoseasontriplabuanbajo@gmail.com">komodoseasontriplabuanbajo@gmail.com</a></p>
+        <p>地图<br><a href="https://www.google.com/maps/search/?api=1&query=Jalan+Alo+Tanis,+Labuan+Bajo,+Nusa+Tenggara+Timur,+Indonesia" target="_blank" rel="noopener">在 Google 地图中打开</a></p>
+      </div>
+      <div class="map-embed" aria-label="地图">
+        <iframe title="地图" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Jalan+Alo+Tanis,+Labuan+Bajo,+Nusa+Tenggara+Timur,+Indonesia&output=embed" allowfullscreen></iframe>
+      </div>
     </div>
     <div class="copy">© 2026 Komodo Season Trip。保留所有权利。</div>
   </div>
