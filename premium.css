@@ -1718,3 +1718,89 @@ html, body { background-color: #fbf7f0 !important; background-image: none !impor
 }
 #cari .dph span, .cari .dph span { display: none !important; }
 .facts b, .hero .facts b { font-style: normal !important; }
+
+/* =========================================================
+   PANEL DETAIL PAKET — terang, terbaca, bar pesan selalu terlihat
+   ========================================================= */
+/* Teks isi panel: gelap di latar putih/krem */
+.panel .scroll :where(*:not(.p-hero, .p-hero *, figure, figure *, svg, svg *)) {
+  color: var(--ink-soft) !important;
+  background-color: transparent !important;
+}
+.panel .scroll :is(h1, h2, h3, h4, h5, b, strong, summary, dt) {
+  color: var(--ink) !important;
+  font-style: normal !important;
+  text-transform: none !important;
+}
+.panel .scroll h3 { font-size: 1.2rem; font-weight: 800; }
+/* Kartu putih */
+.panel .scroll .specs > *, .panel .scroll .spec, .panel .scroll .callout, .panel .scroll .inote,
+.panel .scroll details, .panel .scroll .acc, .panel .scroll .qa {
+  background-color: #fff !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 22px rgba(12, 59, 71, .07) !important;
+  border: 0 !important;
+}
+.panel .scroll details summary { padding: 16px 18px !important; background: #fff !important; }
+.panel .scroll details[open] > :not(summary) { padding: 0 18px 14px; }
+.panel .scroll .warn, .panel .scroll .warn * { background-color: #fff7ea !important; color: #6b4a1f !important; }
+.panel .scroll .warn { border-radius: 18px !important; }
+/* Label chip pada kartu ringkasan */
+.panel .scroll .specs small, .panel .scroll .spec small {
+  display: inline-block;
+  background: #0c3b47 !important;
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.panel .scroll .specs b, .panel .scroll .spec b { color: var(--ink) !important; font-size: 1.05rem; line-height: 1.4; }
+.panel .scroll .specs > *, .panel .scroll .spec { padding: 16px !important; }
+/* Timeline & catatan */
+.panel .scroll li, .panel .scroll li * { color: var(--ink-soft) !important; }
+.panel .scroll .itin li b, .panel .scroll .itin b { color: #1d6fd1 !important; }
+.panel .scroll .callout, .panel .scroll .callout * { color: var(--ink-soft) !important; }
+.panel .scroll .callout b, .panel .scroll .callout strong { color: var(--ink) !important; }
+.panel .scroll .qa summary { color: var(--ink) !important; font-weight: 700; }
+.panel .scroll .qa[open] p { color: var(--ink-soft) !important; }
+
+/* Bar pemesanan: input tanggal putih, harga terbaca */
+#p-from, #p-unit, .book .price small, .book .price em { color: var(--ink-soft) !important; }
+#p-old-price, .book .price del { color: #9aa7ab !important; }
+#p-price, .book .price strong { color: var(--ink) !important; }
+#p-date, .book input[type=date] {
+  background: #fff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+  color-scheme: light !important;
+}
+#p-dph span, .panel .dph span { color: var(--ink-soft) !important; }
+.panel .book {
+  background: #fff !important;
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+}
+
+/* Ponsel: panel jadi bottom sheet yang menempel di tepi bawah layar */
+@media (max-width: 700px) {
+  .panel {
+    left: 0 !important;
+    right: 0 !important;
+    top: auto !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: min(90dvh, 100%) !important;
+    max-height: 90dvh !important;
+    border-radius: 24px 24px 0 0 !important;
+    transform: translateY(0) !important;
+  }
+  .panel:not(.on) { transform: translateY(105%) !important; }
+  .panel.on { transform: translateY(0) !important; }
+}
+#p-dph span, .panel .dph span, .book .dph span { display: none !important; }
