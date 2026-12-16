@@ -1879,3 +1879,45 @@ body.lock .kst-sticky, .mnav.on ~ .kst-sticky { display: none !important; }
   background-color: var(--ink) !important; color: #fff !important; background-image: none !important;
 }
 footer.foot { padding-bottom: 96px !important; }
+
+/* =========================================================
+   LOGO MEREK + KETERBACAAN TEKS (v4)
+   ========================================================= */
+.logo { display: inline-flex; align-items: center; }
+.logo .brand-logo {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-width: 160px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 4px 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .18);
+  object-fit: contain;
+}
+footer.foot .logo .brand-logo { height: 66px; }
+
+/* Harga di kartu: gelap, tidak transparan (menutup gradient/putih lama) */
+.card .price strong, .card .price strong *, .meta .price strong, .price strong, .price strong b,
+.card .body .price strong, .card strong, .card b {
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  opacity: 1 !important;
+}
+.card .price small, .card .price em, .card .price span, .card small, .card em,
+.card .where, .meta .where, .card .body small, .card .body em {
+  color: var(--ink-soft) !important;
+  -webkit-text-fill-color: var(--ink-soft) !important;
+}
+.card .price .price-old, .card .price del, .price .price-old, .meta .price .price-old {
+  color: #8a989c !important; -webkit-text-fill-color: #8a989c !important;
+}
+p.note, .note, .panel .note, .panel .inote, p.inote, .accb p.inote, .panel p.inote {
+  color: var(--ink-soft) !important;
+  -webkit-text-fill-color: var(--ink-soft) !important;
+  opacity: 1 !important;
+}
+.card .tag, .card .tag * { -webkit-text-fill-color: currentColor; }

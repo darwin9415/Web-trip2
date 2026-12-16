@@ -118,3 +118,6 @@ a { color: #0f6b66; }
 .page-wrap :is(.eyebrow, .tag, .badge, .kicker, [class*="eyebrow"], [class*="badge"]) { color: #f5583e !important; }
 .page-wrap .book-button, .page-wrap .book-button * { color: #fff !important; }
 .page-wrap a:not(.book-button):not(.back-link) { color: #0f6b66 !important; }
+
+/* Logo merek di header halaman paket */
+.brand img { display: block; height: 54px; width: auto; max-width: 160px; background: #fff; border-radius: 12px; padding: 4px 8px; box-shadow: 0 6px 16px rgba(12, 59, 71, .14); object-fit: contain; }
