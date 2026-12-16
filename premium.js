@@ -201,24 +201,25 @@
   btn.addEventListener('click', () => startOrder(0, {}));
   document.body.append(btn);
 
-  // Munculkan tombol + bubble dengan delay
+  // Munculkan tombol dulu, lalu bubble muncul dari arah tombol (premium timing)
   setTimeout(() => {
     btn.classList.add('on');
-    // Bubble muncul sedikit setelah tombol
-    setTimeout(() => btn.classList.add('show-bubble'), 400);
-  }, 700);
+    // Bubble muncul ~0.6s setelah tombol terlihat
+    setTimeout(() => btn.classList.add('show-bubble'), 600);
+  }, 800);
 
-  // Sembunyikan bubble setelah beberapa detik, lalu munculkan lagi secara berkala
+  // Sembunyikan bubble setelah 8 detik
   setTimeout(() => {
     btn.classList.remove('show-bubble');
-  }, 9000);
+  }, 10000);
 
+  // Muncul lagi secara berkala (setiap ~25 detik) agar tetap menarik perhatian
   setInterval(() => {
     if (!document.body.classList.contains('lock') && !document.querySelector('.mnav.on')) {
       btn.classList.add('show-bubble');
-      setTimeout(() => btn.classList.remove('show-bubble'), 7000);
+      setTimeout(() => btn.classList.remove('show-bubble'), 6500);
     }
-  }, 28000);
+  }, 25000);
 })();
 
 /* kst-reveal: elemen muncul halus saat digulir (hilang otomatis bila gerak dikurangi) */

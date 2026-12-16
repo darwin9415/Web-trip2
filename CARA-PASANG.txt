@@ -1,31 +1,19 @@
-CARA PASANG – Bubble teks di tombol pesan
-==========================================
+CARA PASANG – Bubble teks di tombol pesan (versi lebih kecil + samping)
+======================================================================
 
-1. Ganti file berikut di root repository GitHub Anda:
-   - premium.js   (sudah diubah)
-   - premium.css  (sudah ditambah style bubble)
+1. Ganti 2 file ini di root repository GitHub Anda:
+   - premium.js
+   - premium.css
 
-2. Commit & push ke branch main (atau branch yang dipakai GitHub Pages).
+2. Commit & push ke branch main.
 
-3. Tunggu 1–2 menit sampai GitHub Pages update, lalu hard-refresh browser (Ctrl+Shift+R).
+3. Tunggu 1–2 menit, lalu hard-refresh (Ctrl+Shift+R / Cmd+Shift+R).
 
-Hasil:
-- Tombol floating muncul seperti biasa
-- Bubble putih muncul di sebelahnya dengan teks sesuai bahasa situs
-  (ID, EN, ZH, MS, RU, ES, PT, IT, DE, FR, AR)
-- Animasi muncul lembut + muncul lagi secara berkala
+Perubahan versi ini:
+- Bubble lebih kecil & rapi
+- Selalu di samping tombol (bukan di atas)
+- Animasi muncul dari arah logo pesan (scale + slide)
+- Gaya premium: bayangan lembut, timing halus, hover hidup
+- Teks multi-bahasa tetap (ID, EN, ZH, MS, RU, ES, PT, IT, DE, FR, AR)
 
-Teks yang dipakai:
-  id  → Kami di sini, hubungi kami!
-  en  → We are here, contact us!
-  zh  → 我们在这里，联系我们！
-  ms  → Kami di sini, hubungi kami!
-  ru  → Мы здесь, свяжитесь с нами!
-  es  → ¡Estamos aquí, contáctanos!
-  pt  → Estamos aqui, contacte-nos!
-  it  → Siamo qui, contattaci!
-  de  → Wir sind hier, kontaktieren Sie uns!
-  fr  → Nous sommes là, contactez-nous !
-  ar  → نحن هنا، تواصل معنا!
-
-Kalau ingin mengubah teks, edit objek bubbleTexts di dalam premium.js.
+Kalau ingin mengubah teks, edit objek bubbleTexts di premium.js.
