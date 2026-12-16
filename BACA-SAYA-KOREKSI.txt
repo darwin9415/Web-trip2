@@ -1,0 +1,49 @@
+# Koreksi Profesional — Harga + Tema
+Komodo Season Trip · 16 Desember 2026
+
+## 1. Koreksi harga
+- One Day Trip: Rp 1.200.000
+- Half Day Trip: Rp 600.000
+- City Tour: Rp 700.000 (tidak berubah)
+- Override harga coret dihapus
+
+## 2. Tema profesional 2026
+File `premium.css` ditambah lapisan **KST Professional Theme 2026**:
+
+### Sistem warna
+- Deep ocean navy (#061820 / #0a2430) untuk header, rute, CTA, footer
+- Sunset coral (#f25c45 → #ff7a55) untuk aksen judul, tombol utama, timeline
+- Warm cream (#faf6f0) untuk latar konten
+- WhatsApp hijau resmi tetap untuk tombol WA
+
+### Tipografi & hierarki
+- Label eyebrow coral + uppercase tracking
+- Judul section ink gelap, legible
+- Harga kartu solid (tidak transparan / gradient text)
+
+### Animasi
+- Scroll reveal lebih halus (20px, ease premium)
+- Hero entrance bertahap
+- Timeline route: garis, titik, dan "sail" lembut
+- Sticky CTA: pulse coral (bukan biru)
+- Hover kartu: angkat + zoom gambar ringan
+- Hormati `prefers-reduced-motion`
+
+### Komponen
+- Header kaca gelap yang lebih jelas saat digulir
+- Form cari: tombol gradasi coral + bayangan
+- Kartu paket: bayangan profesional, tag gelap, tombol outline → solid
+- Tab rute: pill putih saat aktif
+- Dialog form: fokus ring coral
+- Mobile: tidak ada hover "nempel", sticky 58px
+
+## Cara pasang
+1. Cadangkan repo.
+2. Timpa file di root repositori dengan isi ZIP ini.
+3. Commit & push ke `main`.
+4. Hard-refresh (Ctrl+F5) setelah deploy Pages.
+
+## File
+- premium.css (tema)
+- kapal.json (harga)
+- index.html + 10 bahasa (harga + cache ?v=22)

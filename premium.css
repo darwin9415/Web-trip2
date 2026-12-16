@@ -1921,3 +1921,623 @@ p.note, .note, .panel .note, .panel .inote, p.inote, .accb p.inote, .panel p.ino
   opacity: 1 !important;
 }
 .card .tag, .card .tag * { -webkit-text-fill-color: currentColor; }
+
+
+/* =========================================================
+   KST PROFESSIONAL THEME 2026
+   Deep ocean · Sunset coral · Warm cream
+   Unifies color, type, motion. Append-only; overrides older layers.
+   ========================================================= */
+
+:root {
+  /* Brand */
+  --kst-deep: #061820;
+  --kst-navy: #0a2430;
+  --kst-navy-2: #123240;
+  --kst-ink: #0c2f3a;
+  --kst-ink-soft: #4a6068;
+  --kst-muted: #6b7f86;
+
+  /* Surfaces */
+  --kst-cream: #faf6f0;
+  --kst-cream-2: #f3ebe0;
+  --kst-paper: #ffffff;
+  --kst-line: #e8dfd2;
+  --kst-line-soft: rgba(12, 47, 58, 0.08);
+
+  /* Accent — sunset coral (matches hero & CTA) */
+  --kst-coral: #f25c45;
+  --kst-coral-2: #ff7a55;
+  --kst-coral-deep: #d94832;
+  --kst-coral-grad: linear-gradient(135deg, #ff7a55 0%, #f25c45 55%, #e8453a 100%);
+  --kst-coral-soft: rgba(242, 92, 69, 0.12);
+  --kst-coral-glow: rgba(242, 92, 69, 0.38);
+
+  /* Sea (secondary) */
+  --kst-sea: #1a8f72;
+  --kst-sea-deep: #147a61;
+  --kst-wa: #25d366;
+  --kst-wa-deep: #1ebe57;
+
+  /* Gold accent for small labels */
+  --kst-gold: #c9a45c;
+  --kst-gold-2: #e2c78f;
+
+  /* Elevation */
+  --kst-shadow-sm: 0 4px 14px rgba(6, 24, 32, 0.06);
+  --kst-shadow: 0 12px 32px rgba(6, 24, 32, 0.10);
+  --kst-shadow-lg: 0 22px 56px rgba(6, 24, 32, 0.16);
+  --kst-shadow-coral: 0 14px 36px var(--kst-coral-glow);
+
+  /* Motion */
+  --kst-ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --kst-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --kst-dur: 0.45s;
+  --kst-dur-fast: 0.22s;
+
+  /* Map legacy tokens → unified brand (light content sections) */
+  --pink: #f25c45;
+  --pink2: #ff7a55;
+  --gold: #f25c45;
+  --gold2: #ff8a5c;
+  --coral-grad: var(--kst-coral-grad);
+  --ink: #0c2f3a;
+  --ink-soft: #4a6068;
+  --deep: #faf6f0;
+  --bay: #ffffff;
+  --bay2: #f3ebe0;
+  --sand: #ffffff;
+  --navy: #0a2430;
+  --navy2: #123240;
+  --ivory: #faf6f0;
+  --stone: #f3ebe0;
+  --muted: #6b7f86;
+  --line: #e8dfd2;
+  --sea: #1a8f72;
+  --sea-deep: #147a61;
+  --shadow-card: var(--kst-shadow);
+  --shadow-soft: var(--kst-shadow-lg);
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  background: var(--kst-cream) !important;
+  color: var(--kst-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Header ---------- */
+header.top {
+  background: rgba(6, 24, 32, 0.55) !important;
+  backdrop-filter: blur(16px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.2) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  transition: background var(--kst-dur) var(--kst-ease),
+              box-shadow var(--kst-dur) var(--kst-ease),
+              border-color var(--kst-dur) var(--kst-ease) !important;
+}
+body.scrolled header.top {
+  background: rgba(6, 24, 32, 0.92) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+nav.menu a {
+  color: rgba(255, 255, 255, 0.88) !important;
+  transition: color var(--kst-dur-fast) ease !important;
+}
+nav.menu a:hover,
+nav.menu a:focus-visible {
+  color: #fff !important;
+}
+.lang summary {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 999px !important;
+  transition: background var(--kst-dur-fast) ease !important;
+}
+.lang summary:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+}
+.hero h1 em,
+.hero h1 .accent,
+.hero .eyebrow,
+.hero-cta-note strong {
+  color: #ff8a6a !important;
+  -webkit-text-fill-color: #ff8a6a !important;
+}
+.hero .lead {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+.facts div b {
+  color: #fff !important;
+}
+.facts div span {
+  color: rgba(255, 255, 255, 0.62) !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+/* Search card */
+.cari {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28) !important;
+  backdrop-filter: blur(12px);
+}
+.cari label {
+  color: var(--kst-muted) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.cari input,
+.cari select {
+  color: var(--kst-ink) !important;
+  border-radius: 12px !important;
+}
+.cari .btn {
+  background: var(--kst-coral-grad) !important;
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  box-shadow: var(--kst-shadow-coral) !important;
+  transition: transform var(--kst-dur-fast) var(--kst-ease),
+              box-shadow var(--kst-dur-fast) ease,
+              filter var(--kst-dur-fast) ease !important;
+}
+.cari .btn:hover {
+  transform: translateY(-2px) !important;
+  filter: brightness(1.04);
+  box-shadow: 0 18px 40px var(--kst-coral-glow) !important;
+}
+.cari .btn:active {
+  transform: translateY(0) !important;
+}
+
+/* ---------- Buttons (global) ---------- */
+.btn,
+button.btn,
+a.btn {
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+  transition: transform var(--kst-dur-fast) var(--kst-ease),
+              box-shadow var(--kst-dur-fast) ease,
+              background var(--kst-dur-fast) ease,
+              filter var(--kst-dur-fast) ease !important;
+}
+.btn:not([data-wa]):not(.ghost):not(.quick-view):not(.full-detail),
+.cari .btn,
+#p-book,
+.od .btn-primary,
+button[type="submit"].btn {
+  background: var(--kst-coral-grad) !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: 0 10px 28px var(--kst-coral-glow) !important;
+}
+.btn:not([data-wa]):not(.ghost):hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+a.btn[data-wa],
+#p-wa,
+#o-wa {
+  background: var(--kst-wa) !important;
+  color: #fff !important;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.35) !important;
+}
+a.btn[data-wa]:hover,
+#p-wa:hover,
+#o-wa:hover {
+  background: var(--kst-wa-deep) !important;
+  transform: translateY(-2px);
+}
+
+/* ---------- Sections ---------- */
+.sec-head .eyebrow,
+.eyebrow {
+  color: var(--kst-coral) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  font-size: 0.75rem !important;
+}
+.sec-head h2 {
+  color: var(--kst-ink) !important;
+  letter-spacing: -0.02em;
+}
+.ab-text p,
+.about p {
+  color: var(--kst-ink-soft) !important;
+}
+.ab-card {
+  background: var(--kst-paper) !important;
+  border: 1px solid var(--kst-line) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--kst-shadow-sm) !important;
+}
+.ab-card .ck {
+  background: var(--kst-coral) !important;
+  color: #fff !important;
+}
+
+/* ---------- Package cards ---------- */
+.card {
+  background: var(--kst-paper) !important;
+  border: 1px solid var(--kst-line-soft) !important;
+  border-radius: 22px !important;
+  box-shadow: var(--kst-shadow) !important;
+  overflow: hidden;
+  transition: transform var(--kst-dur) var(--kst-ease),
+              box-shadow var(--kst-dur) var(--kst-ease) !important;
+}
+.card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: var(--kst-shadow-lg) !important;
+  background: var(--kst-paper) !important; /* prevent stuck dark hover on touch */
+}
+.card .thumb {
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+.card .thumb img {
+  transition: transform 0.7s var(--kst-ease-out) !important;
+}
+.card:hover .thumb img {
+  transform: scale(1.04);
+}
+.card .tag {
+  background: rgba(6, 24, 32, 0.78) !important;
+  color: #fff !important;
+  backdrop-filter: blur(8px);
+  border-radius: 999px !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.06em;
+  font-weight: 700 !important;
+}
+.card h3,
+.card .body h3 {
+  color: var(--kst-ink) !important;
+  font-weight: 700 !important;
+}
+.card .where,
+.card .body .where {
+  color: var(--kst-muted) !important;
+}
+.card .price strong,
+.meta .price strong {
+  color: var(--kst-ink) !important;
+  -webkit-text-fill-color: var(--kst-ink) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+}
+.card .price small {
+  color: var(--kst-muted) !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.card .quick-view,
+.card .full-detail {
+  border-radius: 999px !important;
+  border: 1.5px solid var(--kst-line) !important;
+  background: transparent !important;
+  color: var(--kst-ink) !important;
+  font-weight: 600 !important;
+  transition: background var(--kst-dur-fast) ease,
+              border-color var(--kst-dur-fast) ease,
+              color var(--kst-dur-fast) ease !important;
+}
+.card .quick-view:hover,
+.card .full-detail:hover {
+  background: var(--kst-ink) !important;
+  border-color: var(--kst-ink) !important;
+  color: #fff !important;
+}
+
+/* ---------- Route / timeline ---------- */
+.rute {
+  background: var(--kst-navy) !important;
+  color: #eef5f7 !important;
+}
+.rute .sec-head h2,
+.rute .sec-head .eyebrow + h2 {
+  color: #fff !important;
+}
+.rute .sec-head .eyebrow {
+  color: var(--kst-gold-2) !important;
+}
+.route-tabs button {
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  border-radius: 999px !important;
+  transition: background var(--kst-dur-fast) ease,
+              color var(--kst-dur-fast) ease,
+              border-color var(--kst-dur-fast) ease !important;
+}
+.route-tabs button:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+}
+.route-tabs button[aria-selected="true"] {
+  background: #fff !important;
+  color: var(--kst-ink) !important;
+  border-color: #fff !important;
+}
+.route-stops::before,
+.stops::before {
+  background: repeating-linear-gradient(
+    180deg,
+    var(--kst-coral) 0 6px,
+    transparent 6px 12px
+  ) !important;
+}
+.route-stops li::before,
+.stops li::before {
+  background: var(--kst-navy) !important;
+  border: 2px solid var(--kst-coral) !important;
+  box-shadow: 0 0 0 3px rgba(242, 92, 69, 0.15);
+}
+.route-stops h3,
+.stops h3 {
+  color: #f7f5ef !important;
+}
+.route-stops p,
+.stops p {
+  color: rgba(220, 230, 232, 0.85) !important;
+}
+.route-stops::after,
+.stops::after {
+  background: var(--kst-coral) !important;
+  box-shadow: 0 0 16px 4px var(--kst-coral-glow) !important;
+}
+
+/* ---------- Steps / booking ---------- */
+.step h3 {
+  color: var(--kst-ink) !important;
+}
+.booking-next {
+  background: var(--kst-cream-2) !important;
+  border: 1px solid var(--kst-line) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--kst-shadow-sm) !important;
+}
+
+/* ---------- FAQ ---------- */
+.faq details {
+  border-bottom: 1px solid var(--kst-line) !important;
+}
+.faq summary {
+  color: var(--kst-ink) !important;
+  font-weight: 600 !important;
+}
+.faq summary::after {
+  color: var(--kst-coral) !important;
+}
+.faq details[open] summary {
+  color: var(--kst-coral-deep) !important;
+}
+
+/* ---------- CTA band ---------- */
+.cta {
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 120%, rgba(242, 92, 69, 0.22), transparent 55%),
+    var(--kst-navy) !important;
+}
+.cta h2 {
+  color: #fff !important;
+}
+.cta p {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+/* ---------- Footer ---------- */
+footer.foot {
+  background: #040e14 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+footer.foot a {
+  color: rgba(255, 255, 255, 0.8) !important;
+  transition: color var(--kst-dur-fast) ease;
+}
+footer.foot a:hover {
+  color: #fff !important;
+}
+
+/* ---------- Dialog / order form ---------- */
+dialog.od {
+  background: var(--kst-paper) !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  box-shadow: var(--kst-shadow-lg) !important;
+  color: var(--kst-ink) !important;
+}
+dialog.od::backdrop {
+  background: rgba(6, 24, 32, 0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.od input,
+.od select,
+.od textarea {
+  border: 1px solid var(--kst-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  color: var(--kst-ink) !important;
+  transition: border-color var(--kst-dur-fast) ease,
+              box-shadow var(--kst-dur-fast) ease !important;
+}
+.od input:focus,
+.od select:focus,
+.od textarea:focus {
+  border-color: var(--kst-coral) !important;
+  box-shadow: 0 0 0 3px var(--kst-coral-soft) !important;
+  outline: none !important;
+}
+
+/* ---------- Sticky WhatsApp / order button ---------- */
+.kst-sticky {
+  background: var(--kst-coral-grad) !important;
+  color: #fff !important;
+  box-shadow: var(--kst-shadow-coral) !important;
+  border: 0 !important;
+  transition: transform var(--kst-dur-fast) var(--kst-ease),
+              box-shadow var(--kst-dur-fast) ease !important;
+  animation: kst-pulse-coral 2.8s ease-out infinite !important;
+}
+.kst-sticky:hover {
+  transform: scale(1.06) !important;
+  box-shadow: 0 18px 40px var(--kst-coral-glow) !important;
+}
+.kst-sticky svg {
+  stroke: #fff !important;
+  color: #fff !important;
+}
+@keyframes kst-pulse-coral {
+  0% {
+    box-shadow: 0 14px 34px var(--kst-coral-glow), 0 0 0 0 rgba(242, 92, 69, 0.45);
+  }
+  70%, 100% {
+    box-shadow: 0 14px 34px var(--kst-coral-glow), 0 0 0 18px rgba(242, 92, 69, 0);
+  }
+}
+
+/* Floating chat (bottom-right coral) */
+a[href*="wa.me"].float,
+.wa-float,
+.chat-float {
+  background: var(--kst-wa) !important;
+}
+
+/* ---------- Scroll reveal (refined) ---------- */
+.kst-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.7s var(--kst-ease-out),
+    transform 0.7s var(--kst-ease-out);
+  transition-delay: var(--d, 0s);
+}
+.kst-reveal.kst-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Hero entrance ---------- */
+.hero .eyebrow { animation-delay: 0.05s; }
+.hero h1 { animation-delay: 0.12s; }
+.hero .lead { animation-delay: 0.22s; }
+.facts { animation-delay: 0.32s; }
+.hero-cta-note { animation-delay: 0.4s; }
+.cari { animation-delay: 0.48s; }
+
+@keyframes kst-rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Route step animations — slightly softer */
+@keyframes kst-step {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes kst-dot {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes kst-sail {
+  0% { top: 6px; opacity: 0; }
+  15% { opacity: 0.85; }
+  85% { opacity: 0.85; }
+  100% { top: calc(100% - 16px); opacity: 0; }
+}
+
+/* Dialog open */
+@keyframes kst-pop {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Focus accessibility ---------- */
+:focus-visible {
+  outline: 3px solid var(--kst-coral-2) !important;
+  outline-offset: 3px !important;
+}
+.cari .btn:focus-visible,
+.kst-sticky:focus-visible {
+  outline-color: #fff !important;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .kst-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .card:hover .thumb img {
+    transform: none !important;
+  }
+  .kst-sticky {
+    animation: none !important;
+  }
+}
+
+/* ---------- Mobile polish ---------- */
+@media (max-width: 720px) {
+  .card:hover {
+    transform: none !important; /* avoid sticky hover on touch */
+  }
+  .cari {
+    border-radius: 18px !important;
+  }
+  .cari .btn {
+    width: 100%;
+    min-height: 52px !important;
+  }
+  .kst-sticky {
+    width: 58px !important;
+    height: 58px !important;
+    right: 14px !important;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+  .sec-head h2 {
+    font-size: clamp(1.55rem, 6.5vw, 2rem) !important;
+  }
+}
+
+/* ---------- Selection ---------- */
+::selection {
+  background: rgba(242, 92, 69, 0.22);
+  color: var(--kst-ink);
+}
