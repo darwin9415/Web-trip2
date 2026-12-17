@@ -310,9 +310,9 @@
 (() => {
   const lang = (document.documentElement.lang || 'en').slice(0, 2);
   const copy = {
-    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Perairan jernih dan kesempatan mengamati pari manta dengan bertanggung jawab.','manta-komodo.webp'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','g-sunset.webp'],['04 · Warisan dunia UNESCO','Komodo National Park','Rumah bagi komodo liar, dengan pulau dan laut yang dilindungi.','komodo.jpg']]},
-    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear waters and a chance to observe manta rays responsibly.','manta-komodo.webp'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories from a local guide.','g-sunset.webp'],['04 · UNESCO World Heritage','Komodo National Park','Home of wild Komodo dragons, with protected islands and seas.','komodo.jpg']]},
-    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与负责任观察蝠鲼的体验。','manta-komodo.webp'],['03 · Local rhythm','Golden hour','日落、小岛与当地向导的故事。','g-sunset.webp'],['04 · 联合国教科文组织世界遗产','科莫多国家公园','野生科莫多巨蜥的家园，岛屿与海域受到保护。','komodo.jpg']]}
+    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Laut jernih dan ruang untuk menikmati alam.','pink.jpg'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','kelor.jpg'],['04 · Warisan dunia UNESCO','Komodo National Park','Rumah bagi komodo liar, dengan pulau dan laut yang dilindungi.','komodo.jpg']]},
+    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear seas and room to take it all in.','pink.jpg'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories.','kelor.jpg'],['04 · UNESCO World Heritage','Komodo National Park','Home of wild Komodo dragons, with protected islands and seas.','komodo.jpg']]},
+    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与舒展的体验。','pink.jpg'],['03 · Local rhythm','Golden hour','日落、小岛与当地故事。','kelor.jpg'],['04 · 联合国教科文组织世界遗产','科莫多国家公园','野生科莫多巨蜥的家园，岛屿与海域受到保护。','komodo.jpg']]}
   }[lang] || null;
   if (!copy || document.querySelector('.kst-bento')) return;
 
@@ -323,9 +323,9 @@
     zh: { more: '查看详情', close: '关闭' }
   }[lang];
   const photoCaps = {
-    id: ['', '', '', ''],
-    en: ['', '', '', ''],
-    zh: ['', '', '', '']
+    id: ['Foto: Pulau Padar', 'Foto: Perairan Taman Nasional Komodo', 'Foto: Pulau Kelor, Labuan Bajo', 'Foto: Komodo di alam liar'],
+    en: ['Photo: Padar Island', 'Photo: Waters of Komodo National Park', 'Photo: Kelor Island, Labuan Bajo', 'Photo: Komodo dragon in the wild'],
+    zh: ['照片：帕达尔岛', '照片：科莫多国家公园海域', '照片：凯洛尔岛，拉布安巴焦', '照片：野外的科莫多巨蜥']
   }[lang] || [];
 
   const detailPosts = {
@@ -388,7 +388,7 @@
   const section = document.createElement('section');
   section.className = 'kst-bento';
   section.id = 'experiences';
-  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" data-i="${i}" role="button" tabindex="0" aria-haspopup="dialog" style="--bento-image:url('${item[3]}')"><span class="kst-bento-cap">${photoCaps[i] || ''}</span><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p><span class="kst-bento-more">${ui.more} →</span></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
+  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" data-i="${i}" role="button" tabindex="0" aria-haspopup="dialog" style="--bento-image:url('${item[3]}')"><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p><span class="kst-bento-more">${ui.more} →</span></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
   const anchor = document.querySelector('#cara') || document.querySelector('#rute');
   if (anchor) anchor.parentNode.insertBefore(section, anchor);
 
