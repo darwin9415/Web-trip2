@@ -323,9 +323,9 @@
     zh: { more: '查看详情', close: '关闭' }
   }[lang];
   const photoCaps = {
-    id: ['Foto: Pulau Padar', 'Foto: Pari manta di Manta Point, Taman Nasional Komodo — Siharaditia / Wikimedia Commons, CC BY-SA 4.0', 'Foto: Golden hour di perairan Labuan Bajo', 'Foto: Komodo di alam liar'],
-    en: ['Photo: Padar Island', 'Photo: Manta ray at Manta Point, Komodo National Park — Siharaditia / Wikimedia Commons, CC BY-SA 4.0', 'Photo: Golden hour over Labuan Bajo waters', 'Photo: Komodo dragon in the wild'],
-    zh: ['照片：帕达尔岛', '照片：科莫多国家公园 Manta Point 的蝠鲼 — Siharaditia / Wikimedia Commons, CC BY-SA 4.0', '照片：拉布安巴焦海域的黄金时刻', '照片：野外的科莫多巨蜥']
+    id: ['', '', '', ''],
+    en: ['', '', '', ''],
+    zh: ['', '', '', '']
   }[lang] || [];
 
   const detailPosts = {
