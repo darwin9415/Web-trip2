@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700;1,800;1,900&display=swap");
 *{box-sizing:border-box}
 :root{color-scheme:light;--ink:#142d2a;--muted:#5c706d;--line:#dce8e4;--paper:#f5f8f6;--white:#fff;--green:#176b57;--green-dark:#105443;--sand:#f4ead8;--shadow:0 18px 50px rgba(16,58,48,.09)}
@@ -70,3 +71,53 @@ html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="zh"] h1,html
 .itinerary li{grid-template-columns:minmax(10.5rem,.36fr) minmax(0,1fr);column-gap:1.1rem;align-items:start}
 .itinerary time{line-height:1.4}
 @media(max-width:640px){.itinerary li{grid-template-columns:1fr;gap:.2rem}}
+
+/* ===== Tema cerah Komodo (selaras beranda) — menimpa blok v3 gelap di atas ===== */
+:root {
+  color-scheme: light;
+  --ink: #0c3b47;
+  --muted: #5d6f74;
+  --line: #ece4d6;
+  --paper: #fbf7f0;
+  --white: #ffffff;
+  --green: #f5583e;
+  --green-dark: #e0432d;
+  --sand: #fbf7f0;
+  --shadow: 0 14px 36px rgba(12, 59, 71, .10);
+}
+body {
+  background: var(--paper) !important;
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif !important;
+}
+h1, h2, h3, h4 {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  color: var(--ink);
+  font-weight: 800;
+}
+a { color: #0f6b66; }
+.package, .hero, .hero > img, .price-box, .specs > div, .price-tiers dl > div { background: #fff; }
+.warning { background: #fff7ea; }
+.warning h2 { color: #83541a; }
+.book-button {
+  background: linear-gradient(90deg, #ff7a4d, #f5475c) !important;
+  color: #fff !important;
+  box-shadow: 0 12px 26px rgba(245, 71, 92, .30) !important;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.book-button:hover { filter: brightness(1.04); }
+
+/* Teks: gelap di atas latar terang (menutup warna putih/biru dari blok lama) */
+.site-header, .site-header a, .logo, .back-link, .back-link a { color: var(--ink) !important; }
+.back-link, .back-link a { color: #0f6b66 !important; }
+.page-wrap :is(p, li, span, strong, b, dt, dd, small, td, th, label, div) { color: var(--ink-soft, #4b6168) !important; }
+.page-wrap :is(h1, h2, h3, h4, strong, b, .title, .name) { color: var(--ink) !important; }
+.page-wrap :is(.eyebrow, .tag, .badge, .kicker, [class*="eyebrow"], [class*="badge"]) { color: #f5583e !important; }
+.page-wrap .book-button, .page-wrap .book-button * { color: #fff !important; }
+.page-wrap a:not(.book-button):not(.back-link) { color: #0f6b66 !important; }
+
+/* Logo merek di header halaman paket */
+.brand img { display: block; height: 54px; width: auto; max-width: 160px; background: #fff; border-radius: 12px; padding: 4px 8px; box-shadow: 0 6px 16px rgba(12, 59, 71, .14); object-fit: contain; }

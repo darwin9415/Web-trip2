@@ -5,7 +5,7 @@
   const slides = Array.from(deck.querySelectorAll('.route-slide'));
   if (slides.length < 2) return;
 
-  const compact = window.matchMedia('(max-width: 760px)');
+  const compact = window.matchMedia('(min-width: 0px)');
   const tablist = document.createElement('div');
   const labels = {
     id: 'Pilih rute perjalanan', en: 'Choose an itinerary', de: 'Reiseroute wählen',
@@ -157,8 +157,6 @@
       T.wa_interest.replace('%n', current.n),
       lbl('o-name') + ': ' + $('o-name').value.trim() + '.',
       lbl('o-phone') + ': ' + phone + '.',
-      lbl('o-email') + ': ' + $('o-email').value.trim() + '.',
-      lbl('o-hotel') + ': ' + $('o-hotel').value.trim() + '.',
       T.wa_date.replace('%s', fmt($('o-date').value)),
       T.wa_guests.replace('%s', $('o-guests').value),
       note ? lbl('o-note').split(/[（(]/)[0].trim() + ': ' + note + '.' : '',
@@ -168,32 +166,54 @@
     od.close();
   }, true);
 
-  /* Tombol pesan yang selalu tampil */
+  /* Tombol pesan yang selalu tampil + bubble teks */
   const p = $('p-order');
   const text = ((p && p.textContent) || '').trim() || 'Pesan';
+
+  /* Teks bubble per bahasa */
   const bubbleTexts = {
-    id: 'Kami di sini,\nhubungi kami!', en: 'We are here,\ncontact us!',
-    zh: '我们在这里，\n联系我们！', ms: 'Kami di sini,\nhubungi kami!',
-    ru: 'Мы здесь,\nсвяжитесь с нами!', es: '¡Estamos aquí,\ncontáctanos!',
-    pt: 'Estamos aqui,\ncontacte-nos!', it: 'Siamo qui,\ncontattaci!',
-    de: 'Wir sind hier,\nkontaktieren Sie uns!', fr: 'Nous sommes là,\ncontactez-nous !',
+    id: 'Kami di sini,\nhubungi kami!',
+    en: 'We are here,\ncontact us!',
+    zh: '我们在这里，\n联系我们！',
+    ms: 'Kami di sini,\nhubungi kami!',
+    ru: 'Мы здесь,\nсвяжитесь с нами!',
+    es: '¡Estamos aquí,\ncontáctanos!',
+    pt: 'Estamos aqui,\ncontacte-nos!',
+    it: 'Siamo qui,\ncontattaci!',
+    de: 'Wir sind hier,\nkontaktieren Sie uns!',
+    fr: 'Nous sommes là,\ncontactez-nous !',
     ar: 'نحن هنا،\nتواصل معنا!'
   };
   const bubbleText = bubbleTexts[LANG] || bubbleTexts.en;
+
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'kst-sticky';
-  btn.innerHTML = '<span class="kst-bubble" aria-hidden="true">' + bubbleText.replace(/\n/g, '<br>') + '</span>' +
-    '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/></svg>';
+  btn.innerHTML = `
+    <span class="kst-bubble" aria-hidden="true">${bubbleText.replace(/\n/g, '<br>')}</span>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+      <path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/>
+    </svg>
+  `;
   btn.setAttribute('aria-label', text);
   btn.title = text;
   btn.addEventListener('click', () => startOrder(0, {}));
   document.body.append(btn);
+
+  // Munculkan tombol dulu, lalu bubble muncul dari arah tombol (premium timing)
   setTimeout(() => {
     btn.classList.add('on');
+    // Bubble muncul ~0.6s setelah tombol terlihat
     setTimeout(() => btn.classList.add('show-bubble'), 600);
   }, 800);
-  setTimeout(() => btn.classList.remove('show-bubble'), 10000);
+
+  // Sembunyikan bubble setelah 8 detik
+  setTimeout(() => {
+    btn.classList.remove('show-bubble');
+  }, 10000);
+
+  // Muncul lagi secara berkala (setiap ~25 detik) agar tetap menarik perhatian
   setInterval(() => {
     if (!document.body.classList.contains('lock') && !document.querySelector('.mnav.on')) {
       btn.classList.add('show-bubble');
@@ -286,30 +306,43 @@
 })();
 
 
-/* Restrained parallax and pointer depth; no external libraries. */
+/* Signature experience layer: bento storytelling + restrained parallax. */
 (() => {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const lang = (document.documentElement.lang || 'en').slice(0, 2);
+  const copy = {
+    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Laut jernih dan ruang untuk menikmati alam.','pink.jpg'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','kelor.jpg'],['04 · Your own pace','Private by design','Pilih rute, kapal, dan ritme yang sesuai rombongan Anda.','charter-hero.webp']]},
+    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear seas and room to take it all in.','pink.jpg'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories.','kelor.jpg'],['04 · Your own pace','Private by design','Choose the route, boat, and rhythm for your group.','charter-hero.webp']]},
+    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与舒展的体验。','pink.jpg'],['03 · Local rhythm','Golden hour','日落、小岛与当地故事。','kelor.jpg'],['04 · Your own pace','Private by design','为团队选择适合的路线与节奏。','charter-hero.webp']]}
+  }[lang] || null;
+  if (!copy || document.querySelector('.kst-bento')) return;
+  const section = document.createElement('section');
+  section.className = 'kst-bento';
+  section.id = 'experiences';
+  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" style="--bento-image:url('${item[3]}')"><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
+  const route = document.querySelector('#rute');
+  if (route) route.parentNode.insertBefore(section, route);
+
+  // Mouse depth on desktop, disabled on touch and reduced-motion devices.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const hero = document.querySelector('.hero');
-  const finePointer = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-  if (hero) {
-    let ticking = false;
-    const update = () => {
-      const rect = hero.getBoundingClientRect();
-      const progress = Math.max(-1, Math.min(1, -rect.top / Math.max(1, rect.height)));
-      hero.style.setProperty('--kst-parallax', `${Math.round(progress * 22)}px`);
-      ticking = false;
-    };
-    window.addEventListener('scroll', () => {
-      if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+  if (hero && matchMedia('(pointer:fine)').matches) {
+    hero.addEventListener('pointermove', e => {
+      const x = (e.clientX / innerWidth - .5) * 2;
+      const y = (e.clientY / innerHeight - .5) * 2;
+      hero.style.setProperty('--hero-shift', `${Math.round(y * -5)}px`);
+      hero.style.setProperty('--hero-tilt', `${x * .5}deg`);
     }, {passive:true});
-    update();
+    hero.addEventListener('pointerleave', () => hero.style.setProperty('--hero-shift', '0px'), {passive:true});
   }
-  if (finePointer) document.querySelectorAll('.card').forEach(card => {
-    card.addEventListener('pointermove', event => {
-      const r = card.getBoundingClientRect(), x = (event.clientX-r.left)/r.width, y = (event.clientY-r.top)/r.height;
-      card.style.transform = `perspective(900px) rotateX(${(0.5-y)*3.2}deg) rotateY(${(x-0.5)*3.2}deg) translateY(-3px)`;
-    });
-    card.addEventListener('pointerleave', () => { card.style.transform = ''; });
-    card.addEventListener('blur', () => { card.style.transform = ''; }, true);
+
+  document.querySelectorAll('.kst-bento-item').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse') return;
+      const r = card.getBoundingClientRect();
+      const rx = ((e.clientY - r.top) / r.height - .5) * -3;
+      const ry = ((e.clientX - r.left) / r.width - .5) * 3;
+      card.style.transform = `translateY(-7px) perspective(700px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+    }, {passive:true});
+    card.addEventListener('pointerleave', () => card.style.removeProperty('transform'), {passive:true});
   });
 })();

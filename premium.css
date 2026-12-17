@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,700;1,800;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap");
 /* Komodo Season Trip — premium visual polish, shared by all language pages */
@@ -1379,92 +1380,1641 @@ h1 .hl{color:var(--c-gold-2) !important}
   .thumb.img-loading::after{animation:none !important}
 }
 
-.od .o-legal{display:grid;gap:10px;margin:14px 0;font-size:.88rem;line-height:1.5}.od .o-legal label{display:flex;align-items:flex-start;gap:9px}.od .o-legal input{width:auto;min-width:18px;margin-top:3px}.od .o-legal a{color:var(--accent,#0b8793);text-decoration:underline}
-
-
-/* =====================================================================
-   KOMODO SEASON TRIP — FINAL LUXURY BRAND LAYER (2026-12)
-   Cohesive deep-ocean / warm-gold / sea-green palette across all locales.
-   This layer intentionally overrides earlier experimental theme tokens.
-   ===================================================================== */
-:root{
-  --blue:#1b8067;--blue2:#e2c78f;--blue-dark:#176c58;
-  --c-blue:#1b8067;--c-blue-2:#269477;--c-blue-dark:#176c58;
-  --txt-blue:#e2c78f;--pink:#e8cf9a;--pink2:#f2dfb6;
-  --sea:#1b8067;--sea-deep:#176c58;--gold:#c9a45c;--gold2:#e8cf9a;
-  --deep:#04151d;--bay:#0a2f3b;--bay2:#12414f;
-  --shadow-soft:0 22px 58px rgba(0,0,0,.24);
+/* =========================================================
+   TEMA CERAH — sesuai referensi desain (krem, teal tua, koral)
+   Lapisan ini menimpa gaya gelap di atas. Ubah warna di :root.
+   ========================================================= */
+:root {
+  --deep: #fbf7f0;
+  --bay: #ffffff;
+  --bay2: #f4efe6;
+  --sand: #ffffff;
+  --mist: #5d6f74;
+  --pink: #f5583e;
+  --pink2: #ff7a5c;
+  --gold: #f5583e;
+  --gold2: #ff8a5c;
+  --navy: #fbf7f0;
+  --ink: #0c3b47;
+  --ink-soft: #4b6168;
+  --line: #ece4d6;
+  --serif: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --coral-grad: linear-gradient(90deg, #ff7a4d, #f5475c);
+  --shadow-card: 0 14px 36px rgba(12, 59, 71, .10);
 }
-body{background:#04151d;color:#f7f3ea}
-body::before{background:linear-gradient(180deg,rgba(4,21,29,.78),rgba(4,21,29,.93)),url("bg.webp") center/cover no-repeat}
-.hero{background-color:#04151d}
-.hero h1 span,.hero h1 em,h1 em,h2 em{color:var(--gold2)!important}
-.eyebrow,.hero .eyebrow,.hero-cta-note strong{color:var(--gold2)!important}
-.btn:not(.ghost):not([data-wa]),.cari .btn,.card-actions .full-detail{background:var(--sea)!important;border-color:var(--sea)!important;color:#fff!important}
-.btn:not(.ghost):not([data-wa]):hover,.cari .btn:hover,.card-actions .full-detail:hover{background:var(--sea-deep)!important;border-color:var(--sea-deep)!important}
-.card-actions .quick-view{background:#15394a!important;border-color:rgba(226,199,143,.7)!important;color:#fff!important}
-.card-actions .quick-view:hover{background:#204d61!important;border-color:var(--gold2)!important}
-a.btn[data-wa],#p-wa,#o-wa{background:#1b8067!important;border-color:#1b8067!important;color:#fff!important}
-a.btn[data-wa]:hover,#p-wa:hover,#o-wa:hover{background:#176c58!important}
-.logo i{background:var(--gold)!important}
-.more,.p-score b,.p-body .eyebrow,.p-body .tag-line{color:var(--gold2)!important}
-.itin{border-left-color:var(--sea)!important}
-.itin li::before,.callout b,.warn{border-color:var(--sea)!important}
-.itin li b,.itin li strong,.itin time{color:var(--gold2)!important}
-.route-stops b,.stops b,.step::before,.p-score b{color:var(--gold2)!important}
-.route-stops::after,.stops::after{background:var(--gold)!important;box-shadow:0 0 12px 3px rgba(201,164,92,.28)!important}
-.route-tabs button[aria-selected="true"]{background:var(--sea)!important;border-color:var(--sea)!important}
-.route-tabs button:focus-visible,:focus-visible{outline-color:var(--gold2)!important}
-.card:hover{border-color:rgba(226,199,143,.45)!important;box-shadow:0 22px 48px rgba(0,0,0,.32),0 0 0 1px rgba(226,199,143,.16),0 0 24px rgba(27,128,103,.12)!important}
-.card:active,.card.is-press{box-shadow:0 8px 20px rgba(0,0,0,.32),0 0 0 2px rgba(226,199,143,.36)!important}
-.kst-sticky{background:var(--sea)!important;border-color:var(--gold2)!important;box-shadow:0 12px 30px rgba(0,0,0,.32),0 0 0 1px rgba(226,199,143,.35)!important}
-.kst-sticky:hover{background:var(--sea-deep)!important}
-.od .o-legal a{color:var(--gold2)!important}
-.lang[open] ul a:hover,.lang[open] ul a:focus-visible,.lang[open] ul a[aria-current],.lang li a:hover,.lang li a[aria-current]{background:var(--sea)!important}
-.p-close:hover{background:var(--sea)!important;border-color:var(--gold2)!important}
-.gal .dots i.on,.gal .dots i.active,.gal .dots i[aria-current="true"]{background:var(--gold2)!important}
-::selection{background:var(--gold);color:#071923}
-@media(hover:hover){.card:hover .thumb{transform:scale(1.025)}}
-@media(prefers-reduced-motion:reduce){.hero{animation:none!important}.hero .eyebrow,.hero h1,.hero .lead,.facts,.cari,.hero-cta-note{animation:none!important}}
+
+html, body { background: var(--deep); }
+body { color: var(--ink); font-family: var(--sans); }
+body::before { display: none !important; }
+
+h1, h2, h3, h4 {
+  font-family: var(--sans) !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  font-weight: 800;
+}
+p, li, td { color: var(--ink-soft); }
+.hero p, .hero li { color: rgba(255, 255, 255, .95); }
+
+/* Header tetap ringan di atas foto */
+.logo { font-family: var(--sans); font-style: normal; font-weight: 800; letter-spacing: .02em; text-transform: none; font-size: 1.05rem; }
+nav.menu { font-family: var(--sans); text-transform: none; letter-spacing: .01em; font-weight: 600; }
+
+/* Hero: foto penuh, teks putih, kata kunci koral */
+.hero {
+  background-image:
+    linear-gradient(180deg, rgba(7, 35, 44, .28) 0%, rgba(7, 35, 44, .48) 42%, rgba(7, 35, 44, .92) 100%),
+    url("hero.webp") !important;
+  background-position: center 40% !important;
+  min-height: auto;
+}
+.hero h1 {
+  color: #fff !important;
+  font-weight: 800 !important;
+  font-size: clamp(2.2rem, 7vw, 3.6rem);
+  line-height: 1.08;
+  max-width: 14ch;
+  animation: none !important;
+}
+.hero h1 em, .hero h1 span { color: #ff8a5c !important; font-style: normal !important; }
+.hero .eyebrow, .hero-cta-note strong { color: #ffd6c7 !important; text-transform: none; letter-spacing: 0; font-weight: 600; }
+.hero .lead { color: #fff !important; font-weight: 500; }
+.facts b { color: #fff; font-weight: 800; }
+.facts span { color: rgba(255, 255, 255, .8); text-transform: none; letter-spacing: 0; font-size: .85rem; }
+
+/* Formulir cek ketersediaan: kartu putih */
+.cari {
+  background: #fff !important;
+  border: 0 !important;
+  border-radius: 22px !important;
+  box-shadow: 0 22px 50px rgba(4, 18, 26, .25) !important;
+  color: var(--ink) !important;
+}
+.cari label, .cari .lbl, .cari span { color: var(--ink-soft) !important; }
+.cari input, .cari select {
+  background: #f5f2ec !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 14px !important;
+}
+.cari .btn, .btn {
+  background: var(--coral-grad) !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  font-family: var(--sans) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  font-size: 1rem !important;
+  box-shadow: 0 12px 26px rgba(245, 71, 92, .30);
+  border: 0;
+}
+.btn:hover { background: var(--coral-grad) !important; filter: brightness(1.04); }
+.btn.ghost { background: #fff !important; color: var(--ink) !important; border: 1.5px solid var(--ink) !important; box-shadow: none; }
+.cari-micro, .hero-cta-note { color: rgba(255, 255, 255, .85) !important; }
+
+/* Bagian konten: latar krem, judul teal */
+section, .sec-head { background-color: transparent; }
+.eyebrow {
+  color: #f5583e !important;
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .78rem;
+}
+.sec-head h2 { color: var(--ink) !important; font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.12; font-weight: 800; }
+.sec-head p { color: var(--ink-soft) !important; }
+
+/* Kartu paket */
+.cards { gap: 18px; }
+.card {
+  background: #fff !important;
+  border: 0 !important;
+  border-radius: 22px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  box-shadow: var(--shadow-card) !important;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 22px 44px rgba(12, 59, 71, .16) !important; }
+.card .body { padding: 14px 16px 16px !important; color: var(--ink); }
+.card h3 { color: var(--ink) !important; font-weight: 800; font-size: 1.2rem; line-height: 1.22; }
+.card .body .meta { border-top: 1px solid var(--line) !important; padding-top: 12px; }
+.price small { color: var(--ink-soft); text-transform: uppercase; font-size: .72rem; letter-spacing: .06em; font-weight: 700; }
+.price .price-old, .price del { color: #9aa7ab !important; font-size: .9rem; }
+.price strong { font-family: var(--sans) !important; font-weight: 800 !important; color: var(--ink) !important; font-size: 1.35rem; }
+.card-actions .quick-view, .card-actions .full-detail {
+  border-radius: 999px !important;
+  font-family: var(--sans) !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+.card-actions .quick-view { background: #fff !important; color: var(--ink) !important; border: 1.5px solid var(--ink) !important; }
+.card-actions .full-detail { background: var(--coral-grad) !important; color: #fff !important; border: 0 !important; }
+
+/* Tab rute */
+.route-tabs button { border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-family: var(--sans); font-weight: 600; }
+.route-tabs button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+/* Panel rute & daftar pemberhentian: kartu putih */
+.route-slide, .route-slide + .route-slide, .route-slide-grid .route-stops {
+  background: #fff !important;
+  border: 0 !important;
+  border-radius: 22px;
+  box-shadow: var(--shadow-card);
+}
+.route-slide-grid { gap: 24px; }
+.route-slide .sec-head h2, .route-slide .route-stops h3, .route-slide .stops h3 { color: var(--ink) !important; }
+.route-slide .sec-head p, .route-slide .route-stops p, .route-slide .stops p { color: var(--ink-soft) !important; }
+.route-slide .eyebrow, .route-slide .route-stops b, .route-slide .stops b, .route-time { color: #f5583e !important; }
+.route-stops li::before { background: #fff; border-color: #f5583e; }
+.route-stops::before { background: repeating-linear-gradient(180deg, #f5583e 0 7px, transparent 7px 14px) !important; }
+.route-stops li, .route-slide .route-stops li { border-bottom-color: var(--line) !important; }
+
+/* Langkah pemesanan: nomor koral */
+.step {
+  background: #fff !important;
+  border: 0 !important;
+  border-radius: 18px !important;
+  box-shadow: var(--shadow-card);
+  padding: 20px !important;
+}
+.step::before { color: #f5583e !important; font-family: var(--sans); font-weight: 800 !important; }
+.step h3 { color: var(--ink) !important; }
+.step p { color: var(--ink-soft); }
+
+/* FAQ: kartu akordion */
+.faq details, .faq .qa {
+  background: #fff;
+  border-radius: 16px;
+  padding: 0 18px !important;
+  margin-bottom: 10px;
+  border-bottom: 0 !important;
+  box-shadow: 0 6px 18px rgba(12, 59, 71, .05);
+}
+.faq summary { color: var(--ink) !important; font-weight: 700; font-size: 1.02rem; }
+.faq details p { color: var(--ink-soft); }
+
+/* Ajakan akhir & footer */
+.cta {
+  background: #0c3b47 !important;
+  color: #fff !important;
+  border-radius: 24px;
+  margin: 8px 16px 24px;
+  padding: 28px 22px !important;
+  box-shadow: var(--shadow-card);
+}
+.cta h2, .cta h3, .cta p { color: #fff !important; }
+.cta .eyebrow { color: #ffb394 !important; }
+.foot { color: #5d7278; }
+.foot a { color: var(--ink); }
+
+/* Panel detail paket (quick view) */
+.panel { background: var(--deep) !important; color: var(--ink) !important; }
+.panel .p-body h2 { color: var(--ink) !important; font-family: var(--sans) !important; font-style: normal !important; }
+.panel .p-sub { color: var(--ink-soft) !important; }
+.p-close {
+  background: #fff !important;
+  color: var(--ink) !important;
+  border: 0 !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .18);
+}
+.panel .spec, .panel .row, .panel .itin, .panel .warn, .panel .inote, .panel .note {
+  background: #fff !important;
+  border-color: var(--line) !important;
+  color: var(--ink-soft) !important;
+  border-radius: 16px;
+}
+.panel .warn { background: #fff7ea !important; color: #6b4a1f !important; }
+.panel .price strong { font-size: 1.6rem; }
+
+/* ---------------------------------------------------------
+   TEMA CERAH — penimpaan lanjutan (menutup warna langsung
+   dari lapisan lama: tombol biru, blok gelap tentang/rute)
+   --------------------------------------------------------- */
+:root { --display: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif !important; }
+
+.btn, .cari .btn, .kst-sticky, a.btn, .route-tabs button[aria-selected="true"] {
+  background-color: transparent !important;
+  background-image: linear-gradient(90deg, #ff7a4d, #f5475c) !important;
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 12px 26px rgba(245, 71, 92, .30) !important;
+}
+.btn.ghost {
+  background-image: none !important;
+  background-color: #fff !important;
+  color: var(--ink) !important;
+  border: 1.5px solid var(--ink) !important;
+  box-shadow: none !important;
+}
+
+section.rute, .rute, .route-slides, .route-slide-grid, .route-slide-grid > * {
+  background: transparent !important;
+}
+.route-slide, .route-slide + .route-slide, .route-stops {
+  background: #fff !important;
+  color: var(--ink-soft) !important;
+}
+.route-tabs button {
+  background: #fff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+}
+.route-tabs button[aria-selected="true"] {
+  background-color: var(--ink) !important;
+  background-image: none !important;
+  color: #fff !important;
+  border-color: var(--ink) !important;
+  box-shadow: none !important;
+}
+.route-swipe-hint { color: var(--ink-soft) !important; background: transparent !important; }
+
+.ab-card, .booking-next, .card, .acc, .warn, .callout {
+  background: #fff !important;
+  color: var(--ink-soft) !important;
+  border: 0 !important;
+  box-shadow: var(--shadow-card) !important;
+}
+.ab-card h3, .booking-next h3, .ab-card li b, .ab-card li strong { color: var(--ink) !important; }
+.ab-card .ck { background: #f5583e !important; color: #fff !important; }
+.booking-next { transform: none !important; border-radius: 22px !important; }
+.booking-next::after { display: none; }
+
+.od, .od h2, .od p { background: var(--deep) !important; color: var(--ink) !important; }
+.od .btn { color: #fff !important; }
+.kst-sticky {
+  min-height: 56px;
+}
+html, body { background-color: #fbf7f0 !important; background-image: none !important; }
+.foot { background: #0c3b47 !important; color: #cfe0e3 !important; }
+.foot a, .foot p, .foot span { color: #cfe0e3 !important; }
+.mnav { background: #0c3b47 !important; }
+/* Judul tidak miring, tidak kapital (menutup aturan lama yang lebih spesifik) */
+.card h3, .stops h3, .route-stops h3, .ab-card h3, .booking-next h3, .od h2, .p-body h2, .p-body h3,
+.sec-head h2, .route-slide .sec-head h2, .logo, .eyebrow, .tag, .hero h1 em, .hero h1 span, h1 em, h2 em, .callout b {
+  font-style: normal !important;
+  text-transform: none !important;
+}
+.eyebrow, .tag { text-transform: uppercase !important; letter-spacing: .08em !important; }
+.route-stops h3 { font-size: 1.12rem; font-weight: 800; color: var(--ink) !important; }
+.route-stops b { color: #f5583e !important; }
+/* Teks pada latar terang: pastikan terbaca */
+#tentang p, #tentang li, #tentang span, #tentang small, .ab-text p, .ab-text li,
+.ab-card *, .booking-next p, .booking-next li, .booking-next span, .booking-next b {
+  color: var(--ink-soft) !important;
+}
+#tentang h2, #tentang h3, .ab-card h3, .booking-next h3, .booking-next b { color: var(--ink) !important; }
+.facts b, .ab-facts b, #tentang .facts b { color: var(--ink) !important; }
+#tentang .facts span, .ab-facts span { color: var(--ink-soft) !important; }
+.ab-card li b, .ab-card li strong { color: var(--ink) !important; }
+.booking-next .eyebrow { color: #f5583e !important; }
+
+/* FAQ: baris akordion tetap lapang */
+.faq details { padding: 14px 18px !important; }
+.faq summary { font-style: normal !important; font-family: var(--sans) !important; font-weight: 700 !important; color: var(--ink) !important; }
+
+/* Nomor langkah tidak miring */
+.step::before, .step h3, .steps .step b { font-style: normal !important; }
+
+/* Tombol di CTA: koral, bukan hijau */
+.cta .btn, .cta a.btn, .cta .btn[href] {
+  background-color: transparent !important;
+  background-image: linear-gradient(90deg, #ff7a4d, #f5475c) !important;
+  color: #fff !important;
+}
+
+/* Panel detail paket: bar pemesanan putih, tombol koral */
+.panel .book {
+  background: #fff !important;
+  border-top: 1px solid var(--line) !important;
+  box-shadow: 0 -12px 30px rgba(12, 59, 71, .10) !important;
+  color: var(--ink) !important;
+}
+.panel .book .price small, .panel .book .price em { color: var(--ink-soft) !important; font-style: normal; }
+.panel .book .price strong { color: var(--ink) !important; font-family: var(--sans) !important; font-weight: 800 !important; }
+.panel .book .price del { color: #9aa7ab !important; }
+.panel .dph { background: #f5f2ec !important; border: 1px solid var(--line) !important; border-radius: 14px !important; }
+.panel .dph span { color: var(--ink-soft) !important; }
+#p-wa, #p-order, .panel .book .btn {
+  background-color: transparent !important;
+  background-image: linear-gradient(90deg, #ff7a4d, #f5475c) !important;
+  color: #fff !important;
+}
+.panel p.desc, .p-body p.desc, .p-sub { color: var(--ink-soft) !important; }
+.p-body .eyebrow { color: #f5583e !important; }
+
+/* Formulir hero: tombol koral, label tanggal tidak bertumpuk dengan input native */
+#cari .btn, .hero .cari .btn, form#cari button.btn {
+  background-color: transparent !important;
+  background-image: linear-gradient(90deg, #ff7a4d, #f5475c) !important;
+  color: #fff !important;
+  box-shadow: 0 12px 26px rgba(245, 71, 92, .30) !important;
+}
+#cari .dph span, .cari .dph span { display: none !important; }
+.facts b, .hero .facts b { font-style: normal !important; }
+
+/* =========================================================
+   PANEL DETAIL PAKET — terang, terbaca, bar pesan selalu terlihat
+   ========================================================= */
+/* Teks isi panel: gelap di latar putih/krem */
+.panel .scroll :where(*:not(.p-hero, .p-hero *, figure, figure *, svg, svg *)) {
+  color: var(--ink-soft) !important;
+  background-color: transparent !important;
+}
+.panel .scroll :is(h1, h2, h3, h4, h5, b, strong, summary, dt) {
+  color: var(--ink) !important;
+  font-style: normal !important;
+  text-transform: none !important;
+}
+.panel .scroll h3 { font-size: 1.2rem; font-weight: 800; }
+/* Kartu putih */
+.panel .scroll .specs > *, .panel .scroll .spec, .panel .scroll .callout, .panel .scroll .inote,
+.panel .scroll details, .panel .scroll .acc, .panel .scroll .qa {
+  background-color: #fff !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 22px rgba(12, 59, 71, .07) !important;
+  border: 0 !important;
+}
+.panel .scroll details summary { padding: 16px 18px !important; background: #fff !important; }
+.panel .scroll details[open] > :not(summary) { padding: 0 18px 14px; }
+.panel .scroll .warn, .panel .scroll .warn * { background-color: #fff7ea !important; color: #6b4a1f !important; }
+.panel .scroll .warn { border-radius: 18px !important; }
+/* Label chip pada kartu ringkasan */
+.panel .scroll .specs small, .panel .scroll .spec small {
+  display: inline-block;
+  background: #0c3b47 !important;
+  color: #fff !important;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.panel .scroll .specs b, .panel .scroll .spec b { color: var(--ink) !important; font-size: 1.05rem; line-height: 1.4; }
+.panel .scroll .specs > *, .panel .scroll .spec { padding: 16px !important; }
+/* Timeline & catatan */
+.panel .scroll li, .panel .scroll li * { color: var(--ink-soft) !important; }
+.panel .scroll .itin li b, .panel .scroll .itin b { color: #1d6fd1 !important; }
+.panel .scroll .callout, .panel .scroll .callout * { color: var(--ink-soft) !important; }
+.panel .scroll .callout b, .panel .scroll .callout strong { color: var(--ink) !important; }
+.panel .scroll .qa summary { color: var(--ink) !important; font-weight: 700; }
+.panel .scroll .qa[open] p { color: var(--ink-soft) !important; }
+
+/* Bar pemesanan: input tanggal putih, harga terbaca */
+#p-from, #p-unit, .book .price small, .book .price em { color: var(--ink-soft) !important; }
+#p-old-price, .book .price del { color: #9aa7ab !important; }
+#p-price, .book .price strong { color: var(--ink) !important; }
+#p-date, .book input[type=date] {
+  background: #fff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--line) !important;
+  color-scheme: light !important;
+}
+#p-dph span, .panel .dph span { color: var(--ink-soft) !important; }
+.panel .book {
+  background: #fff !important;
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+}
+
+/* Ponsel: panel jadi bottom sheet yang menempel di tepi bawah layar */
+@media (max-width: 700px) {
+  .panel {
+    left: 0 !important;
+    right: 0 !important;
+    top: auto !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: min(90dvh, 100%) !important;
+    max-height: 90dvh !important;
+    border-radius: 24px 24px 0 0 !important;
+    transform: translateY(0) !important;
+  }
+  .panel:not(.on) { transform: translateY(105%) !important; }
+  .panel.on { transform: translateY(0) !important; }
+}
+#p-dph span, .panel .dph span, .book .dph span { display: none !important; }
+
+/* =========================================================
+   PERBAIKAN v3: status sentuh kartu, tab rute, tombol pesan
+   ========================================================= */
+/* 1. Kartu: tidak berubah gelap setelah disentuh (hover yang menempel di ponsel) */
+.card, .card:hover, .card:focus, .card:active, .card:focus-within,
+.card:hover .body, .card:active .body, .card .body {
+  background: #fff !important;
+  background-color: #fff !important;
+  background-image: none !important;
+  border-color: transparent !important;
+}
+.card:hover, .card:active { transform: none !important; }
+@media (hover: hover) and (pointer: fine) {
+  .card:hover { transform: translateY(-3px) !important; box-shadow: 0 22px 44px rgba(12, 59, 71, .16) !important; }
+}
+.card:focus-visible { outline: 3px solid rgba(245, 88, 62, .45); outline-offset: 3px; }
+.card *, .card:hover * { -webkit-tap-highlight-color: transparent; }
+
+/* 2. Tab rute: teks utuh, bisa digeser ke samping */
+.route-tabs, .route-tabs[style] {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  gap: 10px !important;
+  margin: 0 0 22px !important;
+  padding: 4px 2px 8px !important;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.route-tabs::-webkit-scrollbar { display: none; }
+.route-tabs button {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  padding: 12px 22px !important;
+  min-height: 46px !important;
+  font-size: .95rem !important;
+  line-height: 1.2 !important;
+  border-radius: 999px !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+/* Kartu rute: teks tidak menempel ke tepi */
+.route-slide { padding: 22px 20px !important; }
+
+/* 3. Tombol pesan mengambang: selalu terlihat di kanan bawah */
+.kst-sticky {
+  position: fixed !important;
+  left: auto !important;
+  right: 16px !important;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+  top: auto !important;
+  width: 62px !important;
+  height: 62px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  display: inline-flex !important;
+  z-index: 40 !important;
+  box-shadow: 0 14px 34px rgba(245, 71, 92, .42) !important;
+}
+body.lock .kst-sticky, .mnav.on ~ .kst-sticky { display: none !important; }
+.route-tabs button:hover, .route-tabs button:focus { background: #fff !important; color: var(--ink) !important; }
+.route-tabs button[aria-selected="true"], .route-tabs button[aria-selected="true"]:hover, .route-tabs button[aria-selected="true"]:focus {
+  background-color: var(--ink) !important; color: #fff !important; background-image: none !important;
+}
+footer.foot { padding-bottom: 96px !important; }
+
+/* =========================================================
+   LOGO MEREK + KETERBACAAN TEKS (v4)
+   ========================================================= */
+.logo { display: inline-flex; align-items: center; }
+.logo .brand-logo {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-width: 160px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 4px 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .18);
+  object-fit: contain;
+}
+footer.foot .logo .brand-logo { height: 66px; }
+
+/* Harga di kartu: gelap, tidak transparan (menutup gradient/putih lama) */
+.card .price strong, .card .price strong *, .meta .price strong, .price strong, .price strong b,
+.card .body .price strong, .card strong, .card b {
+  color: var(--ink) !important;
+  -webkit-text-fill-color: var(--ink) !important;
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  opacity: 1 !important;
+}
+.card .price small, .card .price em, .card .price span, .card small, .card em,
+.card .where, .meta .where, .card .body small, .card .body em {
+  color: var(--ink-soft) !important;
+  -webkit-text-fill-color: var(--ink-soft) !important;
+}
+.card .price .price-old, .card .price del, .price .price-old, .meta .price .price-old {
+  color: #8a989c !important; -webkit-text-fill-color: #8a989c !important;
+}
+p.note, .note, .panel .note, .panel .inote, p.inote, .accb p.inote, .panel p.inote {
+  color: var(--ink-soft) !important;
+  -webkit-text-fill-color: var(--ink-soft) !important;
+  opacity: 1 !important;
+}
+.card .tag, .card .tag * { -webkit-text-fill-color: currentColor; }
 
 
-/* Floating contact bubble — latest compact multilingual treatment */
-.kst-sticky{position:relative;overflow:visible!important}
-.kst-bubble{position:absolute;right:calc(100% + 10px);top:50%;transform:translate(12px,-50%) scale(.55);transform-origin:right center;background:#fff;color:#1a1a1a;font:600 .72rem/1.3 var(--sans);padding:8px 11px;border-radius:12px 12px 3px 12px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.06);opacity:0;pointer-events:none;z-index:2;letter-spacing:.01em;transition:opacity .35s cubic-bezier(.22,1,.36,1),transform .45s cubic-bezier(.22,1,.36,1)}
-.kst-bubble::after{content:"";position:absolute;right:-5px;top:50%;width:10px;height:10px;background:#fff;transform:translateY(-50%) rotate(45deg);border-radius:1.5px;box-shadow:2px 2px 4px rgba(0,0,0,.05)}
-.kst-sticky.show-bubble .kst-bubble{opacity:1;transform:translate(0,-50%) scale(1)}
-.kst-sticky:hover .kst-bubble{opacity:1;transform:translate(0,-50%) scale(1.04)}
-@media(max-width:480px){.kst-bubble{right:calc(100% + 8px);top:50%;transform:translate(10px,-50%) scale(.5);font-size:.68rem;padding:7px 10px;border-radius:11px 11px 3px 11px;max-width:none;white-space:nowrap;text-align:left}.kst-bubble::after{right:-5px;top:50%;left:auto;bottom:auto;transform:translateY(-50%) rotate(45deg)}.kst-sticky.show-bubble .kst-bubble,.kst-sticky:hover .kst-bubble{transform:translate(0,-50%) scale(1)}}
-html[lang="ar"] .kst-bubble{right:auto;left:calc(100% + 10px);border-radius:12px 12px 12px 3px;transform:translate(-12px,-50%) scale(.55);transform-origin:left center}
-html[lang="ar"] .kst-bubble::after{right:auto;left:-5px}
-html[lang="ar"] .kst-sticky.show-bubble .kst-bubble,html[lang="ar"] .kst-sticky:hover .kst-bubble{transform:translate(0,-50%) scale(1)}
-@media(max-width:480px){html[lang="ar"] .kst-bubble{left:calc(100% + 8px);transform:translate(-10px,-50%) scale(.5)}}
-@media(prefers-reduced-motion:reduce){.kst-bubble{transition:none!important}}
+/* =========================================================
+   KST PROFESSIONAL THEME 2026
+   Deep ocean · Sunset coral · Warm cream
+   Unifies color, type, motion. Append-only; overrides older layers.
+   ========================================================= */
+
+:root {
+  /* Brand */
+  --kst-deep: #061820;
+  --kst-navy: #0a2430;
+  --kst-navy-2: #123240;
+  --kst-ink: #0c2f3a;
+  --kst-ink-soft: #4a6068;
+  --kst-muted: #6b7f86;
+
+  /* Surfaces */
+  --kst-cream: #faf6f0;
+  --kst-cream-2: #f3ebe0;
+  --kst-paper: #ffffff;
+  --kst-line: #e8dfd2;
+  --kst-line-soft: rgba(12, 47, 58, 0.08);
+
+  /* Accent — sunset coral (matches hero & CTA) */
+  --kst-coral: #f25c45;
+  --kst-coral-2: #ff7a55;
+  --kst-coral-deep: #d94832;
+  --kst-coral-grad: linear-gradient(135deg, #ff7a55 0%, #f25c45 55%, #e8453a 100%);
+  --kst-coral-soft: rgba(242, 92, 69, 0.12);
+  --kst-coral-glow: rgba(242, 92, 69, 0.38);
+
+  /* Sea (secondary) */
+  --kst-sea: #1a8f72;
+  --kst-sea-deep: #147a61;
+  --kst-wa: #25d366;
+  --kst-wa-deep: #1ebe57;
+
+  /* Gold accent for small labels */
+  --kst-gold: #c9a45c;
+  --kst-gold-2: #e2c78f;
+
+  /* Elevation */
+  --kst-shadow-sm: 0 4px 14px rgba(6, 24, 32, 0.06);
+  --kst-shadow: 0 12px 32px rgba(6, 24, 32, 0.10);
+  --kst-shadow-lg: 0 22px 56px rgba(6, 24, 32, 0.16);
+  --kst-shadow-coral: 0 14px 36px var(--kst-coral-glow);
+
+  /* Motion */
+  --kst-ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --kst-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --kst-dur: 0.45s;
+  --kst-dur-fast: 0.22s;
+
+  /* Map legacy tokens → unified brand (light content sections) */
+  --pink: #f25c45;
+  --pink2: #ff7a55;
+  --gold: #f25c45;
+  --gold2: #ff8a5c;
+  --coral-grad: var(--kst-coral-grad);
+  --ink: #0c2f3a;
+  --ink-soft: #4a6068;
+  --deep: #faf6f0;
+  --bay: #ffffff;
+  --bay2: #f3ebe0;
+  --sand: #ffffff;
+  --navy: #0a2430;
+  --navy2: #123240;
+  --ivory: #faf6f0;
+  --stone: #f3ebe0;
+  --muted: #6b7f86;
+  --line: #e8dfd2;
+  --sea: #1a8f72;
+  --sea-deep: #147a61;
+  --shadow-card: var(--kst-shadow);
+  --shadow-soft: var(--kst-shadow-lg);
+}
+
+/* ---------- Base ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  background: var(--kst-cream) !important;
+  color: var(--kst-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Header ---------- */
+header.top {
+  background: rgba(6, 24, 32, 0.55) !important;
+  backdrop-filter: blur(16px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.2) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  transition: background var(--kst-dur) var(--kst-ease),
+              box-shadow var(--kst-dur) var(--kst-ease),
+              border-color var(--kst-dur) var(--kst-ease) !important;
+}
+body.scrolled header.top {
+  background: rgba(6, 24, 32, 0.92) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+nav.menu a {
+  color: rgba(255, 255, 255, 0.88) !important;
+  transition: color var(--kst-dur-fast) ease !important;
+}
+nav.menu a:hover,
+nav.menu a:focus-visible {
+  color: #fff !important;
+}
+.lang summary {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 999px !important;
+  transition: background var(--kst-dur-fast) ease !important;
+}
+.lang summary:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+}
+.hero h1 em,
+.hero h1 .accent,
+.hero .eyebrow,
+.hero-cta-note strong {
+  color: #ff8a6a !important;
+  -webkit-text-fill-color: #ff8a6a !important;
+}
+.hero .lead {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+.facts div b {
+  color: #fff !important;
+}
+.facts div span {
+  color: rgba(255, 255, 255, 0.62) !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+/* Search card */
+.cari {
+  background: rgba(255, 255, 255, 0.97) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.28) !important;
+  backdrop-filter: blur(12px);
+}
+.cari label {
+  color: var(--kst-muted) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.cari input,
+.cari select {
+  color: var(--kst-ink) !important;
+  border-radius: 12px !important;
+}
+.cari .btn {
+  background: var(--kst-coral-grad) !important;
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  box-shadow: var(--kst-shadow-coral) !important;
+  transition: transform var(--kst-dur-fast) var(--kst-ease),
+              box-shadow var(--kst-dur-fast) ease,
+              filter var(--kst-dur-fast) ease !important;
+}
+.cari .btn:hover {
+  transform: translateY(-2px) !important;
+  filter: brightness(1.04);
+  box-shadow: 0 18px 40px var(--kst-coral-glow) !important;
+}
+.cari .btn:active {
+  transform: translateY(0) !important;
+}
+
+/* ---------- Buttons (global) ---------- */
+.btn,
+button.btn,
+a.btn {
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em !important;
+  text-transform: none !important;
+  transition: transform var(--kst-dur-fast) var(--kst-ease),
+              box-shadow var(--kst-dur-fast) ease,
+              background var(--kst-dur-fast) ease,
+              filter var(--kst-dur-fast) ease !important;
+}
+.btn:not([data-wa]):not(.ghost):not(.quick-view):not(.full-detail),
+.cari .btn,
+#p-book,
+.od .btn-primary,
+button[type="submit"].btn {
+  background: var(--kst-coral-grad) !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: 0 10px 28px var(--kst-coral-glow) !important;
+}
+.btn:not([data-wa]):not(.ghost):hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+a.btn[data-wa],
+#p-wa,
+#o-wa {
+  background: var(--kst-wa) !important;
+  color: #fff !important;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.35) !important;
+}
+a.btn[data-wa]:hover,
+#p-wa:hover,
+#o-wa:hover {
+  background: var(--kst-wa-deep) !important;
+  transform: translateY(-2px);
+}
+
+/* ---------- Sections ---------- */
+.sec-head .eyebrow,
+.eyebrow {
+  color: var(--kst-coral) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  font-size: 0.75rem !important;
+}
+.sec-head h2 {
+  color: var(--kst-ink) !important;
+  letter-spacing: -0.02em;
+}
+.ab-text p,
+.about p {
+  color: var(--kst-ink-soft) !important;
+}
+.ab-card {
+  background: var(--kst-paper) !important;
+  border: 1px solid var(--kst-line) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--kst-shadow-sm) !important;
+}
+.ab-card .ck {
+  background: var(--kst-coral) !important;
+  color: #fff !important;
+}
+
+/* ---------- Package cards ---------- */
+.card {
+  background: var(--kst-paper) !important;
+  border: 1px solid var(--kst-line-soft) !important;
+  border-radius: 22px !important;
+  box-shadow: var(--kst-shadow) !important;
+  overflow: hidden;
+  transition: transform var(--kst-dur) var(--kst-ease),
+              box-shadow var(--kst-dur) var(--kst-ease) !important;
+}
+.card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: var(--kst-shadow-lg) !important;
+  background: var(--kst-paper) !important; /* prevent stuck dark hover on touch */
+}
+.card .thumb {
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+.card .thumb img {
+  transition: transform 0.7s var(--kst-ease-out) !important;
+}
+.card:hover .thumb img {
+  transform: scale(1.04);
+}
+.card .tag {
+  background: rgba(6, 24, 32, 0.78) !important;
+  color: #fff !important;
+  backdrop-filter: blur(8px);
+  border-radius: 999px !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.06em;
+  font-weight: 700 !important;
+}
+.card h3,
+.card .body h3 {
+  color: var(--kst-ink) !important;
+  font-weight: 700 !important;
+}
+.card .where,
+.card .body .where {
+  color: var(--kst-muted) !important;
+}
+.card .price strong,
+.meta .price strong {
+  color: var(--kst-ink) !important;
+  -webkit-text-fill-color: var(--kst-ink) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em;
+}
+.card .price small {
+  color: var(--kst-muted) !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.card .quick-view,
+.card .full-detail {
+  border-radius: 999px !important;
+  border: 1.5px solid var(--kst-line) !important;
+  background: transparent !important;
+  color: var(--kst-ink) !important;
+  font-weight: 600 !important;
+  transition: background var(--kst-dur-fast) ease,
+              border-color var(--kst-dur-fast) ease,
+              color var(--kst-dur-fast) ease !important;
+}
+.card .quick-view:hover,
+.card .full-detail:hover {
+  background: var(--kst-ink) !important;
+  border-color: var(--kst-ink) !important;
+  color: #fff !important;
+}
+
+/* ---------- Route / timeline ---------- */
+.rute {
+  background: var(--kst-navy) !important;
+  color: #eef5f7 !important;
+}
+.rute .sec-head h2,
+.rute .sec-head .eyebrow + h2 {
+  color: #fff !important;
+}
+.rute .sec-head .eyebrow {
+  color: var(--kst-gold-2) !important;
+}
+.route-tabs button {
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  border-radius: 999px !important;
+  transition: background var(--kst-dur-fast) ease,
+              color var(--kst-dur-fast) ease,
+              border-color var(--kst-dur-fast) ease !important;
+}
+.route-tabs button:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+}
+.route-tabs button[aria-selected="true"] {
+  background: #fff !important;
+  color: var(--kst-ink) !important;
+  border-color: #fff !important;
+}
+.route-stops::before,
+.stops::before {
+  background: repeating-linear-gradient(
+    180deg,
+    var(--kst-coral) 0 6px,
+    transparent 6px 12px
+  ) !important;
+}
+.route-stops li::before,
+.stops li::before {
+  background: var(--kst-navy) !important;
+  border: 2px solid var(--kst-coral) !important;
+  box-shadow: 0 0 0 3px rgba(242, 92, 69, 0.15);
+}
+.route-stops h3,
+.stops h3 {
+  color: #f7f5ef !important;
+}
+.route-stops p,
+.stops p {
+  color: rgba(220, 230, 232, 0.85) !important;
+}
+.route-stops::after,
+.stops::after {
+  background: var(--kst-coral) !important;
+  box-shadow: 0 0 16px 4px var(--kst-coral-glow) !important;
+}
+
+/* ---------- Steps / booking ---------- */
+.step h3 {
+  color: var(--kst-ink) !important;
+}
+.booking-next {
+  background: var(--kst-cream-2) !important;
+  border: 1px solid var(--kst-line) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--kst-shadow-sm) !important;
+}
+
+/* ---------- FAQ ---------- */
+.faq details {
+  border-bottom: 1px solid var(--kst-line) !important;
+}
+.faq summary {
+  color: var(--kst-ink) !important;
+  font-weight: 600 !important;
+}
+.faq summary::after {
+  color: var(--kst-coral) !important;
+}
+.faq details[open] summary {
+  color: var(--kst-coral-deep) !important;
+}
+
+/* ---------- CTA band ---------- */
+.cta {
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 120%, rgba(242, 92, 69, 0.22), transparent 55%),
+    var(--kst-navy) !important;
+}
+.cta h2 {
+  color: #fff !important;
+}
+.cta p {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+/* ---------- Footer ---------- */
+footer.foot {
+  background: #040e14 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+footer.foot a {
+  color: rgba(255, 255, 255, 0.8) !important;
+  transition: color var(--kst-dur-fast) ease;
+}
+footer.foot a:hover {
+  color: #fff !important;
+}
+
+/* ---------- Dialog / order form ---------- */
+dialog.od {
+  background: var(--kst-paper) !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  box-shadow: var(--kst-shadow-lg) !important;
+  color: var(--kst-ink) !important;
+}
+dialog.od::backdrop {
+  background: rgba(6, 24, 32, 0.72) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.od input,
+.od select,
+.od textarea {
+  border: 1px solid var(--kst-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  color: var(--kst-ink) !important;
+  transition: border-color var(--kst-dur-fast) ease,
+              box-shadow var(--kst-dur-fast) ease !important;
+}
+.od input:focus,
+.od select:focus,
+.od textarea:focus {
+  border-color: var(--kst-coral) !important;
+  box-shadow: 0 0 0 3px var(--kst-coral-soft) !important;
+  outline: none !important;
+}
+
+/* ---------- Sticky WhatsApp / order button ---------- */
+.kst-sticky {
+  background: var(--kst-coral-grad) !important;
+  color: #fff !important;
+  box-shadow: var(--kst-shadow-coral) !important;
+  border: 0 !important;
+  transition: transform var(--kst-dur-fast) var(--kst-ease),
+              box-shadow var(--kst-dur-fast) ease !important;
+  animation: kst-pulse-coral 2.8s ease-out infinite !important;
+}
+.kst-sticky:hover {
+  transform: scale(1.06) !important;
+  box-shadow: 0 18px 40px var(--kst-coral-glow) !important;
+}
+.kst-sticky svg {
+  stroke: #fff !important;
+  color: #fff !important;
+}
+@keyframes kst-pulse-coral {
+  0% {
+    box-shadow: 0 14px 34px var(--kst-coral-glow), 0 0 0 0 rgba(242, 92, 69, 0.45);
+  }
+  70%, 100% {
+    box-shadow: 0 14px 34px var(--kst-coral-glow), 0 0 0 18px rgba(242, 92, 69, 0);
+  }
+}
+
+/* Floating chat (bottom-right coral) */
+a[href*="wa.me"].float,
+.wa-float,
+.chat-float {
+  background: var(--kst-wa) !important;
+}
+
+/* ---------- Scroll reveal (refined) ---------- */
+.kst-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.7s var(--kst-ease-out),
+    transform 0.7s var(--kst-ease-out);
+  transition-delay: var(--d, 0s);
+}
+.kst-reveal.kst-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Hero entrance ---------- */
+.hero .eyebrow { animation-delay: 0.05s; }
+.hero h1 { animation-delay: 0.12s; }
+.hero .lead { animation-delay: 0.22s; }
+.facts { animation-delay: 0.32s; }
+.hero-cta-note { animation-delay: 0.4s; }
+.cari { animation-delay: 0.48s; }
+
+@keyframes kst-rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Route step animations — slightly softer */
+@keyframes kst-step {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes kst-dot {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes kst-sail {
+  0% { top: 6px; opacity: 0; }
+  15% { opacity: 0.85; }
+  85% { opacity: 0.85; }
+  100% { top: calc(100% - 16px); opacity: 0; }
+}
+
+/* Dialog open */
+@keyframes kst-pop {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Focus accessibility ---------- */
+:focus-visible {
+  outline: 3px solid var(--kst-coral-2) !important;
+  outline-offset: 3px !important;
+}
+.cari .btn:focus-visible,
+.kst-sticky:focus-visible {
+  outline-color: #fff !important;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .kst-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .card:hover .thumb img {
+    transform: none !important;
+  }
+  .kst-sticky {
+    animation: none !important;
+  }
+}
+
+/* ---------- Mobile polish ---------- */
+@media (max-width: 720px) {
+  .card:hover {
+    transform: none !important; /* avoid sticky hover on touch */
+  }
+  .cari {
+    border-radius: 18px !important;
+  }
+  .cari .btn {
+    width: 100%;
+    min-height: 52px !important;
+  }
+  .kst-sticky {
+    width: 58px !important;
+    height: 58px !important;
+    right: 14px !important;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+  .sec-head h2 {
+    font-size: clamp(1.55rem, 6.5vw, 2rem) !important;
+  }
+}
+
+/* ---------- Selection ---------- */
+::selection {
+  background: rgba(242, 92, 69, 0.22);
+  color: var(--kst-ink);
+}
 
 
-/* LUXURY HYBRID: glass navigation, editorial bento cards and subtle depth */
-:root{--kst-glass:rgba(7,25,35,.58);--kst-glass-line:rgba(232,207,154,.24);--kst-radius:26px}
-.top{position:sticky;top:0;z-index:80;background:rgba(4,21,29,.2);border-bottom:1px solid transparent;transition:background .3s ease,border-color .3s ease,backdrop-filter .3s ease}
-body.scrolled .top{background:rgba(4,21,29,.78);border-bottom-color:var(--kst-glass-line);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:0 12px 34px rgba(0,0,0,.16)}
-.top .wrap{min-height:76px}
-.lang summary,.nav-toggle{border:1px solid var(--kst-glass-line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.hero{position:relative;isolation:isolate;overflow:hidden;background-position:center calc(55% + var(--kst-parallax,0px));background-size:cover}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 78% 30%,rgba(232,207,154,.15),transparent 34%),linear-gradient(115deg,rgba(4,21,29,.18),transparent 52%)}
-.hero .wrap{position:relative;z-index:1}.hero h1{max-width:12ch}.hero .lead{max-width:48ch}
-.cari,.booking-next{background:rgba(250,248,242,.94);-webkit-backdrop-filter:blur(18px) saturate(135%);backdrop-filter:blur(18px) saturate(135%);border:1px solid rgba(255,255,255,.68)}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(210px,auto);gap:18px;align-items:stretch}
-.card{position:relative;min-width:0;display:flex;flex-direction:column;border-radius:var(--kst-radius);overflow:hidden;transform-style:preserve-3d;will-change:transform;transition:transform .35s cubic-bezier(.2,.75,.25,1),box-shadow .35s ease,border-color .35s ease}
-.card:nth-child(1){grid-column:span 2;grid-row:span 2}
-.card:nth-child(2),.card:nth-child(3),.card:nth-child(4){grid-column:span 2}
-.card .thumb{flex:1;min-height:190px;overflow:hidden}.card:nth-child(1) .thumb{min-height:300px}
-.card .thumb img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.card:hover .thumb img{transform:scale(1.055)}
-.card .body{position:relative;z-index:1;background:#fbf8f1}
-.card h3,.sec-head h2,.ab-text h2,.cta h2{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.025em}
-.card:focus-within{outline:2px solid var(--gold2);outline-offset:3px}
-.rute,.cta{position:relative;isolation:isolate}
-.rute::before,.cta::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 88% 10%,rgba(201,164,92,.10),transparent 34%)}
-.route-slides,.ab-card,.faq details{border-radius:var(--kst-radius)}
-.kst-sticky{border-radius:50%;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:14px}.card:nth-child(1){grid-column:span 2;grid-row:auto}.card:nth-child(n+2){grid-column:span 1}.card:nth-child(1) .thumb{min-height:250px}}
-@media(max-width:560px){.top .wrap{width:calc(100% - 28px);min-height:66px}.hero{background-position:center calc(52% + var(--kst-parallax,0px));padding-bottom:42px}.cards{grid-template-columns:1fr;gap:16px}.card:nth-child(n){grid-column:1;grid-row:auto}.card .thumb,.card:nth-child(1) .thumb{min-height:220px}.card .body{padding:17px 15px 15px}.cari{border-radius:20px}}
-@media(prefers-reduced-motion:reduce){.top,.card,.card .thumb img{transition:none!important}.hero{background-position:center 55%!important}}
+/* =========================================================
+   KST CONTRAST + FOOTER CONTACT FIX
+   Teks terbaca di semua section · Footer alamat/email/peta
+   ========================================================= */
+
+/* --- Tombol ghost (Batal) harus terlihat --- */
+.btn.ghost,
+button.btn.ghost,
+#o-cancel,
+#o-close {
+  background: transparent !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+  border: 1.5px solid var(--kst-line, #e8dfd2) !important;
+  box-shadow: none !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.btn.ghost:hover,
+#o-cancel:hover,
+#o-close:hover {
+  background: var(--kst-cream-2, #f3ebe0) !important;
+  border-color: var(--kst-muted, #6b7f86) !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+
+/* Dialog actions row */
+.o-act {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 8px;
+}
+.o-act .btn {
+  min-height: 48px !important;
+  padding: 12px 22px !important;
+  flex: 1 1 auto;
+}
+.o-act .btn.ghost {
+  flex: 0 0 auto;
+  min-width: 96px;
+}
+
+/* Dialog labels & title always dark on white */
+dialog.od,
+dialog.od h2,
+dialog.od label,
+dialog.od .o-boat,
+dialog.od p {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+dialog.od label {
+  color: var(--kst-muted, #6b7f86) !important;
+  -webkit-text-fill-color: var(--kst-muted, #6b7f86) !important;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Primary dialog button */
+#o-send,
+dialog.od .btn:not(.ghost):not([data-wa]) {
+  background: var(--kst-coral-grad, linear-gradient(135deg, #ff7a55, #f25c45)) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  border: 0 !important;
+}
+
+/* --- Rute: tab terlihat di latar terang maupun gelap --- */
+.route-tabs {
+  gap: 8px !important;
+}
+.route-tabs button {
+  background: #fff !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+  border: 1.5px solid var(--kst-line, #e8dfd2) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+  opacity: 1 !important;
+  font-weight: 600 !important;
+}
+.route-tabs button:hover {
+  background: var(--kst-cream-2, #f3ebe0) !important;
+  border-color: var(--kst-coral, #f25c45) !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.route-tabs button[aria-selected="true"] {
+  background: var(--kst-ink, #0c2f3a) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  border-color: var(--kst-ink, #0c2f3a) !important;
+}
+
+/* Jika section rute gelap, tab menyesuaikan */
+.rute {
+  background: var(--kst-cream, #faf6f0) !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.rute .sec-head h2,
+.rute .sec-head p,
+.rute .route-slide .sec-head h2 {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.rute .sec-head .eyebrow {
+  color: var(--kst-coral, #f25c45) !important;
+}
+.rute .route-slide,
+.rute .route-slide-grid {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+/* Timeline di latar terang */
+.route-stops h3,
+.stops h3 {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.route-stops p,
+.stops p {
+  color: var(--kst-ink-soft, #4a6068) !important;
+  -webkit-text-fill-color: var(--kst-ink-soft, #4a6068) !important;
+}
+.route-stops li::before,
+.stops li::before {
+  background: #fff !important;
+  border: 2px solid var(--kst-coral, #f25c45) !important;
+}
+.route-stops::before,
+.stops::before {
+  background: repeating-linear-gradient(
+    180deg,
+    var(--kst-coral, #f25c45) 0 6px,
+    transparent 6px 12px
+  ) !important;
+}
+
+/* Kartu isi rute */
+.route-slide {
+  background: #fff !important;
+  border-radius: 20px !important;
+  border: 1px solid var(--kst-line, #e8dfd2) !important;
+  box-shadow: 0 8px 24px rgba(6, 24, 32, 0.06) !important;
+  padding: 22px !important;
+}
+
+/* --- Section konten umum: teks gelap di latar terang --- */
+section:not(.hero):not(.cta) h2,
+section:not(.hero):not(.cta) h3,
+.about h2,
+.ab-text h2,
+.paket h2,
+.cara h2,
+.faq h2 {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+section:not(.hero):not(.cta) p,
+.about p,
+.ab-text p,
+.step p,
+.faq p,
+.note,
+.inote {
+  color: var(--kst-ink-soft, #4a6068) !important;
+  -webkit-text-fill-color: var(--kst-ink-soft, #4a6068) !important;
+  opacity: 1 !important;
+}
+
+/* Step cards */
+.step,
+.steps .step {
+  background: #fff !important;
+  border: 1px solid var(--kst-line, #e8dfd2) !important;
+  border-radius: 18px !important;
+}
+.step h3,
+.step strong {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+
+/* Safety / info cards */
+.ab-card,
+.about-card,
+.info-card {
+  background: #fff !important;
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.ab-card h3,
+.ab-card strong {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.ab-card p {
+  color: var(--kst-ink-soft, #4a6068) !important;
+}
+
+/* FAQ di latar terang */
+.faq details,
+.faq summary {
+  color: var(--kst-ink, #0c2f3a) !important;
+  -webkit-text-fill-color: var(--kst-ink, #0c2f3a) !important;
+}
+.faq details p {
+  color: var(--kst-ink-soft, #4a6068) !important;
+}
+
+/* --- Footer kontak (dari kontak.json) --- */
+footer.foot {
+  background: #040e14 !important;
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+footer.foot .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 40px;
+  align-items: flex-start;
+}
+footer.foot p {
+  color: rgba(255, 255, 255, 0.72) !important;
+  line-height: 1.55;
+  margin: 0 0 6px;
+}
+footer.foot a {
+  color: #fff !important;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  transition: border-color 0.2s, color 0.2s;
+}
+footer.foot a:hover {
+  color: #ff8a6a !important;
+  border-bottom-color: #ff8a6a;
+}
+footer.foot #contact-info {
+  display: grid;
+  gap: 14px;
+  min-width: min(280px, 100%);
+}
+footer.foot #contact-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+footer.foot #contact-info p br + a,
+footer.foot #contact-info a {
+  display: inline;
+  font-weight: 600;
+  color: #fff !important;
+}
+footer.foot .copy {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Peta embed opsional di footer jika ada iframe */
+footer.foot .map-embed {
+  width: min(100%, 360px);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  aspect-ratio: 16 / 10;
+}
+footer.foot .map-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: grayscale(0.15) contrast(1.05);
+}
+
+/* CTA band: teks putih jelas */
+.cta h2,
+.cta p,
+.cta .wrap {
+  color: #fff !important;
+}
+.cta p {
+  color: rgba(255, 255, 255, 0.82) !important;
+}
+
+/* Panel detail paket (sidebar) */
+.panel,
+.panel .p-body,
+.panel h2,
+.panel h3 {
+  color: var(--kst-ink, #0c2f3a) !important;
+}
+.panel p,
+.panel li,
+.panel .note {
+  color: var(--kst-ink-soft, #4a6068) !important;
+}
+
+/* Mobile: footer stack */
+@media (max-width: 720px) {
+  footer.foot .row {
+    flex-direction: column;
+    gap: 22px;
+  }
+  footer.foot #contact-info {
+    min-width: 100%;
+  }
+  .o-act {
+    flex-direction: column-reverse;
+  }
+  .o-act .btn {
+    width: 100%;
+  }
+}
+
+/* ===== Speech bubble untuk tombol sticky (multi-bahasa) — premium ===== */
+.kst-sticky {
+  position: relative;
+  overflow: visible !important;
+}
+
+/* Bubble kecil, selalu di samping kiri tombol */
+.kst-bubble {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translate(12px, -50%) scale(0.55);
+  transform-origin: right center;
+  background: #fff;
+  color: #1a1a1a;
+  font: 600 0.72rem/1.3 var(--sans);
+  padding: 8px 11px;
+  border-radius: 12px 12px 3px 12px;
+  white-space: nowrap;
+  box-shadow:
+    0 4px 14px rgba(0,0,0,.14),
+    0 1px 3px rgba(0,0,0,.06);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  letter-spacing: 0.01em;
+  transition:
+    opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+/* panah kecil mengarah ke tombol */
+.kst-bubble::after {
+  content: "";
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  transform: translateY(-50%) rotate(45deg);
+  border-radius: 1.5px;
+  box-shadow: 2px 2px 4px rgba(0,0,0,.05);
+}
+
+/* tampilkan bubble — muncul dari arah tombol */
+.kst-sticky.show-bubble .kst-bubble {
+  opacity: 1;
+  transform: translate(0, -50%) scale(1);
+}
+
+/* hover: sedikit lebih hidup */
+.kst-sticky:hover .kst-bubble {
+  opacity: 1;
+  transform: translate(0, -50%) scale(1.04);
+  transition-duration: 0.25s;
+}
+
+/* Mobile: tetap di samping (bukan di atas), lebih rapat */
+@media (max-width: 480px) {
+  .kst-bubble {
+    right: calc(100% + 8px);
+    top: 50%;
+    transform: translate(10px, -50%) scale(0.5);
+    transform-origin: right center;
+    font-size: 0.68rem;
+    padding: 7px 10px;
+    border-radius: 11px 11px 3px 11px;
+    max-width: none;
+    white-space: nowrap;
+    text-align: left;
+  }
+  .kst-bubble::after {
+    right: -5px;
+    top: 50%;
+    left: auto;
+    bottom: auto;
+    transform: translateY(-50%) rotate(45deg);
+  }
+  .kst-sticky.show-bubble .kst-bubble,
+  .kst-sticky:hover .kst-bubble {
+    transform: translate(0, -50%) scale(1);
+  }
+}
+
+/* Arab (RTL) – bubble di sisi kanan tombol */
+html[lang="ar"] .kst-bubble {
+  right: auto;
+  left: calc(100% + 10px);
+  border-radius: 12px 12px 12px 3px;
+  transform: translate(-12px, -50%) scale(0.55);
+  transform-origin: left center;
+}
+html[lang="ar"] .kst-bubble::after {
+  right: auto;
+  left: -5px;
+}
+html[lang="ar"] .kst-sticky.show-bubble .kst-bubble,
+html[lang="ar"] .kst-sticky:hover .kst-bubble {
+  transform: translate(0, -50%) scale(1);
+}
+@media (max-width: 480px) {
+  html[lang="ar"] .kst-bubble {
+    left: calc(100% + 8px);
+    transform: translate(-10px, -50%) scale(0.5);
+  }
+}
+
+
+/* =========================================================
+   KST Signature Layer — 3D / Brutalist precision / glass / bento / parallax
+   Kept as one final layer so the legacy theme remains maintainable.
+   ========================================================= */
+:root{
+  --kst-coral:#ff8066;
+  --kst-foam:#dff3ed;
+  --kst-glass:rgba(255,255,255,.11);
+  --kst-glass-line:rgba(255,255,255,.22);
+  --kst-black:#071218;
+}
+
+/* 3D interactive hero: canvas stays atmospheric, content remains readable. */
+.hero{isolation:isolate;overflow:hidden;background-attachment:fixed;}
+.hero:has(.k3d-hero){background-image:linear-gradient(90deg,rgba(4,18,26,.78),rgba(4,18,26,.22)),url("hero.webp");}
+.k3d-hero{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.82;pointer-events:none;mix-blend-mode:screen;}
+.hero .wrap{transform:translate3d(0,var(--hero-shift,0px),0);transition:transform .12s linear;}
+
+/* Premium glass navigation and utility controls. */
+.top{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+.top .wrap{border-bottom:1px solid rgba(255,255,255,.08);}
+.lang summary,.nav-toggle{border:1px solid rgba(255,255,255,.2)!important;box-shadow:inset 0 1px rgba(255,255,255,.13),0 10px 28px rgba(0,0,0,.12);}
+.cari{backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);}
+
+/* Bento grid: editorial hierarchy, not a repetitive card wall. */
+.kst-bento{position:relative;padding:clamp(76px,9vw,128px) 0;background:var(--kst-black);color:#fff;overflow:hidden;}
+.kst-bento::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 15%,rgba(255,128,102,.18),transparent 32%),linear-gradient(135deg,rgba(255,255,255,.035),transparent 45%);pointer-events:none;}
+.kst-bento .wrap{position:relative;z-index:1;}
+.kst-bento-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px;}
+.kst-bento h2{max-width:12ch;color:#fff;}
+.kst-bento-head p{max-width:40ch;color:rgba(255,255,255,.68);}
+.kst-bento-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:260px 220px;gap:14px;}
+.kst-bento-item{position:relative;overflow:hidden;min-height:180px;border:1px solid var(--kst-glass-line);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px rgba(255,255,255,.14),0 24px 60px rgba(0,0,0,.2);isolation:isolate;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s;}
+.kst-bento-item::before{content:"";position:absolute;inset:0;background:var(--bento-image) center/cover;z-index:-2;transition:transform .7s cubic-bezier(.2,.8,.2,1);}
+.kst-bento-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 28%,rgba(0,0,0,.82));z-index:-1;}
+.kst-bento-item:hover{transform:translateY(-7px) rotateX(1deg);border-color:rgba(255,154,128,.72);box-shadow:0 30px 70px rgba(0,0,0,.34);}
+.kst-bento-item:hover::before{transform:scale(1.06);}
+.kst-bento-item:nth-child(1){grid-row:span 2;}
+.kst-bento-item:nth-child(4){grid-column:span 2;}
+.kst-bento-copy{position:absolute;left:22px;right:22px;bottom:20px;}
+.kst-bento-copy small{display:block;margin-bottom:7px;color:#ffd0bd;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;}
+.kst-bento-copy h3{font-family:Inter,"Jost",sans-serif;font-size:clamp(1.15rem,2vw,1.65rem);letter-spacing:-.04em;color:#fff;}
+.kst-bento-copy p{margin-top:5px;color:rgba(255,255,255,.74);font-size:.86rem;line-height:1.45;}
+.kst-bento-stamp{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-size:.75rem;font-weight:700;backdrop-filter:blur(12px);}
+.kst-bento-stamp i{width:7px;height:7px;border-radius:50%;background:var(--kst-coral);box-shadow:0 0 0 5px rgba(255,128,102,.17);}
+
+/* Route visualization becomes an intentional “brutalist” anchor. */
+.k3d-route{position:relative;margin:0 0 22px;min-height:260px;overflow:hidden;border:1px solid rgba(226,199,143,.42);background:linear-gradient(135deg,#0a3e48,#061e28);box-shadow:0 20px 60px rgba(4,18,26,.22);}
+.k3d-route canvas{display:block;width:100%;height:260px;opacity:.92;}
+.k3d-cap{position:absolute;left:20px;bottom:18px;display:flex;align-items:baseline;gap:12px;padding:9px 13px;border-left:3px solid var(--kst-coral);background:rgba(4,18,26,.66);backdrop-filter:blur(12px);color:#fff;}
+.k3d-cap b{font-family:Inter,sans-serif;font-size:1.25rem;color:#ffd0bd;}
+.k3d-cap span{font-size:.8rem;letter-spacing:.05em;}
+
+/* Subtle scroll reveal and depth without motion overload. */
+.kst-reveal{opacity:0;transform:translateY(24px);}
+.kst-in{opacity:1;transform:none;transition:opacity .7s ease var(--d,0ms),transform .7s cubic-bezier(.2,.8,.2,1) var(--d,0ms);}
+@media (min-width:901px){.hero{background-attachment:fixed}.card{transform-style:preserve-3d;}}
+@media (max-width:900px){.kst-bento-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}.kst-bento-item:nth-child(1){grid-row:span 2}.kst-bento-item:nth-child(4){grid-column:span 2}.kst-bento-head{display:block}.kst-bento-head p{margin-top:14px}.k3d-route{margin-inline:0;min-height:220px}.k3d-route canvas{height:220px;}}
+@media (max-width:620px){.hero{background-attachment:scroll}.hero .wrap{transform:none}.kst-bento{padding-block:76px}.kst-bento-grid{grid-template-columns:1fr 1fr;grid-template-rows:210px 170px 170px;gap:10px}.kst-bento-item{border-radius:18px;min-height:140px}.kst-bento-item:nth-child(1){grid-column:span 2;grid-row:auto}.kst-bento-item:nth-child(4){grid-column:span 2}.kst-bento-copy{left:15px;right:15px;bottom:14px}.kst-bento-copy h3{font-size:1rem}.kst-bento-copy p{font-size:.75rem}.kst-bento-copy small{font-size:.58rem;margin-bottom:4px}.kst-bento-stamp{font-size:.68rem;padding:8px 10px}}
+@media (prefers-reduced-motion:reduce){.hero{background-attachment:scroll}.kst-reveal{opacity:1;transform:none}.kst-bento-item,.kst-bento-item::before{transition:none}.k3d-hero,.k3d-route{display:none!important;}}
