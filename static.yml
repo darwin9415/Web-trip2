@@ -28,14 +28,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Build and validate static site into dist/
-        run: sh build-static.sh
+      - name: Generate localized SEO package pages
+        run: python scripts/build_seo_pages.py
+      - name: Validate generated SEO output
+        run: python scripts/validate_seo_output.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "dist"
+          path: "."
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
