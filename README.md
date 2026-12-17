@@ -34,3 +34,7 @@ Jika alamat situs berubah, jalankan `sh set-base-url.sh https://alamat-baru.exam
 Sitemap setelah koreksi berada di <https://darwin9415.github.io/Web-trip2/sitemap.xml>. Setelah deploy, pemilik dapat memverifikasi properti di Google Search Console dan mengirim sitemap tersebut; pengindeksan tetap diputuskan oleh Google. Bila bisnis memenuhi syarat, lengkapi Google Business Profile dengan data, area layanan, jam, foto, dan ulasan yang benar-benar milik usaha. Jangan menambahkan alamat atau klaim yang belum terverifikasi. Pantau performa melalui Search Console dan ukur halaman dengan PageSpeed Insights sebelum memilih optimasi performa.
 
 Informasi komersial—harga yang ditetapkan, nomor WhatsApp, biaya resmi, fasilitas, dan kebijakan pembatalan—harus ditinjau sebelum perubahan konten. Perubahan SEO dalam paket ini tidak dimaksudkan untuk mengubah ketentuan tersebut.
+
+## Pembaruan 17 Desember 2026
+
+Paket ini mencakup lapisan visual deep-ocean/gold/sea-green, perbaikan breakpoint tab rute, dan pengiriman email serta lokasi hotel ke pesan WhatsApp. Lihat `AUDIT-PERBAIKAN-2026-12.md` untuk ruang lingkup, batasan booking, dan langkah pemasangan.

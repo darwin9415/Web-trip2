@@ -5,7 +5,7 @@
   const slides = Array.from(deck.querySelectorAll('.route-slide'));
   if (slides.length < 2) return;
 
-  const compact = window.matchMedia('(min-width: 0px)');
+  const compact = window.matchMedia('(max-width: 760px)');
   const tablist = document.createElement('div');
   const labels = {
     id: 'Pilih rute perjalanan', en: 'Choose an itinerary', de: 'Reiseroute wählen',
@@ -157,6 +157,8 @@
       T.wa_interest.replace('%n', current.n),
       lbl('o-name') + ': ' + $('o-name').value.trim() + '.',
       lbl('o-phone') + ': ' + phone + '.',
+      lbl('o-email') + ': ' + $('o-email').value.trim() + '.',
+      lbl('o-hotel') + ': ' + $('o-hotel').value.trim() + '.',
       T.wa_date.replace('%s', fmt($('o-date').value)),
       T.wa_guests.replace('%s', $('o-guests').value),
       note ? lbl('o-note').split(/[（(]/)[0].trim() + ': ' + note + '.' : '',
@@ -166,54 +168,32 @@
     od.close();
   }, true);
 
-  /* Tombol pesan yang selalu tampil + bubble teks */
+  /* Tombol pesan yang selalu tampil */
   const p = $('p-order');
   const text = ((p && p.textContent) || '').trim() || 'Pesan';
-
-  /* Teks bubble per bahasa */
   const bubbleTexts = {
-    id: 'Kami di sini,\nhubungi kami!',
-    en: 'We are here,\ncontact us!',
-    zh: '我们在这里，\n联系我们！',
-    ms: 'Kami di sini,\nhubungi kami!',
-    ru: 'Мы здесь,\nсвяжитесь с нами!',
-    es: '¡Estamos aquí,\ncontáctanos!',
-    pt: 'Estamos aqui,\ncontacte-nos!',
-    it: 'Siamo qui,\ncontattaci!',
-    de: 'Wir sind hier,\nkontaktieren Sie uns!',
-    fr: 'Nous sommes là,\ncontactez-nous !',
+    id: 'Kami di sini,\nhubungi kami!', en: 'We are here,\ncontact us!',
+    zh: '我们在这里，\n联系我们！', ms: 'Kami di sini,\nhubungi kami!',
+    ru: 'Мы здесь,\nсвяжитесь с нами!', es: '¡Estamos aquí,\ncontáctanos!',
+    pt: 'Estamos aqui,\ncontacte-nos!', it: 'Siamo qui,\ncontattaci!',
+    de: 'Wir sind hier,\nkontaktieren Sie uns!', fr: 'Nous sommes là,\ncontactez-nous !',
     ar: 'نحن هنا،\nتواصل معنا!'
   };
   const bubbleText = bubbleTexts[LANG] || bubbleTexts.en;
-
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'kst-sticky';
-  btn.innerHTML = `
-    <span class="kst-bubble" aria-hidden="true">${bubbleText.replace(/\n/g, '<br>')}</span>
-    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
-      <path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/>
-    </svg>
-  `;
+  btn.innerHTML = '<span class="kst-bubble" aria-hidden="true">' + bubbleText.replace(/\n/g, '<br>') + '</span>' +
+    '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-width="2.6"/></svg>';
   btn.setAttribute('aria-label', text);
   btn.title = text;
   btn.addEventListener('click', () => startOrder(0, {}));
   document.body.append(btn);
-
-  // Munculkan tombol dulu, lalu bubble muncul dari arah tombol (premium timing)
   setTimeout(() => {
     btn.classList.add('on');
-    // Bubble muncul ~0.6s setelah tombol terlihat
     setTimeout(() => btn.classList.add('show-bubble'), 600);
   }, 800);
-
-  // Sembunyikan bubble setelah 8 detik
-  setTimeout(() => {
-    btn.classList.remove('show-bubble');
-  }, 10000);
-
-  // Muncul lagi secara berkala (setiap ~25 detik) agar tetap menarik perhatian
+  setTimeout(() => btn.classList.remove('show-bubble'), 10000);
   setInterval(() => {
     if (!document.body.classList.contains('lock') && !document.querySelector('.mnav.on')) {
       btn.classList.add('show-bubble');
