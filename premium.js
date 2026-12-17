@@ -284,3 +284,32 @@
     new MutationObserver(() => wireThumbs(panel)).observe(panel, { childList: true, subtree: true });
   }
 })();
+
+
+/* Restrained parallax and pointer depth; no external libraries. */
+(() => {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const hero = document.querySelector('.hero');
+  const finePointer = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if (hero) {
+    let ticking = false;
+    const update = () => {
+      const rect = hero.getBoundingClientRect();
+      const progress = Math.max(-1, Math.min(1, -rect.top / Math.max(1, rect.height)));
+      hero.style.setProperty('--kst-parallax', `${Math.round(progress * 22)}px`);
+      ticking = false;
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+    }, {passive:true});
+    update();
+  }
+  if (finePointer) document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('pointermove', event => {
+      const r = card.getBoundingClientRect(), x = (event.clientX-r.left)/r.width, y = (event.clientY-r.top)/r.height;
+      card.style.transform = `perspective(900px) rotateX(${(0.5-y)*3.2}deg) rotateY(${(x-0.5)*3.2}deg) translateY(-3px)`;
+    });
+    card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+    card.addEventListener('blur', () => { card.style.transform = ''; }, true);
+  });
+})();
