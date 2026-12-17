@@ -322,6 +322,12 @@
     en: { more: 'Read more', close: 'Close' },
     zh: { more: '查看详情', close: '关闭' }
   }[lang];
+  const photoCaps = {
+    id: ['Foto: Pulau Padar', 'Foto: Perairan Taman Nasional Komodo', 'Foto: Pulau Kelor, Labuan Bajo', 'Foto: Komodo di alam liar'],
+    en: ['Photo: Padar Island', 'Photo: Waters of Komodo National Park', 'Photo: Kelor Island, Labuan Bajo', 'Photo: Komodo dragon in the wild'],
+    zh: ['照片：帕达尔岛', '照片：科莫多国家公园海域', '照片：凯洛尔岛，拉布安巴焦', '照片：野外的科莫多巨蜥']
+  }[lang] || [];
+
   const detailPosts = {
     id: [
       { k: 'Ikon pulau · Blog perjalanan', t: 'Padar: pendakian singkat, pemandangan tiga teluk',
@@ -382,9 +388,9 @@
   const section = document.createElement('section');
   section.className = 'kst-bento';
   section.id = 'experiences';
-  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" data-i="${i}" role="button" tabindex="0" aria-haspopup="dialog" style="--bento-image:url('${item[3]}')"><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p><span class="kst-bento-more">${ui.more} →</span></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
-  const route = document.querySelector('#rute');
-  if (route) route.parentNode.insertBefore(section, route);
+  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" data-i="${i}" role="button" tabindex="0" aria-haspopup="dialog" style="--bento-image:url('${item[3]}')"><span class="kst-bento-cap">${photoCaps[i] || ''}</span><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p><span class="kst-bento-more">${ui.more} →</span></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
+  const anchor = document.querySelector('#cara') || document.querySelector('#rute');
+  if (anchor) anchor.parentNode.insertBefore(section, anchor);
 
   /* Klik foto/kartu (atau Enter) membuka artikel singkat dalam dialog */
   const dlg = document.createElement('dialog');
@@ -394,7 +400,10 @@
   const showPost = i => {
     const d = detailPosts[i];
     if (!d) return;
-    dlg.innerHTML = `<div class="kst-dlg-in"><button type="button" class="kst-dlg-x" aria-label="${ui.close}">×</button><small>${d.k}</small><h3 id="kst-dlg-title">${d.t}</h3>${d.p.map(x => `<p>${x}</p>`).join('')}<ul>${d.tips.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
+    const cap = photoCaps[i] || '';
+    const img = copy.items[i] && copy.items[i][3];
+    const figHtml = img ? `<figure class="kst-dlg-fig"><img src="${img}" alt="${cap}" loading="lazy"><figcaption>${cap}</figcaption></figure><hr>` : '';
+    dlg.innerHTML = `<div class="kst-dlg-in"><button type="button" class="kst-dlg-x" aria-label="${ui.close}">×</button><small>${d.k}</small><h3 id="kst-dlg-title">${d.t}</h3>${figHtml}${d.p.map(x => `<p>${x}</p>`).join('')}<ul>${d.tips.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
     dlg.querySelector('.kst-dlg-x').addEventListener('click', () => dlg.close());
     if (!dlg.open) dlg.showModal();
     dlg.scrollTop = 0;
