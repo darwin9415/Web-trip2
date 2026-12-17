@@ -310,17 +310,102 @@
 (() => {
   const lang = (document.documentElement.lang || 'en').slice(0, 2);
   const copy = {
-    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Laut jernih dan ruang untuk menikmati alam.','pink.jpg'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','kelor.jpg'],['04 · Your own pace','Private by design','Pilih rute, kapal, dan ritme yang sesuai rombongan Anda.','charter-hero.webp']]},
-    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear seas and room to take it all in.','pink.jpg'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories.','kelor.jpg'],['04 · Your own pace','Private by design','Choose the route, boat, and rhythm for your group.','charter-hero.webp']]},
-    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与舒展的体验。','pink.jpg'],['03 · Local rhythm','Golden hour','日落、小岛与当地故事。','kelor.jpg'],['04 · Your own pace','Private by design','为团队选择适合的路线与节奏。','charter-hero.webp']]}
+    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Laut jernih dan ruang untuk menikmati alam.','pink.jpg'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','kelor.jpg'],['04 · Warisan dunia UNESCO','Komodo National Park','Rumah bagi komodo liar, dengan pulau dan laut yang dilindungi.','komodo.jpg']]},
+    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear seas and room to take it all in.','pink.jpg'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories.','kelor.jpg'],['04 · UNESCO World Heritage','Komodo National Park','Home of wild Komodo dragons, with protected islands and seas.','komodo.jpg']]},
+    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与舒展的体验。','pink.jpg'],['03 · Local rhythm','Golden hour','日落、小岛与当地故事。','kelor.jpg'],['04 · 联合国教科文组织世界遗产','科莫多国家公园','野生科莫多巨蜥的家园，岛屿与海域受到保护。','komodo.jpg']]}
   }[lang] || null;
   if (!copy || document.querySelector('.kst-bento')) return;
+
+  /* Tombol & isi "blog" singkat: muncul saat kartu atau fotonya ditekan (urutan sama dengan copy.items) */
+  const ui = {
+    id: { more: 'Baca selengkapnya', close: 'Tutup' },
+    en: { more: 'Read more', close: 'Close' },
+    zh: { more: '查看详情', close: '关闭' }
+  }[lang];
+  const detailPosts = {
+    id: [
+      { k: 'Ikon pulau · Blog perjalanan', t: 'Padar: pendakian singkat, pemandangan tiga teluk',
+        p: ['Pulau Padar sering disebut sebagai salah satu pemandangan paling ikonik di Taman Nasional Komodo. Dari puncak bukitnya, tiga teluk berpasir dengan warna air yang berbeda terlihat dalam satu bingkai. Pendakiannya singkat, tetapi jalurnya menanjak dan berbatu, jadi sepatu yang nyaman sangat membantu.',
+           'Waktu terbaik untuk mendaki adalah pagi hari, saat cahaya masih lembut dan belum terlalu panas. Cuaca bisa berubah, sehingga urutan kunjungan di hari itu dapat disesuaikan oleh pemandu.'],
+        tips: ['Bawa air minum dan topi.', 'Gunakan sepatu yang nyaman untuk jalur berbatu.', 'Ikuti arahan pemandu selama di jalur pendakian.'] },
+      { k: 'Kehidupan laut · Blog perjalanan', t: 'Manta waters: menikmati laut dengan bertanggung jawab',
+        p: ['Perairan sekitar Manta Point dikenal sebagai tempat pari manta kerap melintas. Pari manta adalah satwa liar, jadi kemunculannya tidak pernah bisa dipastikan. Yang bisa dilakukan adalah datang dengan sabar, mengikuti arahan kru, dan menikmati laut yang jernih.',
+           'Menjaga jarak dan tidak menyentuh satwa adalah bagian penting dari kunjungan. Dengan begitu, pari manta tetap nyaman dan ekosistemnya terjaga untuk pengunjung berikutnya.'],
+        tips: ['Jangan menyentuh atau mengejar pari manta.', 'Gunakan pelampung atau rompi renang bila diperlukan.', 'Ikuti aturan kru di setiap titik snorkeling.'] },
+      { k: 'Ritme lokal · Blog perjalanan', t: 'Golden hour: senja, pulau kecil, dan cerita pemandu',
+        p: ['Saat matahari mulai turun, warna langit berubah dan pulau-pulau kecil di sekitar Labuan Bajo tampak lebih lembut. Inilah jam yang sering disebut golden hour, waktu yang pas untuk memotret atau sekadar duduk diam di atas kapal.',
+           'Pemandu lokal biasanya punya cerita tentang pulau, laut, dan kehidupan nelayan di sekitarnya. Cerita-cerita itu membuat perjalanan terasa lebih personal daripada sekadar berpindah dari satu titik ke titik lain.'],
+        tips: ['Bawa jaket tipis, angin laut bisa terasa dingin saat sore.', 'Isi daya kamera atau ponsel sebelum berangkat.', 'Bawa senter kecil untuk perjalanan pulang saat hari mulai gelap.'] },
+      { k: 'Warisan dunia UNESCO · Informasi', t: 'Komodo National Park: rumah bagi kadal purba terbesar',
+        p: ['Taman Nasional Komodo didirikan pada 1980 untuk melindungi komodo, kadal terbesar yang masih hidup di dunia. Kawasannya mencakup pulau-pulau besar dan kecil, serta perairan laut yang kaya akan terumbu karang dan biota laut.',
+           'Taman ini masuk daftar Warisan Dunia UNESCO sejak 1991. Komodo kini berstatus terancam punah menurut IUCN, sehingga kunjungan yang tertib, didampingi ranger, dan tidak memberi makan satwa sangat penting.'],
+        tips: ['Ikuti ranger dan jalur yang telah ditentukan.', 'Jangan memberi makan atau mendekati komodo.', 'Patuhi aturan area dan bawa kembali sampah Anda.'] }
+    ],
+    en: [
+      { k: 'Island icon · Travel journal', t: 'Padar: a short climb, three bays in one frame',
+        p: ['Padar Island is often named one of the most iconic views in Komodo National Park. From the top of its hill, three sandy bays with different water colours appear in a single frame. The climb is short but steep and rocky, so comfortable shoes help.',
+           'The best time to hike is early morning, when the light is soft and before the heat. Weather can change, so your guide may adjust the order of stops that day.'],
+        tips: ['Bring water and a hat.', 'Wear comfortable shoes for rocky paths.', 'Follow your guide on the trail.'] },
+      { k: 'Marine life · Travel journal', t: 'Manta waters: enjoying the sea responsibly',
+        p: ['The waters around Manta Point are known as a place where manta rays often pass by. Manta rays are wild animals, so their appearance can never be guaranteed. The best you can do is arrive patiently, follow the crew, and enjoy the clear sea.',
+           'Keeping your distance and never touching the animals is an important part of the visit. That keeps the mantas comfortable and the ecosystem protected for future visitors.'],
+        tips: ['Never touch or chase manta rays.', 'Use a life vest or buoyancy vest when needed.', 'Follow the crew’s rules at every snorkeling spot.'] },
+      { k: 'Local rhythm · Travel journal', t: 'Golden hour: sunset, small islands, and guide stories',
+        p: ['As the sun drops, the sky changes colour and the small islands around Labuan Bajo look softer. This is the hour often called golden hour, a good time for photos or simply sitting still on the boat.',
+           'Local guides usually have stories about the islands, the sea, and the life of fishing communities nearby. Those stories make the trip feel more personal than simply moving from one stop to the next.'],
+        tips: ['Bring a light jacket, as sea wind can feel cool in the evening.', 'Charge your camera or phone before departure.', 'Bring a small torch for the trip back as it gets dark.'] },
+      { k: 'UNESCO World Heritage · Information', t: 'Komodo National Park: home of the largest living lizard',
+        p: ['Komodo National Park was established in 1980 to protect the Komodo dragon, the largest lizard still living on Earth. The park covers large and small islands as well as marine waters rich in coral reefs and sea life.',
+           'It has been a UNESCO World Heritage Site since 1991. The Komodo dragon is listed as endangered by the IUCN, so orderly visits with rangers and never feeding the animals matter a great deal.'],
+        tips: ['Follow rangers and the marked trails.', 'Never feed or approach a Komodo dragon.', 'Respect area rules and take your rubbish with you.'] }
+    ],
+    zh: [
+      { k: '岛屿地标 · 旅行笔记', t: '帕达尔岛：短途攀登，一框看见三个海湾',
+        p: ['帕达尔岛常被视为科莫多国家公园最具代表性的风景之一。登上山顶，三个沙滩海湾与不同颜色的海水会同时映入眼帘。攀登路程不长，但坡度陡峭、路面多碎石，建议穿舒适的鞋子。',
+           '最佳攀登时间是清晨，光线柔和，也不会太热。天气可能变化，向导可能会调整当天的停靠顺序。'],
+        tips: ['携带饮用水和帽子。', '碎石路段请穿着舒适的鞋子。', '沿途请听从向导的指示。'] },
+      { k: '海洋生物 · 旅行笔记', t: '魔鬼鱼海域：负责任地享受大海',
+        p: ['蝠鲼点附近的海域是蝠鲼经常出没的地方。蝠鲼是野生动物，因此不能保证一定能见到。最好的方式是耐心等待，听从船员安排，欣赏清澈的海水。',
+           '与动物保持距离、不触碰它们，是这次游览的重要部分。这样蝠鲼才会自在，海洋生态也能为之后的游客保留下来。'],
+        tips: ['不要触摸或追逐蝠鲼。', '必要时请使用救生衣或浮力背心。', '在每个浮潜点遵守船员的规定。'] },
+      { k: '当地节奏 · 旅行笔记', t: '黄金时刻：日落、小岛与向导的故事',
+        p: ['夕阳西下时，天空颜色转变，拉布安巴焦周围的小岛显得更加柔和。这段时间常被称为黄金时刻，很适合拍照，或者安静地坐在船上。',
+           '当地向导通常会讲述岛屿、海洋以及附近渔民生活的故事。这些故事让旅程比单纯地从一个地点到另一个地点更加个人化。'],
+        tips: ['傍晚海风较凉，请带一件薄外套。', '出发前为相机或手机充满电。', '天色变暗时返程，请带一支小手电筒。'] },
+      { k: '联合国教科文组织世界遗产 · 信息', t: '科莫多国家公园：世界上最大的蜥蜴之家',
+        p: ['科莫多国家公园设立于1980年，旨在保护科莫多巨蜥，这是现存最大的蜥蜴。公园涵盖大小岛屿，以及富含珊瑚礁和海洋生物的海域。',
+           '自1991年起，它被列入联合国教科文组织世界遗产名录。科莫多巨蜥在国际自然保护联盟名录中被列为濒危物种，因此有秩序地在护林员陪同下参观，并且不喂食动物，非常重要。'],
+        tips: ['请跟随护林员及指定路线。', '不要喂食或靠近科莫多巨蜥。', '遵守区域规定，并将垃圾带离。'] }
+    ]
+  }[lang];
+
   const section = document.createElement('section');
   section.className = 'kst-bento';
   section.id = 'experiences';
-  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" style="--bento-image:url('${item[3]}')"><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
+  section.innerHTML = `<div class="wrap"><div class="kst-bento-head"><div><div class="eyebrow">${copy.kicker}</div><h2>${copy.title}</h2></div><p>${copy.intro}</p></div><div class="kst-bento-grid">${copy.items.map((item, i) => `<article class="kst-bento-item" data-i="${i}" role="button" tabindex="0" aria-haspopup="dialog" style="--bento-image:url('${item[3]}')"><div class="kst-bento-copy"><small>${item[0]}</small><h3>${item[1]}</h3><p>${item[2]}</p><span class="kst-bento-more">${ui.more} →</span></div></article>`).join('')}</div><p style="margin-top:20px"><span class="kst-bento-stamp"><i></i>${lang === 'id' ? 'Small groups · Local crew · Written confirmation' : 'Small groups · Local crew · Written confirmation'}</span></p></div>`;
   const route = document.querySelector('#rute');
   if (route) route.parentNode.insertBefore(section, route);
+
+  /* Klik foto/kartu (atau Enter) membuka artikel singkat dalam dialog */
+  const dlg = document.createElement('dialog');
+  dlg.className = 'kst-dlg';
+  dlg.setAttribute('aria-labelledby', 'kst-dlg-title');
+  document.body.append(dlg);
+  const showPost = i => {
+    const d = detailPosts[i];
+    if (!d) return;
+    dlg.innerHTML = `<div class="kst-dlg-in"><button type="button" class="kst-dlg-x" aria-label="${ui.close}">×</button><small>${d.k}</small><h3 id="kst-dlg-title">${d.t}</h3>${d.p.map(x => `<p>${x}</p>`).join('')}<ul>${d.tips.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
+    dlg.querySelector('.kst-dlg-x').addEventListener('click', () => dlg.close());
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
+  };
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  section.querySelectorAll('.kst-bento-item').forEach(el => {
+    el.addEventListener('click', () => showPost(+el.dataset.i));
+    el.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showPost(+el.dataset.i); }
+    });
+  });
 
   // Mouse depth on desktop, disabled on touch and reduced-motion devices.
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;

@@ -3018,3 +3018,36 @@ html[lang="ar"] .kst-sticky:hover .kst-bubble {
 @media (max-width:900px){.kst-bento-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}.kst-bento-item:nth-child(1){grid-row:span 2}.kst-bento-item:nth-child(4){grid-column:span 2}.kst-bento-head{display:block}.kst-bento-head p{margin-top:14px}.k3d-route{margin-inline:0;min-height:220px}.k3d-route canvas{height:220px;}}
 @media (max-width:620px){.hero{background-attachment:scroll}.hero .wrap{transform:none}.kst-bento{padding-block:76px}.kst-bento-grid{grid-template-columns:1fr 1fr;grid-template-rows:210px 170px 170px;gap:10px}.kst-bento-item{border-radius:18px;min-height:140px}.kst-bento-item:nth-child(1){grid-column:span 2;grid-row:auto}.kst-bento-item:nth-child(4){grid-column:span 2}.kst-bento-copy{left:15px;right:15px;bottom:14px}.kst-bento-copy h3{font-size:1rem}.kst-bento-copy p{font-size:.75rem}.kst-bento-copy small{font-size:.58rem;margin-bottom:4px}.kst-bento-stamp{font-size:.68rem;padding:8px 10px}}
 @media (prefers-reduced-motion:reduce){.hero{background-attachment:scroll}.kst-reveal{opacity:1;transform:none}.kst-bento-item,.kst-bento-item::before{transition:none}.k3d-hero,.k3d-route{display:none!important;}}
+
+/* ===== Perbaikan: teks bento terlihat, dialog artikel, waktu jadwal oranye ===== */
+/* 1. Judul dan teks "Signature experiences" terlihat.
+   Selector dibuat lebih spesifik agar mengalahkan aturan section:not(.hero):not(.cta) h2 dan .sec-head h2 yang bernilai gelap. */
+section.kst-bento.kst-bento,section.kst-bento.kst-bento .wrap{color:#fff!important;-webkit-text-fill-color:#fff!important}
+section.kst-bento.kst-bento .kst-bento-head h2{color:#fff!important;-webkit-text-fill-color:#fff!important}
+section.kst-bento.kst-bento .kst-bento-head .eyebrow{color:#ffd0bd!important;-webkit-text-fill-color:#ffd0bd!important}
+section.kst-bento.kst-bento .kst-bento-head p{color:rgba(255,255,255,.84)!important;-webkit-text-fill-color:rgba(255,255,255,.84)!important}
+section.kst-bento.kst-bento .kst-bento-copy h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
+section.kst-bento.kst-bento .kst-bento-copy small{color:#ffd0bd!important;-webkit-text-fill-color:#ffd0bd!important}
+section.kst-bento.kst-bento .kst-bento-copy p{color:#f1f5f7!important;-webkit-text-fill-color:#f1f5f7!important}
+section.kst-bento.kst-bento .kst-bento-copy .kst-bento-more{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.kst-bento-item::after{background:linear-gradient(180deg,rgba(0,0,0,.04) 22%,rgba(0,0,0,.84))!important}
+.kst-bento-item{cursor:pointer}
+.kst-bento-item:focus-visible{outline:2px solid #ffb199;outline-offset:4px}
+.kst-bento-more{display:inline-block;margin-top:10px;padding-bottom:2px;border-bottom:1px solid #ffb199;font-size:.76rem;font-weight:700;letter-spacing:.04em}
+
+/* Dialog artikel singkat (blog) saat kartu atau foto ditekan */
+.kst-dlg{box-sizing:border-box;width:min(560px,calc(100vw - 28px));max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;padding:0;border:0;border-radius:24px;background:#fffdf8;color:#10232d;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.kst-dlg::backdrop{background:rgba(4,18,26,.72);backdrop-filter:blur(4px)}
+.kst-dlg-in{position:relative;padding:30px 26px 28px}
+.kst-dlg-in small{display:block;margin-bottom:8px;color:#d9480f!important;font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.kst-dlg-in h3{margin:0 0 14px;padding-right:40px;font-family:Inter,"Jost",sans-serif;font-size:1.4rem;line-height:1.25;letter-spacing:-.02em;color:#0c2f3a!important}
+.kst-dlg-in p{margin:0 0 12px;color:#33474f!important;font-size:.98rem;line-height:1.65}
+.kst-dlg-in ul{margin:16px 0 0;padding:14px 16px 14px 34px;border-radius:16px;background:#fdf1e7;color:#33474f!important;font-size:.92rem;line-height:1.55}
+.kst-dlg-in li{margin:4px 0;color:#33474f!important}
+.kst-dlg-in li::marker{color:#d9480f}
+.kst-dlg-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:#efe7dc;color:#0c2f3a;font-size:1.4rem;line-height:1;cursor:pointer}
+
+/* 2. Waktu pada "Jadwal perkiraan" di panel detail paket dibuat oranye */
+.panel .itin b,.panel .scroll .itin b,.panel .scroll .itin li b,.itin li b,.itin b,.itin time{color:#d9480f!important}
+.panel .itin li::before,.panel .scroll .itin li::before,.itin li::before{background:#d9480f!important;border-color:#d9480f!important;box-shadow:0 0 0 4px rgba(217,72,15,.18)!important}
+.panel .itin,.panel .scroll .itin,.itin{border-left-color:#d9480f!important}
