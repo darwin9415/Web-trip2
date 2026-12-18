@@ -3094,3 +3094,6 @@ section.kst-bento.kst-bento .kst-bento-copy .kst-bento-more{color:#fff!important
 .kst-pin-wrap{background:none!important;border:0!important}
 .kst-pin{width:28px;height:28px;background:#ea4335;border:2px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 10px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center}
 .kst-pin span{transform:rotate(45deg);color:#fff;font:700 12px/1 system-ui,-apple-system,sans-serif}
+.kst-dlg .kst-sticky-dlg,.kst-dlg .wx-fab-dlg,.kst-dlg .wx-pop-dlg{position:fixed;z-index:2147483000}
+.kst-dlg .wx-pop-dlg{display:none}
+.kst-dlg .wx-pop-dlg.open{display:block}

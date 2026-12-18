@@ -417,6 +417,9 @@
     ar: [{ k: "أيقونة الجزيرة · مدونة رحلات", t: "بادار: صعود قصير وثلاثة خلجان في إطار واحد", p: ["تُعدّ جزيرة بادار من أشهر المشاهد في حديقة كومودو الوطنية. من قمة تلّها تظهر ثلاثة خلجان رملية بألوان مياه مختلفة في إطار واحد. الصعود قصير لكنه شديد الانحدار وصخري، لذلك تساعد الأحذية المريحة كثيراً.","أفضل وقت للصعود هو الصباح الباكر، حين يكون الضوء ناعماً ولم يشتد الحر بعد. قد يتغير الطقس، لذلك قد يعدّل المرشد ترتيب المحطات في ذلك اليوم."], tips: ["احمل ماءً وقبعة.","ارتدِ حذاءً مريحاً للمسارات الصخرية.","اتبع المرشد على الطريق."] },{ k: "الحياة البحرية · مدونة رحلات", t: "مياه المانتا: الاستمتاع بالبحر بمسؤولية", p: ["تُعرف المياه حول Manta Point بأنها مكان تمرّ به أسماك المانتا كثيراً. أسماك المانتا حيوانات برية، لذلك لا يمكن ضمان ظهورها أبداً. أفضل ما يمكنك فعله هو القدوم بصبر واتباع توجيهات الطاقم والاستمتاع بالبحر الصافي.","الحفاظ على المسافة وعدم لمس الحيوانات جزء مهم من الزيارة، فذلك يبقي المانتا مرتاحة ويحمي النظام البيئي للزوار القادمين."], tips: ["لا تلمس المانتا ولا تطاردها أبداً.","استخدم سترة نجاة أو سترة طفو عند الحاجة.","اتبع تعليمات الطاقم في كل نقطة للغوص بالقناع."] },{ k: "الإيقاع المحلي · مدونة رحلات", t: "الساعة الذهبية: غروب الشمس وجزر صغيرة وحكايات المرشد", p: ["مع انخفاض الشمس يتغير لون السماء وتبدو الجزر الصغيرة حول لابوان باجو أكثر نعومة. تُسمّى هذه الساعة غالباً الساعة الذهبية، وهي وقت مثالي للتصوير أو للجلوس بهدوء على القارب.","عادةً ما يملك المرشدون المحليون حكايات عن الجزر والبحر وحياة الصيادين في المنطقة. هذه الحكايات تجعل الرحلة أكثر خصوصية من مجرد الانتقال من نقطة إلى أخرى."], tips: ["احمل سترة خفيفة، فقد يكون نسيم البحر بارداً في المساء.","اشحن الكاميرا أو الهاتف قبل الانطلاق.","احمل مصباحاً صغيراً للعودة عندما يحلّ الظلام."] },{ k: "تراث عالمي لليونسكو · معلومات", t: "حديقة كومودو الوطنية: موطن أكبر سحلية في العالم", p: ["أُنشئت حديقة كومودو الوطنية عام 1980 لحماية تنين كومودو، وهو أكبر سحلية حية في العالم. تشمل المنطقة جزراً كبيرة وصغيرة، إضافة إلى مياه بحرية غنية بالشعاب المرجانية والحياة البحرية.","منذ عام 1991 والحديقة مُدرجة ضمن قائمة التراث العالمي لليونسكو. وتُصنّف هيئة الاتحاد الدولي لحفظ الطبيعة تنين كومودو ضمن الأنواع المهددة، لذلك فإن الزيارات المنظمة برفقة الحراس وعدم إطعام الحيوانات أمر بالغ الأهمية."], tips: ["اتبع الحراس والمسارات المحددة.","لا تُطعم تنين كومودو ولا تقترب منه.","التزم بقواعد المنطقة واحمل نفاياتك معك."] }]
   }[lang];
 
+  /* Judul kartu disamakan dengan judul blog di dalam dialog */
+  copy.items.forEach((item, i) => { if (detailPosts[i]) item[1] = detailPosts[i].t; });
+
   const section = document.createElement('section');
   section.className = 'kst-bento';
   section.id = 'experiences';
@@ -437,6 +440,28 @@
     const figHtml = img ? `<figure class="kst-dlg-fig"><img src="${img}" alt="${cap}" loading="lazy"><figcaption>${cap}</figcaption></figure><hr>` : '';
     dlg.innerHTML = `<div class="kst-dlg-in"><button type="button" class="kst-dlg-x" aria-label="${ui.close}">×</button><small>${d.k}</small><h3 id="kst-dlg-title">${d.t}</h3>${figHtml}${d.p.map(x => `<p>${x}</p>`).join('')}<ul>${d.tips.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
     dlg.querySelector('.kst-dlg-x').addEventListener('click', () => dlg.close());
+    /* Tombol pesan (dan WeChat di halaman China) ditampilkan juga di dalam dialog agar tetap terlihat */
+    const sticky = document.querySelector('.kst-sticky');
+    if (sticky) {
+      const c = sticky.cloneNode(true);
+      c.classList.add('kst-sticky-dlg');
+      c.addEventListener('click', () => sticky.click());
+      dlg.append(c);
+    }
+    const wx = document.querySelector('.wx-fab'), wxPop = document.getElementById('wx-pop');
+    if (wx && wxPop) {
+      const p = wxPop.cloneNode(true);
+      p.removeAttribute('id');
+      p.classList.add('wx-pop-dlg');
+      const c = wx.cloneNode(true);
+      c.classList.add('wx-fab-dlg');
+      c.setAttribute('aria-expanded', 'false');
+      c.addEventListener('click', () => {
+        const o = p.classList.toggle('open');
+        c.setAttribute('aria-expanded', String(o));
+      });
+      dlg.append(p, c);
+    }
     if (!dlg.open) dlg.showModal();
     dlg.scrollTop = 0;
   };
