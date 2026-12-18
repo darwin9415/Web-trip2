@@ -3639,10 +3639,7 @@
       "on": true,
       "ic": "Kapal wisata saat matahari terbenam",
       "gal": [
-  [
-    "halfday-10.webp",
-    "Pantai pasir putih dan laut jernih"
-  ],
+  
   [
     "halfday-boat-01.webp",
     "Peserta menari di atas kapal saat matahari terbenam"
@@ -3662,6 +3659,10 @@
   [
     "halfday-02.webp",
     "Dermaga dan perairan biru dari udara"
+  ],
+  [
+    "halfday-10.webp",
+    "Pantai pasir putih dan laut jernih"
   ],
   [
     "halfday-03.webp",
