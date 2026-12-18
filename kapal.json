@@ -3639,59 +3639,46 @@
       "on": true,
       "ic": "Kapal wisata saat matahari terbenam",
       "gal": [
-  
-  [
-    "halfday-boat-01.webp",
-    "Peserta menari di atas kapal saat matahari terbenam"
-  ],
-  [
-    "halfday-boat-02.webp",
-    "Kapal half day dengan latar pegunungan"
-  ],
-  [
-    "halfday-boat-03.webp",
-    "Kapal wisata di perairan jernih"
-  ],
-  [
-    "halfday-01.webp",
-    "Panorama dari atas bukit"
-  ],
-  [
-    "halfday-02.webp",
-    "Dermaga dan perairan biru dari udara"
-  ],
-  [
-    "halfday-10.webp",
-    "Pantai pasir putih dan laut jernih"
-  ],
-  [
-    "halfday-03.webp",
-    "Dermaga kayu menuju pulau"
-  ],
-  [
-    "halfday-04.webp",
-    "Berjalan santai di dermaga kayu"
-  ],
-  [
-    "halfday-05.webp",
-    "Ribuan kalong terbang saat senja"
-  ],
-  [
-    "halfday-06.webp",
-    "Kalong di langit senja"
-  ],
-  [
-    "halfday-07.webp",
-    "Kapal wisata menanti matahari terbenam"
-  ],
-  [
-    "halfday-08.webp",
-    "Langit jingga saat matahari terbenam"
-  ],
-  [
-    "halfday-09.webp",
-    "Kalong dari dekat"
-  ]
+        [
+          "halfday-01.webp",
+          "Panorama dari atas bukit"
+        ],
+        [
+          "halfday-02.webp",
+          "Dermaga dan perairan biru dari udara"
+        ],
+        [
+          "halfday-03.webp",
+          "Dermaga kayu menuju pulau"
+        ],
+        [
+          "halfday-04.webp",
+          "Berjalan santai di dermaga kayu"
+        ],
+        [
+          "halfday-05.webp",
+          "Ribuan kalong terbang saat senja"
+        ],
+        [
+          "halfday-10.webp",
+          "Pantai pasir putih dan laut jernih"
+        ],
+        [
+          "halfday-06.webp",
+          "Kalong di langit senja"
+        ],
+        [
+          "halfday-07.webp",
+          "Kapal wisata menanti matahari terbenam"
+        ],
+        [
+          "halfday-08.webp",
+          "Langit jingga saat matahari terbenam"
+        ],
+        [
+          "halfday-09.webp",
+          "Kalong dari dekat"
+        ]
       ],
       "tr": {
         "en": {
