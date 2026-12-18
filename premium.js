@@ -310,9 +310,9 @@
 (() => {
   const lang = (document.documentElement.lang || 'en').slice(0, 2);
   const copy = {
-    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Laut jernih dan ruang untuk menikmati alam.','pink.jpg'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','kelor.jpg'],['04 · Warisan dunia UNESCO','Komodo National Park','Rumah bagi komodo liar, dengan pulau dan laut yang dilindungi.','komodo.jpg']]},
-    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear seas and room to take it all in.','pink.jpg'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories.','kelor.jpg'],['04 · UNESCO World Heritage','Komodo National Park','Home of wild Komodo dragons, with protected islands and seas.','komodo.jpg']]},
-    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与舒展的体验。','pink.jpg'],['03 · Local rhythm','Golden hour','日落、小岛与当地故事。','kelor.jpg'],['04 · 联合国教科文组织世界遗产','科莫多国家公园','野生科莫多巨蜥的家园，岛屿与海域受到保护。','komodo.jpg']]}
+    id: {kicker:'Signature experiences', title:'Komodo, dirancang untuk diingat.', intro:'Detail kecil yang membuat perjalanan terasa tenang, personal, dan jauh dari paket wisata massal.', items:[['01 · Island icon','Padar sunrise','Pemandangan dramatis, tempo yang tidak terburu-buru.','padar.jpg'],['02 · Marine life','Manta waters','Laut jernih dan ruang untuk menikmati alam.','manta-waters.webp'],['03 · Local rhythm','Golden hour','Senja, pulau kecil, dan cerita dari pemandu lokal.','golden-hour.webp'],['04 · Warisan dunia UNESCO','Komodo National Park','Rumah bagi komodo liar, dengan pulau dan laut yang dilindungi.','komodo.jpg']]},
+    en: {kicker:'Signature experiences', title:'Komodo, designed to be remembered.', intro:'The small details that make a journey feel calm, personal, and far from ordinary.', items:[['01 · Island icon','Padar sunrise','Dramatic views, at an unhurried pace.','padar.jpg'],['02 · Marine life','Manta waters','Clear seas and room to take it all in.','manta-waters.webp'],['03 · Local rhythm','Golden hour','Sunset, small islands, and local stories.','golden-hour.webp'],['04 · UNESCO World Heritage','Komodo National Park','Home of wild Komodo dragons, with protected islands and seas.','komodo.jpg']]},
+    zh: {kicker:'Signature experiences', title:'值得记住的科莫多旅程。', intro:'让旅行更从容、更私密，也更远离千篇一律的细节。', items:[['01 · Island icon','Padar sunrise','不赶时间的壮丽景色。','padar.jpg'],['02 · Marine life','Manta waters','清澈海水与舒展的体验。','manta-waters.webp'],['03 · Local rhythm','Golden hour','日落、小岛与当地故事。','golden-hour.webp'],['04 · 联合国教科文组织世界遗产','科莫多国家公园','野生科莫多巨蜥的家园，岛屿与海域受到保护。','komodo.jpg']]}
   }[lang] || null;
   if (!copy || document.querySelector('.kst-bento')) return;
 
@@ -323,9 +323,9 @@
     zh: { more: '查看详情', close: '关闭' }
   }[lang];
   const photoCaps = {
-    id: ['Foto: Pulau Padar', 'Foto: Perairan Taman Nasional Komodo', 'Foto: Pulau Kelor, Labuan Bajo', 'Foto: Komodo di alam liar'],
-    en: ['Photo: Padar Island', 'Photo: Waters of Komodo National Park', 'Photo: Kelor Island, Labuan Bajo', 'Photo: Komodo dragon in the wild'],
-    zh: ['照片：帕达尔岛', '照片：科莫多国家公园海域', '照片：凯洛尔岛，拉布安巴焦', '照片：野外的科莫多巨蜥']
+    id: ['Foto: Pulau Padar', 'Foto: Pari manta di Manta Point, Taman Nasional Komodo — Siharaditia / Wikimedia Commons, CC BY-SA 4.0', 'Foto: Golden hour di perairan Labuan Bajo', 'Foto: Komodo di alam liar'],
+    en: ['Photo: Padar Island', 'Photo: Manta ray at Manta Point, Komodo National Park — Siharaditia / Wikimedia Commons, CC BY-SA 4.0', 'Photo: Golden hour in the waters of Labuan Bajo', 'Photo: Komodo dragon in the wild'],
+    zh: ['照片：帕达尔岛', '照片：Manta Point 的蝠鲼，科莫多国家公园 — Siharaditia / Wikimedia Commons, CC BY-SA 4.0', '照片：拉布安巴焦海域的黄金时刻', '照片：野外的科莫多巨蜥']
   }[lang] || [];
 
   const detailPosts = {
