@@ -3083,3 +3083,6 @@ section.kst-bento.kst-bento .kst-bento-copy .kst-bento-more{color:#fff!important
 .wx-pop.open{display:block}
 .wx-pop img{display:block;width:180px;height:180px}
 .wx-pop p{margin:8px 0 0;font-size:.9rem;font-weight:600}
+
+.stops .stop-photo{display:block;width:100%;max-width:520px;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-top:14px;box-shadow:0 10px 26px rgba(16,35,45,.14)}
+.stops .stop-photo[src*="kembali"]{aspect-ratio:3/4;max-width:300px;object-position:center 40%}
