@@ -3070,3 +3070,6 @@ section.kst-bento.kst-bento .kst-bento-copy .kst-bento-more{color:#fff!important
   .kst-dlg-in h3{font-size:1.4rem}
   .kst-dlg-fig img{aspect-ratio:4/3}
 }
+
+/* Harga coret merah pada kartu dan panel paket */
+.meta .price .price-old,.card .price .price-old,.price del.price-old,#p-old-price{color:#d62828!important;text-decoration:line-through!important;text-decoration-color:#d62828!important;text-decoration-thickness:2px}
