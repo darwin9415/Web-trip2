@@ -522,6 +522,7 @@
 
 /* ===== Peta rute (Leaflet + OpenStreetMap), animasi titik sampai akhir perjalanan ===== */
 (function(){
+  var HARBOUR = [-8.4848,119.8780];
   var COORDS = {
     0: [[-8.6490,119.5833],[-8.6012,119.5198],[-8.5725,119.5021],[-8.5471,119.6367],[-8.5305,119.6693],[-8.5139,119.7019]],
     1: [[-8.5475,119.8147],[-8.5688,119.8084],[-8.6136,119.4861],[-8.4848,119.8780]],
@@ -553,8 +554,8 @@
         }
         acc+=segs[k];
       }
-      if(p<1){requestAnimationFrame(step);}
-      else{dot.setLatLng(latlngs[latlngs.length-1]);}
+      if(p>=1){t0=null;}
+      requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
   }
@@ -568,15 +569,17 @@
     var names=[].map.call(ol.querySelectorAll('li h3'),function(h){return h.textContent;});
     var started=false;
     function init(){
-      var pts=COORDS[idx];
+      var stops=COORDS[idx];
+      var pts=[HARBOUR].concat(stops);
       var map=L.map(box,{scrollWheelZoom:false,zoomControl:true});
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(map);
       var ll=pts.map(function(p){return L.latLng(p[0],p[1]);});
       L.polyline(ll,{color:'#ffffff',weight:9,opacity:.9}).addTo(map);
       L.polyline(ll,{color:'#1a73e8',weight:5,opacity:.95}).addTo(map);
       ll.forEach(function(p,i){
-        L.marker(p,{icon:L.divIcon({className:'kst-pin-wrap',html:'<div class="kst-pin"><span>'+(i+1)+'</span></div>',iconSize:[28,36],iconAnchor:[14,34]})})
-          .bindPopup(names[i]||'').addTo(map);
+        if(i===0){return;}
+        L.marker(p,{icon:L.divIcon({className:'kst-pin-wrap',html:'<div class="kst-pin"><span>'+i+'</span></div>',iconSize:[28,36],iconAnchor:[14,34]})})
+          .bindPopup(names[i-1]||'').addTo(map);
       });
       map.fitBounds(L.latLngBounds(ll),{padding:[34,34]});
       var dot=L.circleMarker(ll[0],{radius:8,color:'#fff',weight:3,fillColor:'#ff622e',fillOpacity:1}).addTo(map);
