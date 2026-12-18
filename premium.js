@@ -519,3 +519,82 @@
     document.body.append(pop, btn);
   }
 })();
+
+/* ===== Peta rute (Leaflet + OpenStreetMap), animasi titik sampai akhir perjalanan ===== */
+(function(){
+  var COORDS = {
+    0: [[-8.6490,119.5833],[-8.6012,119.5198],[-8.5725,119.5021],[-8.5471,119.6367],[-8.5305,119.6693],[-8.5139,119.7019]],
+    1: [[-8.5475,119.8147],[-8.5688,119.8084],[-8.6136,119.4861],[-8.4848,119.8780]],
+    3: [[-8.4794,119.8992],[-8.4337,119.9636],[-8.4965,119.8877],[-8.4634,119.8756]]
+  };
+  function hav(a,b){var R=6371,t=Math.PI/180,dLa=(b.lat-a.lat)*t,dLo=(b.lng-a.lng)*t;
+    var x=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(a.lat*t)*Math.cos(b.lat*t)*Math.sin(dLo/2)*Math.sin(dLo/2);
+    return 2*R*Math.asin(Math.sqrt(x));}
+  function loadLeaflet(cb){
+    if(window.L){cb();return;}
+    if(!document.querySelector('link[data-kst-leaflet]')){
+      var l=document.createElement('link');l.rel='stylesheet';l.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';l.setAttribute('data-kst-leaflet','');document.head.appendChild(l);
+    }
+    var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';s.onload=cb;document.head.appendChild(s);
+  }
+  function animateDot(latlngs, dot){
+    var segs=[],total=0,i;
+    for(i=1;i<latlngs.length;i++){var d=hav(latlngs[i-1],latlngs[i]);segs.push(d);total+=d;}
+    var dur=Math.max(6000,latlngs.length*2000),t0=null;
+    function step(ts){
+      if(t0===null)t0=ts;
+      var p=Math.min(1,(ts-t0)/dur),target=p*total,acc=0;
+      for(var k=0;k<segs.length;k++){
+        if(acc+segs[k]>=target||k===segs.length-1){
+          var f=segs[k]?(target-acc)/segs[k]:1;f=Math.max(0,Math.min(1,f));
+          var a=latlngs[k],b=latlngs[k+1];
+          dot.setLatLng([a.lat+(b.lat-a.lat)*f,a.lng+(b.lng-a.lng)*f]);
+          break;
+        }
+        acc+=segs[k];
+      }
+      if(p<1){requestAnimationFrame(step);}
+      else{dot.setLatLng(latlngs[latlngs.length-1]);}
+    }
+    requestAnimationFrame(step);
+  }
+  function buildRouteMap(slide, idx){
+    var ol=slide.querySelector('ol.stops');
+    if(!ol||!COORDS[idx])return;
+    var wrap=document.createElement('div');wrap.className='kst-map-wrap';
+    var box=document.createElement('div');box.className='kst-map';box.setAttribute('role','img');
+    wrap.appendChild(box);
+    ol.parentNode.insertBefore(wrap,ol.nextSibling);
+    var names=[].map.call(ol.querySelectorAll('li h3'),function(h){return h.textContent;});
+    var started=false;
+    function init(){
+      var pts=COORDS[idx];
+      var map=L.map(box,{scrollWheelZoom:false,zoomControl:true});
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap'}).addTo(map);
+      var ll=pts.map(function(p){return L.latLng(p[0],p[1]);});
+      L.polyline(ll,{color:'#ffffff',weight:9,opacity:.9}).addTo(map);
+      L.polyline(ll,{color:'#1a73e8',weight:5,opacity:.95}).addTo(map);
+      ll.forEach(function(p,i){
+        L.marker(p,{icon:L.divIcon({className:'kst-pin-wrap',html:'<div class="kst-pin"><span>'+(i+1)+'</span></div>',iconSize:[28,36],iconAnchor:[14,34]})})
+          .bindPopup(names[i]||'').addTo(map);
+      });
+      map.fitBounds(L.latLngBounds(ll),{padding:[34,34]});
+      var dot=L.circleMarker(ll[0],{radius:8,color:'#fff',weight:3,fillColor:'#ff622e',fillOpacity:1}).addTo(map);
+      animateDot(ll,dot);
+      box._leafletMap=map;
+    }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting)return;
+        if(!started){started=true;loadLeaflet(function(){init();});}
+        else if(box._leafletMap){box._leafletMap.invalidateSize();}
+      });
+    },{threshold:.2});
+    io.observe(box);
+  }
+  function start(){
+    var slides=document.querySelectorAll('.route-slide');
+    [].forEach.call(slides,function(s,i){buildRouteMap(s,i);});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
