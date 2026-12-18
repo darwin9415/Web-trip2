@@ -3086,3 +3086,5 @@ section.kst-bento.kst-bento .kst-bento-copy .kst-bento-more{color:#fff!important
 
 .stops .stop-photo{display:block;width:100%;max-width:520px;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-top:14px;box-shadow:0 10px 26px rgba(16,35,45,.14)}
 .stops .stop-photo[src*="kembali"]{aspect-ratio:3/4;max-width:300px;object-position:center 40%}
+
+.itin-photo{display:block;width:100%;max-width:300px;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-top:10px;box-shadow:0 8px 20px rgba(16,35,45,.14)}
