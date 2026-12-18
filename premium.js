@@ -472,3 +472,50 @@
     card.addEventListener('pointerleave', () => card.style.removeProperty('transform'), {passive:true});
   });
 })();
+
+/* WeChat: QR di footer semua halaman; tombol mengambang khusus halaman Mandarin */
+(() => {
+  const lang = (document.documentElement.lang || 'en').slice(0, 2);
+  const text = {
+    id: ['WeChat', 'Pindai QR untuk menambahkan saya di WeChat'],
+    en: ['WeChat', 'Scan the QR code to add me on WeChat'],
+    zh: ['微信', '扫码添加微信'],
+    ms: ['WeChat', 'Imbas kod QR untuk menambah saya di WeChat'],
+    ru: ['WeChat', 'Отсканируйте QR-код, чтобы добавить меня в WeChat'],
+    es: ['WeChat', 'Escanea el código QR para añadirme en WeChat'],
+    pt: ['WeChat', 'Escaneie o QR code para me adicionar no WeChat'],
+    it: ['WeChat', 'Scansiona il codice QR per aggiungermi su WeChat'],
+    de: ['WeChat', 'QR-Code scannen, um mich bei WeChat hinzuzufügen'],
+    fr: ['WeChat', 'Scannez le QR code pour m’ajouter sur WeChat'],
+    ar: ['WeChat', 'امسح رمز QR لإضافتي على WeChat']
+  }[lang] || ['WeChat', 'Scan the QR code to add me on WeChat'];
+  const [title, hint] = text;
+  const name = '科莫多船游-达尔文';
+
+  const info = document.querySelector('#contact-info');
+  if (info && !document.querySelector('.wechat-contact')) {
+    const box = document.createElement('div');
+    box.className = 'wechat-contact';
+    box.innerHTML = `<p><b>${title}</b><br>${name}</p><img src="wechat-qr.png" alt="WeChat QR: ${name}" width="132" height="132" loading="lazy"><small>${hint}</small>`;
+    info.append(box);
+  }
+
+  if (lang === 'zh' && !document.querySelector('.wx-fab')) {
+    const pop = document.createElement('div');
+    pop.className = 'wx-pop';
+    pop.id = 'wx-pop';
+    pop.innerHTML = `<img src="wechat-qr.png" alt="微信二维码" width="180" height="180"><p>${name}</p>`;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'wx-fab';
+    btn.setAttribute('aria-label', '微信');
+    btn.setAttribute('aria-controls', 'wx-pop');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.textContent = '微信';
+    btn.addEventListener('click', () => {
+      const open = pop.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    document.body.append(pop, btn);
+  }
+})();
