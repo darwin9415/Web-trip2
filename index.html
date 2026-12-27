@@ -495,11 +495,12 @@ html[lang="zh"] .hero h1{max-width:11em}
 html[lang="zh"] .eyebrow,html[lang="zh"] .more,html[lang="zh"] .btn{letter-spacing:.04em}
 
 /* ===== mobile hamburger & drawer ===== */
-.nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.35);background:rgba(8,21,31,.35);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;color:#fff;padding:0;flex-shrink:0}
+.nav-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.35);background:rgba(8,21,31,.35);backdrop-filter:blur(6px);border-radius:10px;cursor:pointer;color:#fff;padding:0;flex-shrink:0;transition:all .25s ease}
 .nav-toggle svg{width:22px;height:22px}
 .nav-toggle .ic-close{display:none}
+.nav-toggle[aria-expanded="true"]{background:transparent!important;border:none!important;box-shadow:none!important;width:40px;height:40px}
 .nav-toggle[aria-expanded="true"] .ic-open{display:none}
-.nav-toggle[aria-expanded="true"] .ic-close{display:block}
+.nav-toggle[aria-expanded="true"] .ic-close{display:block;width:24px;height:24px;stroke-width:1.8}
 .mnav{position:fixed;inset:0 0 auto 0;top:0;z-index:40;background:rgba(8,21,31,.97);color:#fff;padding:88px 24px 28px;transform:translateY(-110%);opacity:0;visibility:hidden;transition:transform .28s ease,opacity .28s ease,visibility .28s;max-height:100vh;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .mnav.on{transform:none;opacity:1;visibility:visible}
 .mnav nav{display:flex;flex-direction:column;gap:4px}
